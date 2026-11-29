@@ -1,0 +1,1001 @@
+company,company_domain,vendor,vendor_as_printed,service,processed_in,first_seen,last_seen,source_url
+19 Signals,19signals.com,Google Cloud,Google Cloud Platform,. Cloud services provider.,,2026-11-11,2026-11-29,https://www.19signals.com/policies/gdpr-subprocessors
+2Chat,2chat.co,Microsoft,Microsoft Corporation (Azure),"Cloud hosting and supporting infrastructure for the Service. Processing locations: United States, European Union.",,2026-11-11,2026-11-13,https://2chat.co/legal/subprocessors
+2I2C,2i2c.org,Google Cloud,Google Cloud Platform (GCP),,,2026-11-11,2026-11-29,https://docs.2i2c.org/community-lead/user-policy/sub-processors/
+37signals,37signals.com,Apple,Apple,Push notifications to Apple devices (United States),,2026-11-11,2026-11-29,https://37signals.com/policies/privacy/fizzy-subprocessors
+4planning,4planning.nl,Anthropic,Anthropic PBC,De AI-assistent Planny en de AI-hulp bij offertes en evenementen,,2026-11-11,2026-11-29,https://4planning.nl/juridisch/subverwerkers/
+720 Shop Management,720auto.com,Vercel,Vercel,Application hosting and content delivery,United States,2026-11-11,2026-11-19,https://720auto.com/subprocessors
+Abmatic AI,abmatic.ai,Amazon Web Services,Amazon Web Services (AWS),Cloud hosting and infrastructure services,United States,2026-11-11,2026-11-29,https://abmatic.ai/trust/subprocessors
+Abnormal AI,abnormal.ai,IPQualityScore,"IPQualityScore, Inc.",Network threat indicators supporting account and platform protection,,2026-11-11,2026-11-29,https://abnormal.ai/legal/subprocessors
+Accumulus Technologies,accumulustechnologies.com,Datadog,DataDog,Logging and monitoring,US,2026-11-11,2026-11-29,https://accumulustechnologies.com/subprocessors/
+Acrux Education,acrux.education,Cloudflare,Cloudflare,"CDN, DNS, security, DDoS protection, WAF",Global edge network,2026-11-11,2026-11-29,https://acrux.education/legal/subprocessors
+Actionflows AI,actionflows.ai,Sentry,Sentry,Error and performance monitoring. https://sentry.io/privacy/,,2026-11-11,2026-11-29,https://actionflows.ai/legal/subprocessors
+Activ8,activ8.com.au,Sentry,Sentry,Application error monitoring and diagnostics,United States,2026-11-26,2026-11-29,https://activ8.com.au/sub-processors
+AddSearch,addsearch.com,Amazon Web Services,"Amazon Web Services, Inc.",Cloud provider,US,2026-11-11,2026-11-29,https://www.addsearch.com/legal/subprocessors/
+AdeHQ,adehq.com,Supabase,Supabase,"Database, authentication, storage","United Kingdom, European Economic Area, and United States",2026-11-11,2026-11-18,https://www.adehq.com/subprocessors
+ADI Global,adiglobal.com,Canny,Canny.io,Customer feedback tool,,2026-11-11,2026-11-29,https://www.adiglobal.com/privacy/third-party-data-processors
+Adiacent,adiacent.com,Microsoft Teams,Microsoft Teams,usiamo Teams per comunicazione interna e collaborazione.,,2026-11-11,2026-11-29,https://www.adiacent.com/sub-processors/
+AdverseMe,adverseme.com,Browserless,Browserless,Browser rendering of sources that require it,United States,2026-11-11,2026-11-29,https://adverseme.com/sub-processors
+AEOlift,aeolift.io,Perplexity,"Perplexity AI, Inc.",LLM queries (Sonar) for citation-grounded visibility coverage,United States,2026-11-11,2026-11-29,https://aeolift.io/subprocessors
+Affiliateo,affiliateo.com,RevenueCat,RevenueCat,"Mobile in-app purchase webhook relay, where the customer has connected a mobile-affiliate app to RevenueCat.",United States,2026-11-11,2026-11-29,https://affiliateo.com/subprocessors
+AgentBase Dokumentation,agentbase.dk,Mistral AI,Mistral AI SAS,Juridisk enhed,,2026-11-11,2026-11-29,https://docs.agentbase.dk/underdatabehandlere/
+Agently,agently.dev,Calendly,Calendly LLC,Booking a call with our team from this website,United States,2026-11-11,2026-11-29,https://agently.dev/subprocessors
+AgentMail,agentmail.to,Slack,Slack,Communication,United States,2026-11-11,2026-11-29,https://www.agentmail.to/legal/subprocessors
+Agentplace,agentplace.io,ServiceNow,ServiceNow,Track the client's permitted security request,,2026-11-11,2026-11-29,https://agentplace.io/templates/ai-agent-subprocessor-and-data-residency-questions
+Agentplanners,agentplanners.com,MongoDB,MongoDB,"Primary data store — task history, account memory, encrypted credentials",,2026-11-11,2026-11-29,https://www.agentplanners.com/trust/subprocessors
+AI Finance Team,aifinance.team,Voyage AI,Voyage AI,Text-Embeddings für die semantische Suche (Voyage-Modelle über MongoDB Atlas),"Voyage AI Innovations, Inc. / MongoDB, Inc. (USA)",2026-11-11,2026-11-29,https://aift.aifinance.team/legal/subprocessors
+AI-Flow,ai-flow.eu,MongoDB,MongoDB Atlas,Database and backups,EU,2026-11-11,2026-11-29,https://ai-flow.eu/subprocessors
+Airmeet,airmeet.com,PandaDoc,PandaDoc,Contract Management,USA,2026-11-11,2026-11-29,https://www.airmeet.com/hub/third-party-subprocessors/
+airSlate,airslate.com,Cloudflare,"Cloudflare, Inc","Content Delivery, Security, and Threat Management (United States).",,2026-11-19,2026-11-29,https://policies.airslate.com/subprocessors
+Aiseptor,aiseptor.com,Exa,Exa.ai,"Web search, invoked by the model when resolving unfamiliar tools and domains during policy drafting.",Not pinned,2026-11-11,2026-11-29,https://aiseptor.com/trust/subprocessors
+Aiva Chat,aivachat.io,OpenAI,OpenAI,"Real-time voice conversations, chat replies, call summaries and SMS drafts, using your own OpenAI API key",Set by your OpenAI account,2026-11-11,2026-11-29,https://aivachat.io/sub-processors
+Alaaqat,alaaqat.com,MongoDB,"MongoDB, Inc. (Atlas)","Managed database for objects, conversations, notes, activity logs",Ireland (AWS eu-west-1),2026-11-11,2026-11-29,https://alaaqat.com/sub-processors
+Alovate AI,alovate.io,Notion,"Notion Labs, Inc.",Documentation and project content rendered into the client workspace.,United States,2026-11-11,2026-11-26,https://www.alovate.io/subprocessors
+Alovate AI,alovate.ai,Notion,"Notion Labs, Inc.",Documentation and project content rendered into the client workspace.,United States,2026-11-11,2026-11-26,https://alovate.ai/subprocessors
+Alpha Analyst,alpha-analyst.com,Anthropic,Anthropic,AI model provider,United States,2026-11-11,2026-11-29,https://alpha-analyst.com/legal/subprocessors
+Altur,altur.io,Deepgram,Deepgram,STT model.,,2026-11-11,2026-11-29,https://docs.altur.io/en/documentation/resources/subprocessors
+"Amazon Web Services, Inc.",amazon.com,"Amazon.com, Inc",Amazon.com Services LLC,,,2026-11-11,2026-11-29,https://aws.amazon.com/compliance/sub-processors/archived/sub-processors_01092026/
+Amplify,amplify.com,MongoDB,"MongoDB, Inc.",Database hosting,United States,2026-11-11,2026-11-29,https://amplify.com/subprocessors/
+Amy,amybot.ai,MiniMax,MiniMax,"AI model provider (MiniMax M1, M2.5)",China,2026-11-11,2026-11-29,https://amybot.ai/sub-processors
+AnimaTime,animatime.com,Supabase,"Supabase, Inc.",国外事業者への委託。データの保管地は日本国内（東京リージョン）で、運用・保守のために国外から管理アクセスが行われる場合があります。,,2026-11-11,2026-11-29,https://animatime.com/legal/subprocessors
+Anookz,anookz.com,Supabase,Supabase,Primary database,United States,2026-11-11,2026-11-29,https://anookz.com/legal/subprocessors
+Answerplane,answerplane.com,Anthropic,Anthropic Anthropic PBC,AI/LLM answer planning and validation (optional - only if customer selects Anthropic),United States Protected by SCCs,2026-11-11,2026-11-29,https://answerplane.com/legal/subprocessors
+Aoibhe,aibroker.ie,Anthropic,Anthropic,"Claude models (Haiku, Sonnet) through the Vercel AI Gateway. They draft replies and read documents.",EU. We send these requests to EU data centres only.,2026-11-11,2026-11-29,https://www.aibroker.ie/subprocessors
+APEXCOMMAND,apexcommand.app,OpenAI,OpenAI,AI language model + OCR (text extraction) for assistant responses and document reading,United States,2026-11-11,2026-11-29,https://apexcommand.app/subprocessors
+Apiway,apiway.ai,Figma,Figma,"A file you point us to with your own access token, read once to set up your brand; the token is not stored.",,2026-11-11,2026-11-29,https://apiway.ai/legal/subprocessors
+Apploye,apploye.com,Cloudflare,Cloudflare,Networking,,2026-11-11,2026-11-29,https://apploye.com/subprocessors
+AppsAnywhere,appsanywhere.com,Microsoft,Microsoft ( link ),Cloud Service Provider,United Kingdom,2026-11-11,2026-11-29,https://www.appsanywhere.com/company/legal/sub-processors
+AppsFlyer,appsflyer.com,Google Gemini,Gemini (Google),"Generative AI services (elective, opt in service)",EU/USA,2026-11-11,2026-11-29,https://www.appsflyer.com/legal/subprocessors/
+APVISO,apviso.com,OVHcloud,OVHcloud,"Cloud infrastructure, hosting, and computing","EU (Gravelines, France)",2026-11-11,2026-11-29,https://apviso.com/legal/sub-processors
+Aras,aras.com,Salesforce,"Salesforce.com, Inc.",Customer Relationship Management (CRM) Software,United States,2026-11-11,2026-11-29,https://aras.com/de/trust-center/subprocessors
+ArborKnot,arborknot.com,Google Cloud,Google Cloud,US Hosting,USA,2026-11-11,2026-11-29,https://arborknot.com/subprocessors/
+Arca,arca.inc,Amazon Web Services,Amazon Web Services (AWS),Cloud infrastructure and hosting,United States,2026-11-11,2026-11-29,https://www.arca.inc/legal/subprocessors
+Arctic Wolf,arcticwolf.com,Box,Box.com,Cloud file hosting,,2026-11-11,2026-11-29,https://arcticwolf.com/terms/sub-processors/
+Argumentree.AI,argumentree.ai,Perplexity,Perplexity AI,Standard Contractual Clauses,USA (SCCs),2026-11-11,2026-11-29,https://www.argumentree.ai/subprocessors/
+Arhivix,arhivix.com,Amazon Web Services,Amazon Web Services EMEA SARL,,,2026-11-11,2026-11-29,https://arhivix.com/ro/legal/sub-processors
+ARIA,simplification.io,Discord,Discord,Discord server channel adapter (Bot API),US,2026-11-11,2026-11-29,https://trust.simplification.io/en/subprocessors
+Arterio,arterio.io,Slack,"Slack Technologies, Inc.",Messaging,USA,2026-11-11,2026-11-29,https://www.arterio.io/subprocessors
+Artfolio,artfolio.ai,Mailchimp,Mailchimp,Sync newsletter sign-ups from your public website to your own Mailchimp list.,,2026-11-11,2026-11-29,https://artfolio.ai/legal/sub-processors
+Artificial Societies,societies.ai,Google Gemini,Google AI,LLM inference processing (customer-provided input),,2026-11-11,2026-11-29,https://societies.ai/subprocessors
+ArvexLab,arvexlab.com,Supabase,"Supabase, Google (Gemini), OpenSanctions, GLEIF, NewsAPI",No transfer required,EU / EEA,2026-11-11,2026-11-29,https://arvexlab.com/subprocessors
+ArvoFin,arvofin.com,Amazon Web Services,"Amazon Web Services, Inc.","Cloud hosting, database, and object storage","United States (us-east-2, Ohio)",2026-11-11,2026-11-29,https://arvofin.com/legal/subprocessors
+aspose.cloud,aspose.cloud,Amazon Route 53,Amazon Route 53 (AWS),DNS and Content Distribution,United States,2026-11-11,2026-11-29,https://about.aspose.cloud/legal/subprocessors
+At-Home Tutoring Services®,athometutoringservices.com,Quickbooks,QuickBooks (Intuit Inc.),"Billing, invoicing, financial records",USA,2026-11-29,2026-11-29,https://athometutoringservices.com/subprocessors/
+Atlas Visibility,atlasvisibility.com,OpenAI,OpenAI API,"AI-assisted business research, content generation, review, and repair",,2026-11-11,2026-11-29,https://atlasvisibility.com/subprocessors
+Attendee,attendee.dev,Calendly,Calendly,Meeting Scheduling,,2026-11-11,2026-11-29,https://attendee.dev/subprocessors
+Augmento,augmento.com,Stytch,"Stytch, Inc.",OAuth for API/connector integrations,US,2026-11-11,2026-11-29,https://augmento.com/subprocessors
+Aurora Coach,aurora-coach.com,Salesforce,"Salesforce, Inc. (Heroku)",Cloud Infrastructure,European Union,2026-11-11,2026-11-29,https://aurora-coach.com/subprocessors
+Autochart.ai,autochart.ai,"Chatwoot, Inc.",Chatwoot,"Open-source customer support platform used for live chat, in-app messaging, and support communications.",,2026-11-29,2026-11-29,https://trust.autochart.ai/subprocessors
+AutoRABIT,autorabit.com,Microsoft,Microsoft Corporation,"Software, cloud services (Azure), productivity tools (Office 365) including GCC, SharePoint","1 Microsoft Way, Redmond, Washington 98052, U.S.A.",2026-11-11,2026-11-29,https://www.autorabit.com/list-of-subprocessors/
+Autotext,autotext.com,Google,Google,"Authentication and authorized access to Google APIs (for example, Gmail).",Global,2026-11-11,2026-11-29,https://www.autotext.com/subprocessors
+Available,available.dk,Brave Search,Brave Search (USA),Subprocessor,USA,2026-11-11,2026-11-29,https://trust.available.dk/subprocessors
+Avantect,avantect.com,dbt,DBT Labs,"Personal data associated with ordering Avantect test, results from test",USA,2026-11-29,2026-11-29,https://www.avantect.com/subprocessors/
+Aven Hospitality,avenhospitality.com,Google,Google LLC,SynXis Booking Engine,United States,2026-11-11,2026-11-29,https://www.avenhospitality.com/third-party-subprocessor-list
+Awesomic,awesomic.com,Meta,"Meta Platforms, Inc.",Remarketing and advertising,United States,2026-11-11,2026-11-29,https://www.awesomic.com/sub-processors
+Axe AI,joinaxe.ai,Amazon Web Services,Amazon Web Services,Cloud infrastructure and hosting,"Ireland, or customer's requested hosting location",2026-11-11,2026-11-29,https://www.joinaxe.ai/compliance/subprocessors
+AxoDesk,axodesk.io,Cloudflare,Cloudflare R2-compatible object storage,Object storage,,2026-11-11,2026-11-29,https://axodesk.io/subprocessors
+Azmarq,azmarq.com,Meta,Meta Platforms,WhatsApp Business message delivery,[Region],2026-11-11,2026-11-29,https://azmarq.com/legal/sub-processors
+BankStmt,bankstmt.com,Amazon Web Services,Amazon Web Services,"AWS) — cloud hosting, compute, database and object storage. Processes all Customer Data at rest and in transit.",,2026-11-11,2026-11-29,https://bankstmt.com/legal/subprocessors.html
+BAScribe,bascribe.com,Stripe,"Stripe, Inc.",Subscription billing and payment processing,United States / Ireland,2026-11-11,2026-11-29,https://bascribe.com/legal/subprocessors
+BaseHost,basehost.com.au,OpenAI,OpenAI,AI-assisted service tooling and automation,"San Francisco, California, USA",2026-11-11,2026-11-29,https://basehost.com.au/legal-subprocessors/
+bavoli,bavoli.com,Sentry,"Functional Software, Inc. (Sentry)",Error monitoring and performance tracking,"San Francisco, CA, USA",2026-11-11,2026-11-29,https://www.bavoli.com/subprocessors
+Beekeeper Studio,beekeeperstudio.io,Stripe,"Stripe, Inc.",,,2026-11-11,2026-11-12,https://www.beekeeperstudio.io/legal/subprocessors
+Ben McGary,benmcgary.com,Google Gemini,Google Gemini,Transcription of voice and video reviews submitted through the review intake,United States,2026-11-11,2026-11-19,https://benmcgary.com/subprocessors
+Benchling,benchling.com,Segment,Segment,In-app analytics for understanding how the platform is utilized by Customers,United States,2026-11-11,2026-11-19,https://www.benchling.com/subprocessors
+Benchmarkingalliance,benchmarkingalliance.com,HubSpot,"HubSpot, Inc.","CRM platform used for sales, marketing, customer service, and website analytics.",,2026-11-11,2026-11-29,https://www.benchmarkingalliance.com/subprocessors
+Berserk,bzrk.dev,Let's Encrypt,Let's Encrypt,issues TLS certificates and sees hostnames only.,,2026-11-11,2026-11-29,https://www.bzrk.dev/legal/sub-processors/
+Bersyn,bersyn.com,Perplexity,Perplexity,AI scanning,US,2026-11-11,2026-11-29,https://www.bersyn.com/subprocessors
+Bessa,bessa.app,Atlassian,Atlassian Pty Ltd,https://www.atlassian.com/legal/data-processing-addendum#scope-and-term,,2026-11-11,2026-11-29,https://docs.bessa.app/en/help/current/data-protection/subprocessor-data-processing-agreements
+BetterClaw,betterclaw.io,Google,Google (Tag Manager),Website analytics and marketing,United States,2026-11-11,2026-11-29,https://www.betterclaw.io/legal/subprocessors
+betterfeedback,betterfeedback.dev,Twilio,Twilio,SMS delivery for account notifications,United States,2026-11-11,2026-11-29,https://betterfeedback.dev/subprocessors
+Betterlytics,betterlytics.io,Stripe,Stripe,Payment processing for subscriptions,USA (Standard Contractual Clauses),2026-11-14,2026-11-29,https://betterlytics.io/subprocessors
+beUplifter,beuplifter.com,Hetzner,Hetzner,Application data and infrastructure logs,EU (Finland),2026-11-11,2026-11-29,https://beuplifter.com/subprocessors
+Big Sister AI,big-sister.ai,Sentry,"Functional Software, Inc. (Sentry)",Application error monitoring. Personal-data capture is disabled; events carry tenant identifiers only.,United States,2026-11-11,2026-11-29,https://www.big-sister.ai/subprocessors
+Bigger Brains,getbiggerbrains.com,Anthropic,Anthropic Anthropic PBC — Claude Haiku,AI analysis of user-submitted emails (EmailCheck),United States,2026-11-11,2026-11-29,https://getbiggerbrains.com/subprocessor-list/
+Billy Grace,billygrace.com,Amazon Web Services,Amazon Web Services,,,2026-11-11,2026-11-29,https://www.billygrace.com/sub-processors/
+Bineric,bineric.com,Fireworks AI,Fireworks AI,"Hosting of some chat models, when you select them",United States,2026-11-11,2026-11-29,https://bineric.com/legal/subprocessors
+Bioscope,bioscope.ai,Anthropic,"Anthropic, PBC",AI services (via Claude API),,2026-11-11,2026-11-29,https://security.bioscope.ai/legal/subprocessors/
+Birdeye,birdeye.com,OpenAI,Open AI,Third party LLM,United States,2026-11-11,2026-11-29,https://birdeye.com/terms/subprocessors/
+Bitscaled,bitscaled.tech,Anthropic,Anthropic,Operations,United States,2026-11-11,2026-11-29,https://bitscaled.tech/legal/subprocessors
+Bizbrains,bizbrains.com,New Relic,New Relic,Storing Kubernetes system logs.,"San Francisco, CA 94105",2026-11-11,2026-11-29,https://support.bizbrains.com/terms/sub-processors
+Bizmitra,bizmitra.io,Hetzner,Hetzner Online GmbH,"Hosting for drushtant.com, AI processing, chat.bizmitra.io and notify.bizmitra.io",Germany,2026-11-11,2026-11-29,https://bizmitra.io/subprocessors
+Bizzabo,bizzabo.com,Anthropic,"Anthropic, PBC",AI Language Model Services (Claude),USA,2026-11-11,2026-11-29,https://www.bizzabo.com/legal/subprocessors
+Blabtalk,blabtalk.com,Cloudflare,"Cloudflare, Inc.",Hosting of this website (not the app),Global,2026-11-11,2026-11-29,https://blabtalk.com/subprocessors
+Black Ice,black-ice.ai,GitHub,GitHub,Optional ontology sync to customer repositories,US,2026-11-11,2026-11-29,https://black-ice.ai/legal/sub-processors
+Blackmilkclothing,blackmilkclothing.com,Seel,Seel,Product protection and extended warranty management,USA,2026-11-11,2026-11-29,https://finderskeepers-us.blackmilkclothing.com/subprocessors
+Blacksmith,blacksmith.sh,Baseten,"BaseTen Labs, Inc.",AI Features,United States,2026-11-11,2026-11-29,https://docs.blacksmith.sh/about/sub-processors
+Blockverse,blockverse.com,OpenAI,OpenAI,"AI inference (GPT models), input safety moderation, text embeddings",United States,2026-11-11,2026-11-29,https://blockverse.com/subprocessors
+Blokusa,blokusa.com,GitHub,GitHub Source control,Private Git repository for source code; not used to store user data,USA,2026-11-11,2026-11-26,https://blokusa.com/legal/subprocessors.html
+Bloqhouse,bloqhouse.com,Twilio,Twilio Inc.,SendGrid emailing services,,2026-11-11,2026-11-29,https://bloqhouse.com/subprocessors
+Blueskyelearn,blueskyelearn.com,OpenAI,OpenAI,LLC,,2026-11-11,2026-11-29,https://www.blueskyelearn.com/subprocessors
+Blurt,blurt.me,OpenRouter,"OpenRouter, Inc.",Transcript text,USA,2026-11-11,2026-11-29,https://blurt.me/subprocessors.html
+BoardCue,draftapps.it,OpenRouter,"OpenRouter, Inc.","Testo dell’aggiornamento, contesto ridotto della board, audio (non conservato)",,2026-11-11,2026-11-29,https://boardcue.draftapps.it/en/privacy#fornitori
+Bolddesk,bolddesk.com,Avalara,Avalara,Tax Compliance Service,United States,2026-11-11,2026-11-29,https://www.bolddesk.com/legal/sub-processors
+Bonboarding,bonboarding.com,Crisp,Crisp,"France, Europe — chat support",,2026-11-11,2026-11-29,https://bonboarding.com/es/legal/subprocessors/
+Bonded Studio,bonded.studio,Google,Google LLC,Sign in with Google,United States,2026-11-11,2026-11-29,https://bonded.studio/sub-processors/
+Boom,boom.build,Anthropic,Anthropic,AI Provider,USA,2026-11-11,2026-11-29,https://boom.build/legal/subprocessor-list
+Bounteous,bounteous.com,Amazon Web Services,AWS Amazon,,"United States, Ireland",2026-11-11,2026-11-29,https://www.bounteous.com/legal-notices/subprocessors/
+Brandkit,brandkit.com,LinkedIn,LinkedIn public profile url,,,2026-11-11,2026-11-29,https://brandkit.com/asset-page/113833-brandkit-3rd-party-vendors-sub-processors
+BrandStudio,brandstudiohq.com,Anthropic,Anthropic,Error reports and diagnostic context from our servers — no guest photos,United States,2026-11-11,2026-11-29,https://brandstudiohq.com/subprocessors
+BRCK,brck.com,Stripe,Stripe †,Card payment processing (migration target),United States,2026-11-11,2026-11-29,https://brck.com/sub-processors
+Bridge,bridge.xyz,Anthropic,"Anthropic, PBC",,,2026-11-11,2026-11-29,https://www.bridge.xyz/legal/bridge-sub-processors
+Brojki,brojki.com,Cloudflare,"Cloudflare, Inc. (Turnstile)","Спречување злоупотреба, заштита од автоматизирани злоупотреби и безбедност на најавување/регистрација",,2026-11-11,2026-11-29,https://brojki.com/privacy/subprocessors
+bucket.io,bucket.io,Sentry,Functional Software Inc.,Monitor software code for errors processing data,United States,2026-11-29,2026-11-29,https://bucket.io/subprocessors/
+Budgitify,budgitify.com,Apple,Apple,,,2026-11-11,2026-11-29,https://www.budgitify.com/subprocessors
+Bugsyhq,bugsyhq.com,Braintree,Braintree,. Payment processing service.,,2026-11-11,2026-11-29,https://www.bugsyhq.com/subprocessors
+Build.io,build.io,DigitalOcean,Digital Ocean,Object Storage / DR,,2026-11-11,2026-11-29,https://build.io/jp/subprocessors
+Builder Studio,builder.studio,xAI,x.ai,"Grok text, image, and video generation.",United States,2026-11-11,2026-11-29,https://builder.studio/subprocessors
+BUILT,builtfortrades.co.uk,Stripe,Stripe,Payments and billing,USA / EU,2026-11-11,2026-11-29,https://www.builtfortrades.co.uk/subprocessors
+Buj,buj.cloud,Google,Google LLC,Cloud Service Provider,United States,2026-11-11,2026-11-29,https://www.buj.cloud/terms-policies/subprocessors/
+Business Data Responsibility,safety.google,Google Analytics,Google Analytics,ARTERIA S.A.,Poland,2026-11-11,2026-11-11,https://business.safety.google/adssubprocessors/
+Buy Box Checker,buyboxchecker.com,Anthropic,Anthropic,The AI coding assistant our engineers use to run investigation scripts and database queries,United States,2026-11-11,2026-11-29,https://www.buyboxchecker.com/sub-processors
+Bycom,bycom.by,ElevenLabs,семейство ElevenLabs,TTS),,2026-11-11,2026-11-29,https://www.bycom.by/en/subprocessors
+BÆRSkin Tactical Supply Co.,baerskintactical.com,Google Tag Manager,Google Tag Manager,Tag management,,2026-11-11,2026-11-29,https://baerskintactical.com/global/subprocessors
+Cachee,cachee.ai,Stripe,Stripe,"Payment processing, subscription management, invoicing",US,2026-11-11,2026-11-26,https://cachee.ai/legal/subprocessors
+Caido,caido.io,OpenAI,OpenAI,AI provider,US,2026-11-11,2026-11-29,https://www.caido.io/legal/subprocessors/
+Calceum,calceum.com,Meta,"Meta Platforms, Inc. (WhatsApp Business)",Client messaging channel (WhatsApp Business Cloud API),US,2026-11-11,2026-11-29,https://calceum.com/policies/sub-processors/
+Calenzy,calenzy.com,OneSignal,OneSignal,"(OneSignal, Inc., United States). Push notifications for the Calenzy and Uptime apps.",,2026-11-11,2026-11-29,https://www.calenzy.com/subprocessors
+Callfora,callfora.com,Cloudflare,Cloudflare,Bot protection on website forms (Turnstile),Global,2026-11-14,2026-11-29,https://callfora.com/legal/subprocessors
+CAMBITION I.T. Services,cambition.co.uk,xAI,X.AI LLC,"Grok, used by Cambition to administer the Services (condition 11A)",United States,2026-11-11,2026-11-29,https://cambition.co.uk/sub-processors/
+Campaigncleaner,campaigncleaner.com,OpenAI,OpenAI (AI Intelligence),AGI,United States,2026-11-11,2026-11-29,https://docs.campaigncleaner.com/legal-and-compliance/subprocessors
+CampaignHQ,campaignhq.co,Razorpay,Razorpay,Payment processing and billing.,"Bengaluru, India",2026-11-11,2026-11-29,https://www.campaignhq.co/sub-processors
+Canagon,canagon.co.uk,Hetzner,Hetzner Online GmbH,"Data storage, infrastructure.",Germany (EU),2026-11-11,2026-11-29,https://www.canagon.co.uk/legal/subprocessors
+candle,candle.tv,Hetzner,Hetzner Cloud,"Quant server and database hosting, including Quant group records",Germany (Falkenstein),2026-11-11,2026-11-29,https://docs.candle.tv/privacy/subprocessors
+Capcade,capcade.com,Zoom,Zoom,,,2026-11-11,2026-11-29,https://www.capcade.com/list-of-subprocessors
+capgo.app,capgo.app,Supabase,"Supabase, Inc.","Primary database, authentication, account data, application metadata, bundle metadata, and device identifiers.","London, United Kingdom",2026-11-11,2026-11-29,https://capgo.app/subprocessors/
+Career1,career1.ai,Stripe,Stripe,Takes payment for company subscriptions. Only when a company subscribes to a paid plan.,Ireland and United States,2026-11-11,2026-11-29,https://career1.ai/subprocessors
+Cartfuel,cartfuel.io,DigitalOcean,Digital Ocean,,,2026-11-11,2026-11-29,https://www.cartfuel.io/legal/subprocessors
+CasEngine,casengine.app,Dropbox,Dropbox,,,2026-11-11,2026-11-29,https://casengine.app/sub-processors/
+Cedar CI,cedarci.com,Stripe,Stripe,Payment,,2026-11-11,2026-11-29,https://doc.cedarci.com/legal/subprocessor/
+CENTRA Digital,centradigital.com,Microsoft,Microsoft Corporation (Dynamics 365 Business Central),"Enterprise Resource Planning (ERP) – Financial management, billing, and accounting operations",United States,2026-11-11,2026-11-29,https://www.centradigital.com/subprocessors
+Cernel,cernel.com,Perplexity,Perplexity,LLM provider and web search results,USA,2026-11-11,2026-11-29,https://cernel.com/sub-processor
+Chalk,chalk.ai,Slack,Slack slack.com,Alerting and support offerings,United States,2026-11-11,2026-11-29,https://chalk.ai/legal/subprocessors
+Championshipawardrings,championshipawardrings.com,Google,Google Inc,,,2026-11-11,2026-11-29,https://www.championshipawardrings.com/subprocessor/
+Chargebee,chargebee.com,OpenAI,"OpenAI, LLC",AI service provider: Enables artificial intelligence functionalities directly within the product platform.,USA,2026-11-11,2026-11-29,https://www.chargebee.com/privacy/sub-processors/
+Charitysuite,charitysuite.com,Sentry,Sentry,Service monitoring,United States,2026-11-11,2026-11-29,https://charitysuite.com/third-party-sub-processors/
+Chartboost,chartboost.com,Confluent,Confluent,"Kafka stores raw event data, hosted by Confluent as a service",US,2026-11-11,2026-11-29,https://docs.chartboost.com/en/legal/subprocessors/
+Chartbuddy,chartbuddy.io,Google Cloud,Google Cloud Storage,Short-lived chart image transfer into Google Slides and Google Docs,"Europe-West4, Netherlands",2026-11-11,2026-11-29,https://chartbuddy.io/policies/subprocessors
+ChartHop,charthop.com,Planhat,"Planhat, Inc.",Customer Success management,,2026-11-11,2026-11-29,https://docs.charthop.com/subprocessors
+Checkout Page,checkoutpage.com,OpenAI,OpenAI,"AI features in the dashboard, and AI assistance in customer support",United States,2026-11-11,2026-11-29,https://checkoutpage.com/subprocessors
+Chief Tools,chief.app,Slack,Slack / Slack Technologies Limited,Internal communication and operational alerts.,United States,2026-11-11,2026-11-29,https://chief.app/subprocessors
+Choco,choco.com,Twilio,Twilio Ireland Limited,Communication tool,Ireland,2026-11-11,2026-11-29,https://legal.choco.com/buyer-subprocessors
+Cinco,wearecinco.com,Amazon Web Services,Amazon Web Services (AWS),Cloud Hosting,"USA, Europe, UK, Canada or other regions",2026-11-11,2026-11-29,https://www.wearecinco.com/sub-processors
+Cintra,cintra.co.uk,HubSpot,Hubspot Inc,"as a Subprocessor for the provision of CRM platform for marketing, sales, content management, and customer service.",,2026-11-11,2026-11-29,https://cintra.co.uk/hr-software-subprocessors/
+Ciptex,ciptex.com,Twilio,Twilio,All Services,USA,2026-11-11,2026-11-29,https://ciptex.com/legal/sub-processors
+Circuitry.ai,circuitry.ai,OpenAI,OpenAI,AI models for our application's AI-powered features.,USA,2026-11-11,2026-11-29,https://circuitry.ai/our-subprocessors
+CiteLyra,citelyra.com,Lemon Squeezy,Lemon Squeezy (Merchant of Record),"Payments, checkout, tax, billing",US/EU,2026-11-11,2026-11-29,https://app.citelyra.com/legal/subprocessors
+Claroty,claroty.com,Microsoft Azure,Microsoft Azure,Cloud hosting (AD),US,2026-11-11,2026-11-29,https://es.claroty.com/third-party-sub-processors
+Classe365,classe365.com,Atlassian,Atlassian,Engineering issue tracking and fault diagnosis,United States / Australia,2026-11-11,2026-11-29,https://www.classe365.com/sub-processors
+ClassHook,classhook.com,Google Cloud,Google Cloud Platform,"Web hosting, Storage, Data Warehousing, Analytics",United States,2026-11-11,2026-11-29,https://www.classhook.com/subprocessors
+Clausebase,clausebase.com,GoDaddy,GoDaddy,,,2026-11-11,2026-11-11,https://legal.clausebase.com/privacy/sub-processors
+Clerk.AI,clerkai.eu,Cloudflare,Cloudflare,"Hosting this website, serving the app downloads and update checks, and counting visits",EU / global,2026-11-11,2026-11-29,https://clerkai.eu/legal/sub-processors
+Clevergy,clever.gy,Amplitude,"Amplitude Amplitude, Inc.",Analítica de producto y comportamiento de usuarios.,Unión Europea Frankfurt (DE),2026-11-26,2026-11-29,https://clever.gy/subencargados-tratamiento/
+Clientflow,clientflow.nu,Drift,Drift,Fejlovervågning og sessionsoptagelse (kan indeholde kundedata vist på skærmen) samt botbeskyttelse ved oprettelse,,2026-11-29,2026-11-29,https://clientflow.nu/da/underdatabehandlere
+Clinic OS Pro,clinicospro.com,Meta,"Meta (Facebook/Instagram) Meta Platforms, Inc.",Advertising and conversion measurement via Meta Pixel,United States,2026-11-11,2026-11-29,https://clinicospro.com/subprocessors
+cliqsales.com,cliqsales.com,Anthropic,Anthropic PBC,"AI models (Claude) — Commercial Agreement, under Cliqsales accounts",USA,2026-11-11,2026-11-29,https://cliqsales.com/sub-processors/
+CloseCore,closecore.com,Anthropic,Anthropic PBC,AI Products,United States,2026-11-11,2026-11-29,https://www.closecore.com/sub-processors
+CloudBridal,cloudbridal.com,Vercel,Vercel,"Hosting of tenant websites built and run by CloudBridal, and bot protection (BotID) on their forms",,2026-11-11,2026-11-29,https://cloudbridal.com/subprocessors
+Cloudist,cloudist.se,Acronis,Acronis International GmbH,"Backup, återställning och administration av kunddata",,2026-11-11,2026-11-29,https://www.cloudist.se/underbitraden/
+CloudLink,cloudlink.us,Cloudflare,Cloudflare,"CDN, DDoS protection, DNS, and edge computing",Global (Anycast network),2026-11-11,2026-11-29,https://cloudlink.us/legal/subprocessors
+CloudTalk,cloudtalk.io,AssemblyAI,"AssemblyAI, Inc.",Speech-to-text transcription engine,USA,2026-11-11,2026-11-29,https://www.cloudtalk.io/sub-processors/
+Clovernance,clovernance.com,Axiom,Axiom,. US. Monitoring service.,,2026-11-11,2026-11-29,https://www.clovernance.com/policies/data-processors
+Clutch Consulting,clutch-consulting.com,Okta,Okta,Inc. – United States,,2026-11-11,2026-11-29,https://clutch-consulting.com/legal-subprocessors/
+CoCredo,cocredo.co.uk,Google,Google LLC,Site analytics,USA,2026-11-11,2026-11-29,https://www.cocredo.co.uk/about/sub-processors
+Code Contract,codecontract.io,Cloudflare,Cloudflare Inc.,"Dirección IP, huella TLS y User-Agent del navegador que resuelve el reto",,2026-11-11,2026-11-29,https://app.codecontract.io/subprocessors
+codekunst systems GmbH,codekunst-systems.com,Hetzner,Hetzner Online GmbH,"Server-Hosting, Backup-Storage","DE Gunzenhausen, Deutschland",2026-11-11,2026-11-29,https://www.codekunst-systems.com/datenschutz/unterauftragsverarbeiter
+Coderbyte,coderbyte.com,Retool,Retool,Data visualization of aggregate customer utilization,US,2026-11-11,2026-11-29,https://coderbyte.com/sub-processors
+Cody - The AI Trained on Your Business,meetcody.ai,Anthropic,Anthropic,Generative AI services provider for intelligence product features,USA,2026-11-11,2026-11-29,https://meetcody.ai/compliance/sub-processors/
+Colloquial,colloquial.io,LaunchDarkly,LaunchDarkly,Feature flag management and A/B testing,United States,2026-11-11,2026-11-29,https://www.colloquial.io/sub-processors
+Comergent AI,comergent.ai,OpenAI,"OpenAI, Anthropic, Google Cloud",LLM inference APIs,,2026-11-11,2026-11-29,https://comergent.ai/subprocessors/
+Comm100,comm100.com,Twilio,Twilio,Audio/Video Chat Voice Bot,,2026-11-11,2026-11-29,https://help.comm100.com/comm100-sub-processors
+CommerceShip,commerceship.com,Groq,Groq,Generative AI inference within the Services,United States,2026-11-11,2026-11-29,https://www.commerceship.com/legal/subprocessors
+Commercetools,commercetools.com,MongoDB,MongoDB Ltd.,"Building Two, Number One Ballsbridge, Dublin 4, Ireland","Building Two, Number One Ballsbridge, Dublin 4, Ireland",2026-11-11,2026-11-29,https://commercetools.com/subprocessors
+Commslayer,commslayer.com,Amazon Web Services,Amazon Web Services EMEA SARL,Legal Entity,,2026-11-11,2026-11-29,https://www.commslayer.com/sub-processors
+Communitrak,communitrak.com,OpenAI,"OpenAI OpCo, LLC",Advertising measurement and conversion tracking,United States,2026-11-11,2026-11-29,https://communitrak.com/subprocessors
+Comp AI,trycomp.ai,Anthropic,Anthropic,AI-powered features,United States,2026-11-11,2026-11-29,https://www.trycomp.ai/legal/subprocessors
+Compass,compass.st,Plausible Analytics,Plausible Analytics,Privacy-friendly product and website analytics used to understand and improve the Service.,European Union,2026-11-11,2026-11-29,https://compass.st/subprocessors/
+Competewith,competewith.com,Google Analytics,Google Analytics,Analytics,"Mountain View, USA",2026-11-11,2026-11-19,https://competewith.com/legal/sub-processors
+ComplyFlow,complyflow.com,Meta,Meta,"Receives information about website visits through the Meta Pixel, which the AdRoll tag loads",United States and other countries,2026-11-19,2026-11-26,https://www.complyflow.com/privacy/subprocessors
+Conholdate.com,conholdate.com,PayPal,PayPal Inc.,Proveedor de pasarela de pago,Estados Unidos,2026-11-11,2026-11-29,https://about.conholdate.com/es/legal/subprocessors
+ConnectWise,connectwise.com,ElevenLabs,ElevenLabs,Real-time text-to-speech and speech-to-text models,,2026-11-11,2026-11-29,https://docs.connectwise.com/ConnectWise_Business_Knowledge/200/ConnectWise_Sub-Processors
+Consentise,consentise.com,BunnyWay d.o.o.,BunnyWay d.o.o. (bunny.net),Content Delivery Network (CDN),Slovenia,2026-11-11,2026-11-29,https://www.consentise.com/legal/subprocessors/
+Consumer Watchdog,consumerwatchdog.org,LinkedIn,LinkedIn,,,2026-11-11,2026-11-29,https://consumerwatchdog.org/privacy/third-party-tracking-still-legal-according-fcc/
+Contentstack,contentstack.com,OpenAI,Open AI,ChatGPT Integration. Applicable only to customers using Brand Kit and/or AgentOS.,United States,2026-11-11,2026-11-29,https://www.contentstack.com/legal/subprocessors
+Context Windows,contextwindows.ai,HubSpot,"HubSpot, Inc. (Clearbit)",Company name and website suggestions,,2026-11-11,2026-11-29,https://www.contextwindows.ai/subprocessors
+Contextflo,contextflo.com,Anthropic,Anthropic,Provides AI models that power product features.,United States,2026-11-11,2026-11-29,https://contextflo.com/legal/subprocessors
+ControlShift AI,controlshiftai.com.au,Cartesia,Cartesia,Text-to-speech and speech-to-text for voice agents,United States / Global,2026-11-11,2026-11-29,https://www.controlshiftai.com.au/subprocessor-list/
+ControlUp,controlup.com,Microsoft Azure,Microsoft Azure,ControlUp for Desktops,"Virginia DC, United States",2026-11-11,2026-11-29,https://www.controlup.com/privacy-policy/sub-processors/
+Converge,runconverge.com,LangChain,"LangChain, Inc. (LangSmith)",AI monitoring,US,2026-11-11,2026-11-29,https://docs.runconverge.com/legal/subprocessors
+Conversation24,conversation24.com,Twilio,Twilio,"Telephony and communications services, EU region.","Telephony and communications services, EU region.",2026-11-11,2026-11-29,https://conversation24.com/legal/subprocessors.html
+Cookienovo,cookienovo.com,Sentry,Sentry,Monitorovanie chýb aplikácie (stabilita a bezpečnosť),EÚ (Sentry EU data region),2026-11-11,2026-11-29,https://cookienovo.com/subprocessors
+CoreView,coreview.com,ChurnZero,ChurnZero,,,2026-11-11,2026-11-29,https://www.coreview.com/sub-processors
+Courier,courier.com,Vercel,Vercel,,USA & EU,2026-11-11,2026-11-29,https://www.courier.com/subprocessors
+CRA Desk,cradesk.eu,Stripe,Stripe,Payment processing for paid subscriptions,"Sub-processor's own infrastructure, EU-region billing",2026-11-11,2026-11-29,https://cradesk.eu/subprocessors
+Crayon,crayon.co,Segment,Segment,Event tracking for application operations and services support,USA,2026-11-11,2026-11-29,https://www.crayon.co/sub-processors
+Credentially,credentially.io,Microsoft,Microsoft Limited,Cloud Service Provider,,2026-11-11,2026-11-29,https://www.credentially.io/terms-policies/credentially-subprocessors
+Cruma,cruma.ai,Groq,Groq,"AI models, when chosen for a task",United States,2026-11-11,2026-11-29,https://cruma.ai/privacy
+Crunchy Bridge,crunchybridge.com,Stripe,Stripe,Payment Processor,,2026-11-11,2026-11-29,https://crunchybridge.com/subprocessors
+CS Chronicles,cschronicles.com,ElevenLabs,ElevenLabs,Podcast audio synthesis (voice generation),US,2026-11-11,2026-11-29,https://www.cschronicles.com/legal/subprocessors
+Curio,getcurio.chat,Anthropic,Anthropic (Claude),Generates the assistant's answers,,2026-11-11,2026-11-29,https://getcurio.chat/subprocessors
+Current MSP CRM + Projects,current.day,Microsoft,Microsoft Corporation (Azure),Application front-end hosting,United States,2026-11-11,2026-11-29,https://current.day/subprocessors
+Custellence Subprocessors List,custellence.com,Stripe,Stripe,,,2026-11-11,2026-11-29,https://www.custellence.com/subprocessors-list/
+Custos AI,custosai.eu,TransIP,TransIP B.V.,VPS hosting for LiteLLM proxy and budget enforcement,"Amsterdam, Netherlands",2026-11-11,2026-11-29,https://custosai.eu/sub-processors
+Cypress,cypress.io,FullStory,FullStory,,U.S.,2026-11-11,2026-11-29,https://www-production.cypress.io/subprocessors
+Daily,daily.co,Oracle,Oracle,Cloud hosting provider,USA,2026-11-11,2026-11-29,https://www.daily.co/legal/sub-processors/
+Danskindustri,danskindustri.dk,Salesforce,Salesforce SFDC Ireland Ltd.,Customer Cloud Support ticket management,,2026-11-11,2026-11-29,https://www.danskindustri.dk/om-di/di--cfo-services--underdatabehandlere/
+Darwin,darwindata.ai,Notion,"Notion (Notion Labs, Inc., USA)",Internal documentation and knowledge management.,USA.,2026-11-11,2026-11-29,https://darwindata.ai/subprocessors/
+DashAPI,dashapi.ai,Anthropic,"Anthropic, PBC","Large language model processing for agents, summarisation, report generation, and enrichment features.",United States,2026-11-11,2026-11-29,https://dashapi.ai/legal/subprocessors/
+Dashio,dashio.net,Supabase,Supabase Inc.,r authentication and database management,,2026-11-11,2026-11-29,https://dashio.net/legal/list-of-subprocessors
+Daslab,daslab.run,Resend,"Resend, Inc.",,,2026-11-11,2026-11-11,https://daslab.run/subprocessors
+DataHQ,datahq.co.uk,OpenAI,"OpenAI OpCo, LLC",BlogPilot image generation and image editing,USA,2026-11-12,2026-11-29,https://vista.datahq.co.uk/legal/sub-processors
+DataSQRL,datasqrl.com,Amazon Web Services,"Amazon Web Services, Inc.",,,2026-11-11,2026-11-29,https://www.datasqrl.com/subprocessors
+Day AI,day.ai,Anthropic,"Anthropic, PBC",AI tools and inference,United States,2026-11-11,2026-11-29,https://day.ai/trust/subprocessors
+Dayos,dayos.com,Anthropic,Anthropic,Large Language Model (LLM) processing and AI generation.,United States,2026-11-11,2026-11-29,https://www.dayos.com/subprocessor-notification-policy
+Deal It,dealit.ai,OpenAI,OpenAI,"AI-powered features including text generation, analysis, and vector embeddings","OpenAI, L.L.C. (United States)",2026-11-11,2026-11-29,https://www.dealit.ai/en/subprocessors
+Dealdrive,dealdrive.co,Google Vertex AI,Google Vertex AI,AI document analysis,EU,2026-11-11,2026-11-29,https://dealdrive.co/legal/subprocessors
+Defined Networking,defined.net,Slack,Slack,Support Escalations,Global,2026-11-11,2026-11-29,https://www.defined.net/legal/subprocessors/
+DentalX,dentalx.studio,Google Vertex AI,Google Vertex AI (Gemini),"Administrative office drafts, ID and insurance card entry, supply invoice extraction, and support reply drafts",The United States: Vertex AI’s US multi-region (us),2026-11-11,2026-11-29,https://dentalx.studio/legal/subprocessors/
+DepreciationPro,depreciationpro.com,Sentry,"Functional Software, Inc. (Sentry)",Application error monitoring.,United States,2026-11-11,2026-11-29,https://www.depreciationpro.com/subprocessors/
+DESelect,deselect.com,HubSpot,Hubspot Ireland Limited,CRM,,2026-11-11,2026-11-29,https://deselect.com/subprocessors/
+Deutsch,benigartenmann.ch,Postmark,Postmark,Emailversand aus cuora,USA,2026-11-11,2026-11-29,https://benigartenmann.ch/rechtliches/unterauftragsnehmer
+DialLink,diallink.com,Vercel,"Vercel, Inc.",Hosting and deployment of the front end of our web applications,United States,2026-11-11,2026-11-29,https://diallink.com/sub-processors
+Digisigns,digisigns.com,Stripe,Stripe,Payments,US,2026-11-11,2026-11-29,https://digisigns.com/legal/subprocessors/
+Digisigns,digisigns.in,Stripe,Stripe,Payments,US,2026-11-11,2026-11-29,https://digisigns.in/subprocessors
+Digital Realty,digitalrealty.com,"Gainsight, Inc.",Gainsight,,,2026-11-11,2026-11-29,https://www.digitalrealty.com/about/legal/privacy/sub-processors
+DigitalProductPassport by WIARA,digiproductpass.com,Calendly,Calendly,Consultation scheduling,,2026-11-11,2026-11-29,https://www.digiproductpass.com/subprocessors
+Dilmach CRM,dilmach.com,OpenAI,OpenAI,AI model provider used to generate embeddings for knowledge-base search,,2026-11-11,2026-11-29,https://www.dilmach.com/subprocessors
+Dimora AI,dimora.ai,OpenAI,OpenAI DPF DPA →,LLM inference for Voice AI (Maggie),United States,2026-11-11,2026-11-13,https://dimora.ai/sub-processors
+Distil,distilhq.com,OpenAI,OpenAI,Transform raw feedback into structured insights,United States,2026-11-11,2026-11-29,https://www.distilhq.com/sub-processors
+DNScale,dnscale.eu,Tailscale Inc.,Tailscale Inc.,"d for administrative network access and infrastructure connectivity, not for public DNS query resolution.",Global provider processing locations.,2026-11-11,2026-11-29,https://dnscale.eu/subprocessors
+DocAI Fabric,docaifabric.com,Tally,Tally BV,In-app feedback and bug-report form,Belgium (European Union),2026-11-11,2026-11-29,https://app.docaifabric.com/docs/trust/subprocessors/
+DocuClipper,docuclipper.com,Dropbox,"Dropbox, Inc.",Document ingestion from Dropbox (only when user connects),United States,2026-11-11,2026-11-29,https://www.docuclipper.com/legal/subprocessors/
+Dokobit,dokobit.com,Amazon Web Services,Amazon Web Services EMEA SARL,,,2026-11-11,2026-11-29,https://craft.dokobit.com/compliance/list-of-subprocessors
+Doppler,doppler.com,Zendesk,Zendesk,Customer Support,United States,2026-11-11,2026-11-29,https://www.doppler.com/legal/sub-processors
+Dr Headshot,drheadshot.com,Google Cloud,Google Cloud,Cloud Service Provider,EU,2026-11-11,2026-11-29,https://www.drheadshot.com/legal/sub-processors
+Dr.Nube,drnube.com,Meta,"Meta Platforms, Inc. (WhatsApp Business Platform)",Notificaciones y asistente por WhatsApp,USA / Irlanda,2026-11-11,2026-11-29,https://drnube.com/subencargados
+Driversnote,driversnote.com,Branch.io,Branch.io,Deep Linking,,2026-11-11,2026-11-29,https://www.driversnote.com/sub-processors
+Driversnote,driversnote.it,Delighted,Delighted,Survey services,,2026-11-11,2026-11-29,https://www.driversnote.it/sub-responsabili
+Driversnote,driversnote.ca,Delighted,Delighted,Survey services,,2026-11-11,2026-11-29,https://www.driversnote.ca/sub-processors
+Drivzu,drivzu.com,Anthropic,Anthropic,Claude AI model for understanding voice commands,US / EEA (SCCs),2026-11-11,2026-11-29,https://drivzu.com/legal/sub-processors
+DropStream,getdropstream.com,Anthropic,"Anthropic, PBC",AI-assisted product features. Inference only: contractually prohibited from using customer data to train AI/ML models,United States,2026-11-11,2026-11-29,https://www.getdropstream.com/legal/subprocessors
+DSP Watch,dspwatch.com,Supabase,"Supabase, Inc.",r profile and role metadata,"United States (AWS us-east-1, multi-AZ)",2026-11-11,2026-11-29,https://dspwatch.com/legal/sub-processors/
+DTPulse,dtpulse.com,Cloudflare,Cloudflare,"DNS for dtpulse.com , and Turnstile, the check on the sign-up form that tells people from scripts.",Global,2026-11-11,2026-11-29,https://dtpulse.com/legal/sub-processors
+dualoop Coach,dualoop.coach,Supabase,Supabase,"Database, sign-in and file storage","EU (Paris, France)",2026-11-11,2026-11-29,https://www.dualoop.coach/subprocessors/
+DUEX,duex.app,Railway,Railway Corp.,"Application hosting and managed Postgres database, where pilot data is stored.",USA,2026-11-11,2026-11-29,https://duex.app/subprocessors
+Dynamon,dynamon.co.uk,Stripe,Stripe Payments Europe Ltd,Subscription billing and payment processing,EU primary; some US routing,2026-11-11,2026-11-29,https://dynamon.co.uk/policies/route-zero/sub-processors/
+EaseCloud,easecloud.io,Google,Google LLC,"Tag management and analytics, reCAPTCHA form protection, appointment booking",United States,2026-11-11,2026-11-29,https://www.easecloud.io/sub-processors/
+EaseSourcing,easesourcing.com,Cloudflare,Cloudflare,External links for additional information relating to security,USA,2026-11-11,2026-11-26,https://www.easesourcing.com/sub-processors
+EasyWeek,easyweek.kz,Sentry,"Functional Software, Inc. (Sentry)","Псевдонимизированные трассировки стека, технический контекст",,2026-11-11,2026-11-29,https://easyweek.kz/ru/business/subprocessors
+EasyWeek,easyweek.io,n8n GmbH,n8n GmbH,Workflow automation for internal operations,"Berlin, Germany (EU)",2026-11-11,2026-11-29,https://easyweek.io/business/subprocessors
+EazyStock,eazystock.com,Amazon Web Services,Amazon Web Services Inc.,Provision of hosting services,,2026-11-11,2026-11-29,https://www.eazystock.com/nl/legal/privacy-policy/list-of-subprocessors/
+EcoGPT,ecogpt.com,Deepgram,Deepgram,speech-to-text for dictation and voice conversations,,2026-11-11,2026-11-29,https://ecogpt.com/legal/subprocessors
+edays,e-days.com,Freshworks,Freshworks Inc,location,Germany,2026-11-29,2026-11-29,https://www.e-days.com/approved-sub-processors
+eEndorsements,eendorsements.com,Google,Google (Places API),Business location lookup during onboarding,Global,2026-11-11,2026-11-29,https://eendorsements.com/trust/subprocessors
+Effivis,effivis.com,"650 Industries, Inc.","650 Industries, Inc. (Expo)",Entrega de notificaciones push de la app móvil iOS (pasarela hacia Apple APNs),EE. UU.,2026-11-11,2026-11-29,https://effivis.com/subprocessors
+EGGlogU by FarmLogU,egglogu.com,Google,Google LLC,OAuth 2.0 identity provider (optional sign-in with Google),USA (SCCs),2026-11-11,2026-11-29,https://egglogu.com/subprocessors
+eLearning Industry,elearningindustry.com,Wistia,"Wistia, Inc",Video hosting,USA,2026-11-11,2026-11-29,https://elearningindustry.com/legal/sub-processors
+Electronictenant,electronictenant.com,Microsoft Azure,Azure,Hosting,,2026-11-11,2026-11-29,https://electronictenant.com/ula/sub_processor.cfm
+Element Biosciences,elementbiosciences.com,Amazon Web Services,"Amazon Web Services, Inc.",,,2026-11-11,2026-11-29,https://www.elementbiosciences.com/legal/sub-processors-for-elembio-catalyst
+Elementary,elementary-data.com,Anthropic,"Anthropic, PBC",AI assistants used in internal engineering and research workflows,United States,2026-11-11,2026-11-29,https://docs.elementary-data.com/cloud/general/sub-processors
+Embrace,embrace.io,Amazon Web Services,"Amazon Web Services, Inc",Infrastructure services,United States,2026-11-11,2026-11-29,https://embrace.io/docs/dpa/subprocessors/
+Emitree,emitree.com,OpenRouter,OpenRouter,Application AI functionality,United States,2026-11-11,2026-11-29,https://emitree.com/legal/subprocessors
+Emotional Pulse,emotionalpulse.ai,Anthropic,"Anthropic, PBC",AI analysis of Transcripts to produce Findings against the Taxonomy.,United States,2026-11-11,2026-11-29,https://emotionalpulse.ai/legal/subprocessors
+Empleos Rodriguez,empleosrodriguez.com,Twitter,TWITTER,,,2026-11-11,2026-11-29,https://www.empleosrodriguez.com/2024/07/encargado-subencargado-dependientee.html
+EmpleosEnUruguay.com,empleosenuruguay.com,Temporal,Temporal,,,2026-11-11,2026-11-16,https://www.empleosenuruguay.com/2026/08/encargados-subencargados-montevideo.html
+Employee Navigator,employeenavigator.com,Microsoft Azure,Microsoft Azure,,,2026-11-11,2026-11-29,https://www.employeenavigator.com/dpa-subprocessors
+Emporiqa,emporiqa.com,OpenRouter,"OpenRouter, Inc.","Search result reranking with the Cohere Rerank model; OpenRouter passes the request to Cohere, the model’s provider",United States,2026-11-11,2026-11-29,https://emporiqa.com/subprocessors/
+Encore,encorekit.com,Anthropic,Anthropic,AI Assistance (Internal Tools),,2026-11-11,2026-11-29,https://encorekit.com/privacy/subprocessors
+Encrata,encrata.com,Amazon Web Services,Amazon Web Services,Cloud infrastructure & hosting,Europe,2026-11-11,2026-11-29,https://encrata.com/legal/subprocessors
+"Encyro, Inc.",encyro.com,Google,Google,User authentication (only if user signs in with Google or imports contacts ),,2026-11-11,2026-11-29,https://www.encyro.com/legal/subprocessors
+Energicore,energicore.app,PostHog,PostHog,Product analytics used to understand how the platform is used and where it fails people.,European Union,2026-11-11,2026-11-29,https://energicore.app/subprocessors
+Enjamb,enjamb.ai,OpenAI,"OpenAI, LLC",Model provider for GPT models,United States,2026-11-11,2026-11-19,https://www.enjamb.ai/legal/subprocessors
+EnovaPoint,enovapoint.com,Google Cloud,Google Cloud EMEA Limited,,,2026-11-29,2026-11-29,https://www.enovapoint.com/legal/sub-processors-used-by-enovapoint/
+Enping,enping.app,Polar,Polar,"Billing, subscriptions, checkout, customer portal, metering, and payment workflows.",Provider-operated regions.,2026-11-11,2026-11-29,https://enping.app/subprocessors
+Entretien Cvc,entretien-cvc.fr,Hetzner,Hetzner,Hébergement du serveur dédié et stockage des données applicatives.,,2026-11-11,2026-11-29,https://entretien-cvc.fr/demo/privacy/subprocessors
+Equilibriq,equilibriq.com,Amazon Web Services,Amazon Web Services (AWS),Encrypted offsite backups (S3),EEA (Sweden),2026-11-11,2026-11-29,https://www.equilibriq.com/subprocessors
+Equity Matrix,equitymatrix.io,Slack,Slack,Slack app integration for logging contributions,United States,2026-11-11,2026-11-29,https://equitymatrix.io/subprocessors
+ERPFlow,erpflow.ai,Google,Google Ireland Limited,Independent controller,,2026-11-11,2026-11-29,https://www.erpflow.ai/subprocessors
+ESGpro,esgpro.app,Stripe,Stripe,Payment processor,,2026-11-11,2026-11-29,https://www.esgpro.app/en/subprocessors
+eSquirrel,esquirrel.com,Google,Google (Firebase),Mobile Infrastructure / Notifications / Monitoring,U.S.,2026-11-11,2026-11-29,https://esquirrel.com/at/sub-processors/
+essensys,essensys.tech,NetSuite,NetSuite,Enterprise Resource Planning,NL,2026-11-11,2026-11-29,https://essensys.tech/subprocessors
+EstateSync,estatesync.com,Mailgun,Mailgun,,,2026-11-11,2026-11-29,https://estatesync.com/legal/subprocessors/
+Eutexa,eutexa.com,Razorpay,Razorpay,Only the billing information needed to process your subscription. It never receives your CRM content.,,2026-11-11,2026-11-29,https://eutexa.com/subprocessors
+EV Guard,evguard.it,Supabase,Supabase (via Lovable Cloud),"Hosting database PostgreSQL, autenticazione, storage foto, Row-Level Security.",,2026-11-11,2026-11-29,https://evguard.it/legal/sub-responsabili
+eVA Valuations & Appraisals,evavaluations.com,Intercom,Intercom R&D Unlimited Company,Conversational Relationship Platform,Ireland,2026-11-11,2026-11-29,https://evavaluations.com/privacy-policy/sub-processors/
+Evaste,evaste.co,Google Analytics,Google Analytics,Analytics,"USA, EU",2026-11-11,2026-11-29,https://evaste.co/en/legal-center/sub-processors
+EVE AI Core,evecore.com,Amazon Web Services,"Amazon Web Services, Inc. (AWS)","Cloud compute, storage, managed database, container, secrets, and network hosting of the Services",United States,2026-11-11,2026-11-29,https://evecore.com/subprocessors
+Eventual,eventualclimate.com,Vercel,Vercel,Frontend hosting — serves the Premium Lock web application,United States,2026-11-11,2026-11-29,https://eventualclimate.com/subprocessors
+EverAds,ever-ads.com,Google,Google,"OAuth sign-in provider, used only if you choose “Sign in with Google”.",,2026-11-11,2026-11-29,https://www.ever-ads.com/subprocessors
+EverFend,everfend.com,Deepgram,Deepgram,AI model provider,USA,2026-11-26,2026-11-29,https://www.everfend.com/sub-processors
+Everfur,everfur.com,Fireflies.ai,"Fireflies.ai, Inc.",Transcription of Visit recordings for the medical record,United States,2026-11-11,2026-11-29,https://everfur.com/sub-processors
+Everlaw,everlaw.com,Datadog,"Datadog, Inc.",Operational Monitoring Service Provider,United States,2026-11-11,2026-11-29,https://www.everlaw.com/legal/list-of-subprocessors/
+Everlaw,everlaw.eu,Pinecone,"Pinecone Systems, Inc.",Vector database to facilitate vector search features,United States,2026-11-11,2026-11-29,https://everlaw.eu/legal/list-of-subprocessors/
+Everlawconnect,everlawconnect.com,Pinecone,"Pinecone Systems, Inc.",Vector database to facilitate vector search features,United States,2026-11-11,2026-11-29,https://everlawconnect.com/legal/list-of-subprocessors/
+Evotix,evotix.com,Databricks,Databricks Inc.,Preparation of data for reporting/analytics/export by the products,London Region for UK and EU customers,2026-11-11,2026-11-29,https://www.evotix.com/en-subprocessor-policy
+ExactPour,exactpour.com,Anthropic,Anthropic,"AI features (e.g., invoice extraction, insights, recommendations)",US,2026-11-11,2026-11-29,https://exactpour.com/legal/subprocessors
+exchangerate.dev,exchangerate.dev,Supabase,"Supabase, Inc.",Primary Postgres database and authentication,US,2026-11-11,2026-11-29,https://exchangerate.dev/privacy/subprocessors
+exe.dev,exe.dev,ClickHouse,"ClickHouse, Inc.",Log storage and analytics,United States,2026-11-11,2026-11-29,https://exe.dev/docs/sub-processors
+Execlave,execlave.com,Groq,"Groq, Inc.",Language model inference for the features listed above,United States,2026-11-11,2026-11-29,https://www.execlave.com/subprocessors
+Executive Office AI,executiveoffice.ai,Anthropic,"Anthropic, PBC",Large language model inference (Claude family),United States,2026-11-11,2026-11-29,https://www.executiveoffice.ai/subprocessors
+Exenai,exenai.com,Plausible Insights OÜ,Plausible Insights OÜ,,,2026-11-11,2026-11-29,https://exenai.com/legal/subprocessor-list
+EXOKERN,exokern.com,GitHub,GitHub,"Public repository links, GitHub profile links, and repository metadata lookup for the skills hub",United States / global infrastructure,2026-11-11,2026-11-26,https://exokern.com/legal/subprocessors
+Expensicat,expensicat.com,Mistral AI,Mistral AI,"Document reading, extraction, and classification",EU,2026-11-11,2026-11-29,https://expensicat.com/legal/subprocessors
+Experian,experian.com,Amazon Web Services,Amazon Web Services,Sub-processor for data warehousing,,2026-11-11,2026-11-29,https://www.experian.com/privacy/gdpr-sub-processors
+Explyt Tools,explyt.ai,Anthropic,Anthropic PBC,Generative AI services provider for intelligence product features For the provision of Atlassian support,USA,2026-11-11,2026-11-29,https://explyt.ai/docs/legal/sub-processors
+FareHarbor,fareharbor.com,OpenAI,OpenAI Inc.,We use OpenAI Inc. to provide access to our internal help documentation and answer questions you may have.,USA,2026-11-11,2026-11-29,https://fareharbor.com/legal/sub-processors/
+Fareway Golf,fareway.golf,Twilio,Twilio Inc.,Text (SMS) messages to golfers and operators,,2026-11-11,2026-11-29,https://fareway.golf/subprocessors/
+Faroflow,faroflow.com,Anthropic,Anthropic,Artificial intelligence models,USA,2026-11-11,2026-11-29,https://faroflow.com/legal/subprocessors
+FeatBit,featbit.co,PostHog,"PostHog, Inc.",Website and product-experience analytics when analytics is enabled.,United States for the configured service endpoint.,2026-11-11,2026-11-29,https://www.featbit.co/legal/subprocessors
+FeatureOS,featureos.com,Crisp,Crisp IM SAS,Customer Support Services,France,2026-11-11,2026-11-11,https://featureos.com/legal/subprocessors
+Feedback Flows,feedbackflows.org,Cloudflare,"Cloudflare, Inc. (Turnstile)",Security,Global edge network,2026-11-11,2026-11-29,https://feedbackflows.org/sub-processors
+FeedBlox,feedblox.net,GitHub,"GitHub, Google, and GitLab",Optional federated sign-in. Used only when you choose that provider.,,2026-11-11,2026-11-29,https://feedblox.net/legal/subprocessors
+Feelon,feelon.io,Anthropic,"Anthropic, PBC (Claude API)",Generates your daily read and chat — the core AI,USA,2026-11-11,2026-11-29,https://feelon.io/subprocessors
+Fellow Digitals,fellowdigitals.com,Mistral AI,Mistral AI,,,2026-11-11,2026-11-29,https://trust.fellowdigitals.com/subprocessors
+Fency,fency.ai,OpenRouter,OpenRouter,AI model routing,EU,2026-11-11,2026-11-29,https://www.fency.ai/subprocessors
+Figrs AI,figrs.com,Microsoft Azure,Microsoft Azure,Hosting van het platform,,2026-11-11,2026-11-29,https://figrs.com/ai-governance-subverwerkers
+FillFaster,fillfaster.com,Google,Google LLC (Google Cloud),"Backend hosting, database, and cloud infrastructure.",European Union (primary hosting).,2026-11-11,2026-11-29,https://fillfaster.com/subprocessors/
+Fillr,fillr.works,Supabase,"Supabase, Inc.","Database, authentication, and file storage (if you use Supabase)",Varies by project region,2026-11-11,2026-11-29,https://www.fillr.works/developers/subprocessors
+Findrix,findrix.ai,xAI,xAI,Grok API (citation probes),US,2026-11-11,2026-11-29,https://www.findrix.ai/legal/sub-processors
+Findyourpictures,findyourpictures.com,Worldpay,Worldpay (FIS),"Customer payment card data, transaction records",,2026-11-11,2026-11-29,https://admin.findyourpictures.com/legal/subprocessors
+First AML,sway.nz,OpenAI,OpenAI LLC,"Generative AI Solutions, United States",,2026-11-11,2026-11-29,https://firstaml.prod.sway.nz/about/help/legal/sub-processors/
+FitFocus,fitfocus.io,Klaviyo,Klaviyo,Account lifecycle emails to coaches who start a trial or subscribe.,United States.,2026-11-11,2026-11-29,https://www.fitfocus.io/legal/subprocessors
+FixAEO,fixaeo.com,OpenAI,OpenAI,ChatGPT API — same role as Anthropic for OpenAI's models,United States,2026-11-11,2026-11-29,https://fixaeo.com/subprocessors/
+Flamingo,flamingoapp.com,Google,Google LLC,Cloud infrastructure and database hosting (Google Cloud Platform); authentication (Firebase Auth),United States / EU,2026-11-11,2026-11-29,https://flamingoapp.com/subprocessors/
+Flipsnack,flipsnack.com,fal.ai,fal.ai,Generative AI media services,US,2026-11-29,2026-11-29,https://legal.flipsnack.com/flipsnack-sub-processors
+Floowed,floowed.com,PostHog,PostHog,Product and website usage analytics.,United States,2026-11-11,2026-11-29,https://www.floowed.com/policies/subprocessors
+FLORA,flora.ai,Clerk,"Clerk, Inc.",User authentication and session management; processes login credentials and identity data,,2026-11-11,2026-11-29,https://flora.ai/legal/sub-processors
+FlowGuardians,flowguardians.com,Stripe,"Stripe Stripe, Inc.","Card payment processing, SaaS subscription management, invoicing, and self-service customer portal.",US,2026-11-11,2026-11-29,https://flowguardians.com/subprocessors
+Flowmap City,flowmap.city,Mapbox,"Mapbox, Inc.","Interactive map styles, tiles and related delivery telemetry",United States and global content-delivery locations,2026-11-11,2026-11-29,https://www.flowmap.city/subprocessors/
+Fluent Within,fluentwithin.com,Vercel,Vercel Inc.,Application hosting and Vercel Blob object storage.,,2026-11-11,2026-11-29,https://fluentwithin.com/subprocessors
+FluenTea,fluentea.com,Firebase,Firebase Cloud Messaging,(Google LLC). Push notifications to the mobile apps. Device token and notification text.,,2026-11-11,2026-11-29,https://fluentea.com/subprocessors
+Flurin,flurin.app,Telegram,Telegram,minimierte interne Betriebs-/Signup-Benachrichtigungen,,2026-11-11,2026-11-29,https://flurin.app/legal/subprocessor
+Folk,folk.com,Braintrust,Braintrust,"conversation and tool trace analysis, support issue discovery, and reply quality evaluation",United States,2026-11-11,2026-11-19,https://www.folk.com/subprocessors
+Foratable,foratable.com,Amazon Web Services,"Amazon Web Services, Inc. (AWS)","Hosting unserer Applikationen am Standort Frankfurt, Deutschland","unserer Applikationen am Standort Frankfurt, Deutschland",2026-11-11,2026-11-29,https://go.foratable.com/unterauftragsverarbeiter
+Forge Vtt,forge-vtt.com,Cloudflare,Cloudflare,"As part of CDN services, user IP addresses connect through Cloudflare.",Global,2026-11-11,2026-11-29,https://forge-vtt.com/privacy/sub-processors
+FormBuilder,formbuilder.com,Anthropic,Anthropic (Claude API),"Anthropic, PBC",,2026-11-11,2026-11-29,https://formbuilder.com/subprocessors/
+FORMIUS.AI,formius.ai,PostHog,PostHog,Product analytics,EU (PostHog EU Cloud),2026-11-11,2026-11-29,https://www.formius.ai/subprocessors
+Formize AI,formize.ai,Amazon Route 53,Amazon Route 53 (AWS),DNS and Content Distribution,United States,2026-11-11,2026-11-29,https://www.formize.ai/ar/legal/subprocessors
+Formsly,formsly.ch,Stripe,Stripe Payments Europe Ltd.,"Zahlungsabwicklung für kostenpflichtige Tarife (Abrechnungsdaten des Kunden, kein Zugriff auf Endnutzer-Formulardaten)",Irland / EU,2026-11-11,2026-11-29,https://formsly.ch/subprocessors
+Formuley,formuley.com,OpenAI,OpenAI,Minimized request content and feature metadata for customer-selected AI workflows,United States,2026-11-11,2026-11-29,https://formuley.com/subprocessors
+ForthWrite,forthwrite.ai,Anthropic,"Anthropic, PBC",AI draft generation (primary model),United States,2026-11-11,2026-11-29,https://www.forthwrite.ai/subprocessors
+Fourwaves,fourwaves.com,Intercom,Intercom,Responding to inbound support tickets from customers.,United States,2026-11-11,2026-11-29,https://fourwaves.com/list-of-subprocessors/
+FragonForge,fragonforge.com,Stripe,Stripe,"Payment processing: paid plans are billed through Stripe; card data is handled by Stripe, not stored by us",Ireland (EU); see transfer note below,2026-11-11,2026-11-29,https://fragonforge.com/subprocessors/
+Friars Technologies,friarstechnologies.com,Cloudflare,Cloudflare,"DNS, security, content delivery and file storage",United States (global network),2026-11-11,2026-11-29,https://friarstechnologies.com/subprocessors
+Frinksyn,frinksyn.com,Hostinger,"Hostinger International, Ltd","Web-Hosting,Web-Server, Web-Infrastructure Provider",United States,2026-11-11,2026-11-29,https://www.frinksyn.com/subprocessors
+Fundraise Up,fundraiseup.com,Anthropic,"Anthropic, PBC (Claude)",AI processing supporting Agentic Giving and platform features,,2026-11-11,2026-11-29,https://fundraiseup.com/subprocessors/
+Galirage Inc.,galirage.com,LangChain,"LangChain, Inc.",使途：,,2026-11-11,2026-11-29,https://galirage.com/policy/tomo_subprocessors/
+Gantner,gantner.com,Fastly,Fastly Inc.,Web application firewall.,"PO Box 78266, San Francisco, California, 94107, USA",2026-11-11,2026-11-29,https://www.gantner.com/en/legal/list-of-subprocessors
+Gateway,gateway.fm,Notion,Notion,Collaboration & documentation,US,2026-11-11,2026-11-29,https://gateway.fm/subprocessor-list/
+Gaurify OS,gaurifyos.com,Supabase,Supabase,"All app data, and files while we hold them",India (Mumbai),2026-11-11,2026-11-29,https://gaurifyos.com/sub-processors
+Gaytherings,gaytherings.com,Anthropic,"Anthropic, PBC",,,2026-11-11,2026-11-29,https://gaytherings.com/legal/list-of-sub-processors
+Gcprhq,gcprhq.com,Stripe,"Stripe Payments, Inc.","Card processing, subscription billing, Connect payouts",USA,2026-11-11,2026-11-29,https://www.gcprhq.com/subprocessors
+GenieForge,genieforge.ai,OpenAI,OpenAI,Large language model inference and related AI features (for example image generation when enabled),United States,2026-11-11,2026-11-29,https://www.genieforge.ai/subprocessors
+GenieOS,genieos.pro,Recraft,"Recraft, Inc.",The prompts and reference imagery you submit to those features and the resulting output.,United States,2026-11-11,2026-11-29,https://genieos.pro/sub-processors
+Getbraincloud,getbraincloud.com,Anthropic,Anthropic,AI Services (Claude),"San Francisco, CA, USA",2026-11-11,2026-11-29,https://www.getbraincloud.com/trust/privacy/subprocessors/
+Getbrdg,getbrdg.ai,Shopify,Shopify,"Commerce platform, app installation and authentication, billing, APIs, app proxy, files, and privacy workflows.",,2026-11-11,2026-11-29,https://getbrdg.ai/subprocessors
+GetChannel,getchannel.co,Railway,Railway,Cloud hosting and infrastructure,European Union,2026-11-11,2026-11-29,https://getchannel.co/legal/subprocessors
+Getcoherence,getcoherence.io,Anthropic,"Anthropic, PBC",AI model provider (Claude models). Available as the workspace default.,United States,2026-11-11,2026-11-29,https://getcoherence.io/subprocessors
+Getdx,getdx.com,Snowflake,"Snowflake, Inc.",Cloud database provider,United States,2026-11-11,2026-11-29,https://getdx.com/subprocessors/
+Gethesperai,gethesperai.com,Amazon Web Services,"Amazon Web Services, Inc.",,,2026-11-11,2026-11-29,https://gethesperai.com/legal/subprocessors/
+Getspun,getspun.co.uk,AssemblyAI,AssemblyAI,Long-form audio transcription with speaker diarization (the provider used when a recording needs speakers told apart),United States,2026-11-11,2026-11-29,https://getspun.co.uk/privacy/subprocessors/
+Getspun,getspun.it,Groq,"Groq, Inc.",Riconoscimento vocale (Whisper large-v3-turbo) quando per una trascrizione viene scelto il fornitore Groq,e,2026-11-11,2026-11-29,https://getspun.it/privacy/subprocessors/
+Getstream,getstream.io,OpenAI,OpenAI,AI Service Provider - applicable to Video and Moderation API,"US, EU",2026-11-11,2026-11-29,https://getstream.io/legal/subprocessors/
+Getuku,getuku.com,Intercom,Intercom,Customer support and live chat,Non-EU United States,2026-11-11,2026-11-29,https://getuku.com/legal/subprocessors/
+GitScrum,gitscrum.com,Google Analytics,Google Analytics,"Web analytics, usage tracking, user behavior analysis",United States,2026-11-11,2026-11-29,https://gitscrum.com/en/legal/subprocessors
+Glideapps,glideapps.com,OpenAI,OpenAI,,,2026-11-11,2026-11-29,https://www.glideapps.com/legal/subprocessors
+Glinks,getglinks.com,Amazon Web Services,Amazon Web Services (AWS),Cloud infrastructure and hosting,United States,2026-11-11,2026-11-29,https://getglinks.com/subprocessors/
+Glipri,glipri.app,Paddle,Paddle.com Market Limited,"Merchant of Record — NEVY Navigator payment processing, tax invoicing, VAT collection",Ireland / USA,2026-11-11,2026-11-29,https://glipri.app/subprocessors.html
+Glitter AI,glitter.io,Anthropic,"Anthropic, PBC",AI models,United States,2026-11-11,2026-11-29,https://www.glitter.io/legal/sub-processors
+GnomeOwner,gnomeowner.com,Groq,Groq,AI: text features,US,2026-11-11,2026-11-29,https://www.gnomeowner.com/subprocessors
+Gobi Stories,gobistories.com,Fathom,Fathom,AI meeting notes and action-point generation for Gobi's sales and internal meetings,US,2026-11-11,2026-11-29,https://www.gobistories.com/sub-processors
+GoFalah,gofalah.com,Anthropic,Anthropic PBC,AI-обработка данных (BYOK — ключ клиента),,2026-11-11,2026-11-29,https://gofalah.com/legal/subprocessors
+Gosophia,gosophia.ai,Anthropic,"Anthropic, Inc. (Served via Google Cloud)",AI Model Inference & Content Processing,United States,2026-11-11,2026-11-26,https://www.gosophia.ai/subprocessors.html
+Graded Prompts,gradedprompts.com,OpenRouter,"OpenRouter, Inc.",Executing text-model prompt runs (where text models are enabled),USA,2026-11-11,2026-11-29,https://www.gradedprompts.com/legal/subprocessors
+Grandpals,grandpals.app,OpenAI,OpenAI,AI Agents,USA,2026-11-11,2026-11-29,https://grandpals.app/legal/sub-processors
+Graphed.com,graphed.com,OpenAI,"OpenAI, L.L.C. (USA)",Artificial intelligence,,2026-11-11,2026-11-29,https://www.graphed.com/subprocessors
+Gravity Rail,gravityrail.com,Deepgram,Deepgram,Speech-to-text transcription (cloud Flux Multi); self-hosted multilingual capacity is paused,US,2026-11-11,2026-11-29,https://app.gravityrail.com/legal/sub-processors
+groupdocs.com,groupdocs.com,Amazon Web Services,"Amazon Web Services, Inc.",ارائه‌دهنده خدمات ابری,,2026-11-11,2026-11-29,https://about.groupdocs.com/fa/legal/subprocessors/
+GrowthBook,growthbook.io,Anthropic,Claude (Anthropic),AI services provider,United States,2026-11-11,2026-11-29,https://www.growthbook.io/legal/subprocessors
+Guidejar,guidejar.com,Dub,Dub,Referral tracking,United States,2026-11-11,2026-11-29,https://www.guidejar.com/subprocessors
+Gutschein Pro,gutscheinpro.de,Resend,Resend Inc.,,,2026-11-11,2026-11-29,https://gutscheinpro.de/legal/subprocessors
+Gyrence,gyrence.com,AssemblyAI,AssemblyAI,"Speech recognition for direct media URLs, podcast enclosures without transcripts, and console uploads",US,2026-11-11,2026-11-29,https://www.gyrence.com/docs/subprocessors
+Hackathon Radar,hackathonradar.com,OpenAI,OpenAI,AI features,,2026-11-11,2026-11-29,https://www.hackathonradar.com/subprocessors
+Hackerrank,hackerrank.com,DigitalOcean,"DigitalOcean, LLC.",Cloud Services,"New York, New York",2026-11-11,2026-11-29,https://appetize.hackerrank.com/subprocessors
+Handsonsimply.dk,handsonsimply.dk,Amazon Web Services,"Amazon Web Services (AWS), Inc.","Hosting og drift af Handsonsimplys platform, databaser, filer og relaterede cloud-tjenester.",,2026-11-11,2026-11-29,https://handsonsimply.dk/underdatabehandlere/
+Hangfire,hangfire.io,DocuSign,DocuSign,Electronically signing for documents when necessary.,United States,2026-11-11,2026-11-29,https://www.hangfire.io/legal/service-providers.html
+Harmonic Security,harmonic.security,HubSpot,HubSpot,Hubspot host Customer Relationship Management software that Harmonic Security uses to store contract configuration data.,,2026-11-11,2026-11-29,https://www.harmonic.security/subprocessors
+Hatchet,hatchet.run,Pylon,"Pylon Technologies, Inc.",Customer support and messaging,United States,2026-11-11,2026-11-29,https://hatchet.run/policies/subprocessors
+HealthPass,healthpass.io,IPinfo,IPInfo.io,,,2026-11-11,2026-11-29,https://www.healthpass.io/sub-processors
+Hebbrix,hebbrix.com,OpenAI,OpenAI,memory extraction and other language-model processing.,,2026-11-11,2026-11-29,https://hebbrix.com/subprocessors
+Hello Clerk,helloclerk.io,YouTube,YouTube,,,2026-11-11,2026-11-29,https://helloclerk.io/legal/sub-processors/
+Helloretail,helloretail.com,Amazon Web Services,Amazon Web Services EMEA SARL,Hosting services,"38 avenue John F. Kennedy, L-1855 Luxembourg",2026-11-11,2026-11-29,https://support.helloretail.com/other/list-of-sub-processors/
+Helo.ai,helo.ai,Google Cloud,Google Cloud Platform (GCP),Hosting of select Helo.ai services and microservices,India,2026-11-11,2026-11-29,https://helo.ai/company/legal/subprocessor-list
+Help Scout,helpscout.com,Confluent,Confluent,Message broker,USA,2026-11-11,2026-11-29,https://www.helpscout.com/company/legal/sub-processors/
+HELPERG LLC,helperg.com,Vercel,Vercel Inc.,Hosting and CDN for helperg.com pages and assets; WebmasterID's published ingestion API hosting,Global edge; US-headquartered,2026-11-11,2026-11-29,https://helperg.com/subprocessors.html
+HeroDevs,herodevs.com,Anthropic,"Anthropic, PBC",AI-powered tooling and assistance,United States,2026-11-11,2026-11-29,https://docs.herodevs.com/legal/sub-processors
+HexVault,hexvault.co.uk,Cloudflare,Cloudflare,"IP addresses, request metadata (headers, URL paths). No vault data decryptable at this layer.",United States (global edge network),2026-11-11,2026-11-29,https://hexvault.co.uk/sub-processors
+Heybarq,heybarq.com,Google Vertex AI,Google Vertex AI,AI inference (Gemini 2.5 Flash / Pro),US multi-region,2026-11-11,2026-11-29,https://heybarq.com/sub-processors
+HeyCatch,heycatch.ai,Axiom,"Axiom (Axiom, Inc.)","Log ingestion and querying: application logs, which may include identifiers and IPs.",US/EU (AWS + Cloudflare),2026-11-11,2026-11-29,https://heycatch.ai/subprocessors
+HeyStream,heystream.com,OpenAI,OpenAI,AI-assisted features such as content generation or analysis where those features are enabled and used.,,2026-11-11,2026-11-29,https://heystream.com/subprocessors
+HiBob,hibob.com,Google Cloud,Google Cloud IMEA Limited (Google Workspace),"Doc/spreadsheet tools used for advanced payroll calculations, reconciliations, and quality checks",,2026-11-11,2026-11-29,https://www.hibob.com/privacy/hibob-subsidiaries-and-sub-processors/
+HiHello,hihello.com,OpenAI,Open AI,AI Services,United States,2026-11-11,2026-11-29,https://www.hihello.com/legal/subprocessors
+Hippolabs,hippolabs.co.uk,Amazon Web Services,AWS,Amazon Web Services for cloud computing.,,2026-11-11,2026-11-29,https://trust.hippolabs.co.uk/public/subprocessors
+Hire Match AI,hirematch.ai,Stripe,"Stripe, Inc.","Payments, subscription, and billing processing",United States,2026-11-11,2026-11-29,https://www.hirematch.ai/subprocessors
+hireful.com,hireful.com,Amazon Web Services,Amazon Web Services EMEA SARL (AWS),,,2026-11-11,2026-11-29,https://www.hireful.com/applicant-tracking-system-sub-processors
+Hirex,gethirex.com,Anthropic,Anthropic,"Candidate evaluation, content generation",United States,2026-11-11,2026-11-29,https://gethirex.com/trust/sub-processors
+Hissline,mailhook.co,PostHog,PostHog,Product analytics,European Union,2026-11-11,2026-11-29,https://mailhook.co/subprocessors
+HitScanTCG,hitscantcg.com,Cloudflare,"Cloudflare, Inc.","DDoS protection, DNS, WAF, bot management, TLS termination at the edge",Global (edge-distributed; originating region: United States),2026-11-11,2026-11-29,https://hitscantcg.com/subprocessors
+Hoffleigh,hoffleigh.com,Microsoft Azure,Microsoft Azure,model inference and infrastructure services.,,2026-11-11,2026-11-26,https://app.hoffleigh.com/legal/subprocessors
+Honeybee Logic,honeybeelogic.com,OpenAI,OpenAI — paid commercial APIs,AI generation and related features,"International infrastructure, including the United States",2026-11-11,2026-11-29,https://honeybeelogic.com/legal/subprocessors
+Honeycomb,honeycomb.io,Amplitude,Amplitude,User Experience Analytics,US,2026-11-11,2026-11-29,https://www.honeycomb.io/subprocessors
+HookWatch,hookwatch.dev,Hetzner,Hetzner,"Cloud hosting — runs the HookWatch application, API, and worker",Germany (EU),2026-11-11,2026-11-29,https://app.hookwatch.dev/legal/subprocessors
+HotelBee,hotelbee.co,Amazon Web Services,Amazon Web Services (AWS),"Primary cloud hosting, application servers, databases, file storage, backups.","Frankfurt (eu-central-1) primary, Stockholm (eu-north-1) DR.",2026-11-11,2026-11-29,https://hotelbee.co/sub-processors
+Howden,howdengroup.com,Iubenda,Iubenda,Cookie preferences,EU,2026-11-11,2026-11-29,https://www.howdengroup.com/sub-processors
+Hownd®,hownd.com,Salesforce,Salesforce,Customer interactions and management,,2026-11-11,2026-11-29,https://hownd.com/sub-processors/
+HR Cluster,hrcluster.app,Google,Google Ireland Limited (Google Analytics),"Usage analytics on hrcluster.app, including the signed-in application, and on hrcluster.com",United States / global Google infrastructure,2026-11-11,2026-11-29,https://hrcluster.app/subprocessors
+Hrpmamasgroups,hrpmamasgroups.com,Tailscale Inc.,Tailscale Inc.,Administrative network access,United States,2026-11-11,2026-11-29,https://hrpmamasgroups.com/static/subprocessors
+Hubdash,hubdash.co.uk,Datadog,Datadog,Monitoring and RUM,EU ( datadoghq.eu ),2026-11-11,2026-11-29,https://www.hubdash.co.uk/legal/subprocessors
+HUD SONiC,hud-sonic.com,Google,Google LLC,Firebase Authentication,,2026-11-11,2026-11-29,https://www.hud-sonic.com/subprocessors
+Human Behavior,humanbehavior.co,xAI,xAI,Agent reasoning and analysis,,2026-11-11,2026-11-29,https://www.humanbehavior.co/subprocessors
+HumanFlow,humanflow.pro,Google Analytics,Google Analytics,Aggregate site measurement,United States,2026-11-11,2026-11-26,https://www.humanflow.pro/subprocessors
+humi,humi.be,Atlassian,Atlassian (Jira/Tempo),"Tijdregistratie, enkel minimale administratieve gegevens",,2026-11-11,2026-11-29,https://humi.be/legal/subprocessors
+Hunting Game,hunting-game.com,Firebase,Google Firebase,"Crash reports, performance and usage diagnostics",United States,2026-11-11,2026-11-29,https://www.hunting-game.com/legal/subprocessors
+Hyperscience,hyperscience.ai,Okta,"Okta, Inc.",Cloud-based Identity Provider,,2026-11-11,2026-11-29,https://www.hyperscience.ai/subprocessors/
+Iaitalia,iaitalia.biz,Anthropic,Anthropic,Servizi IA - Chat Assistant,,2026-11-11,2026-11-29,https://iaitalia.biz/subprocessors/
+Ideanote,ideanote.io,Stripe,Stripe,,,2026-11-11,2026-11-29,https://ideanote.io/legal/sub-processors
+IFS Ultimo,ultimo.com,OpenAI,Open AI,API Platform for building AI products.,USA,2026-11-11,2026-11-29,https://www.ultimo.com/policies/privacy/subprocessors
+iLOQ,iloq.com,Amazon Web Services,AWS Frankfurt,Cloud hosting,Germany,2026-11-11,2026-11-29,https://www.iloq.com/en/sub-processors/
+Imagicle,imagicle.com,OpenRouter,"OpenRouter, Inc.",,,2026-11-11,2026-11-29,https://terms.imagicle.com/legal-terms/2.3/public/subprocessors
+Imejis,imejis.io,HubSpot,HubSpot,Marketing and CRM,United States,2026-11-11,2026-11-29,https://www.imejis.io/sub-processors
+InboxDome,inboxdome.com,Postmark,"Postmark (ActiveCampaign, LLC)","Spam score (SpamAssassin), only when an API user runs the spamScore check on a message (added October 21, 2026)",US-based provider,2026-11-11,2026-11-29,https://inboxdome.com/legal/subprocessors/
+Infonetica,infonetica.net,Rollbar,Rollbar,Monitoring uptime,"San Francisco, USA",2026-11-11,2026-11-29,https://infonetica.net/policies/subprocessors
+Inquira Health,inquira.health,Crisp,Crisp,Chat support for inquira.health,Europe (Chat messages and metadata stored in Europe),2026-11-11,2026-11-29,https://www.inquira.health/en/legal/sub-processors
+Insaio,insaio.com,Plausible Insights OÜ,Plausible Insights OÜ,Datenschutzfreundliche Analytics,,2026-11-11,2026-11-29,https://insaio.com/de/unterauftragsverarbeiter/
+InsightsHero,insightshero.ai,Railway,Railway,Hosting / infrastructure / logs,United States,2026-11-11,2026-11-29,https://insightshero.ai/subprocessors
+InspireIP,inspireip.com,Mistral AI,Mistral AI,,,2026-11-11,2026-11-29,https://inspireip.com/trust-center/subprocessors/
+Integrated Projects,integrated-projects.com,Linear,"Linear Orbit, Inc.",Productivity,United States,2026-11-11,2026-11-29,https://www.integrated-projects.com/policies/sub-processors
+Intellicheck,intellicheck.com,Microsoft Azure,Microsoft Azure,One Microsoft Way,,2026-11-11,2026-11-29,https://www.intellicheck.com/subprocessors
+Intelliconcierge,intelliconcierge.com,Microsoft Azure,Microsoft Azure,"Cloud Hosting, Infrastructure & Backend Services",USA,2026-11-11,2026-11-29,https://www.intelliconcierge.com/subprocessors
+intentic,intentic.dev,Stripe,Stripe Payments Europe Ltd (IE),Hosted plan payments and invoicing,European Union and United States,2026-11-11,2026-11-29,https://intentic.dev/subprocessors/
+INTO for Hospitality,weareinto.ai,Sentry,Sentry,Monitoring,United States,2026-11-18,2026-11-29,https://www.weareinto.ai/subprocessors
+Invent,useinvent.com,Telegram,Telegram,,,2026-11-11,2026-11-29,https://www.useinvent.com/legal/subprocessors
+Involv intranet,involv-intranet.com,Meta,Meta Platforms Ireland Ltd.,Meta Pixel for Facebook/Instagram retargeting and conversion measurement,Ireland (EU controller) + USA (processing),2026-11-11,2026-11-17,https://www.involv-intranet.com/sub-processors/
+Isodora,isodora.se,LangChain,"LangChain, Inc. (LangSmith)",AI agent observability and tracing,"European Union (LangSmith EU, eu.smith.langchain.com)",2026-11-11,2026-11-29,https://app.isodora.se/en-US/subprocessors
+ISOweld,isoweld.com.au,Google Maps,Google Maps,Maps and location,May involve overseas processing,2026-11-11,2026-11-29,https://isoweld.com.au/subprocessors.php
+"iSparks, inc.",isparks.com,Sentry,Sentry,Error monitoring Sub-processors,,2026-11-11,2026-11-29,https://isparks.com/legal/privacy/sub-processors/
+IssueCapture,issuecapture.com,OpenAI,OpenAI,AI fallback provider if configured.,See vendor terms / DPA.,2026-11-11,2026-11-29,https://issuecapture.com/subprocessors
+Issuetrak,issuetrak.com,HubSpot,Hubspot,CRM and Marketing Communications,United States,2026-11-11,2026-11-29,https://helpcenter.issuetrak.com/home/2367-subprocessors-used-by-issuetrak
+iyarn,iyarn.com,MongoDB,"MongoDB Atlas (MongoDB, Inc.)","Managed database hosting of platform data: account details, wellbeing check-in data, school/tenant configuration.","Australia (hosted on Microsoft Azure, Australia East)",2026-11-11,2026-11-29,https://iyarn.com/sub-processors/
+Jasper,jasper.ai,Productboard,Productboard,Analytics & Reporting,US,2026-11-11,2026-11-29,https://www.jasper.ai/legal/sub-processors
+JetEmail,jetemail.com,DigitalOcean,"DigitalOcean, LLC",Corporate infrastructure,USA,2026-11-11,2026-11-29,https://jetemail.com/legals/gdpr-subprocessors
+Jhourney,jhourney.io,ElevenLabs,ElevenLabs,Speech-to-text and text-to-speech,United States,2026-11-11,2026-11-29,https://jhourney.io/subprocessors
+Jobber,getjobber.com,Anthropic,Anthropic,AI Functionality,USA,2026-11-11,2026-11-29,https://www.getjobber.com/subprocessors/
+Jobsoid,jobsoid.com,OneSignal,Onesignal,,,2026-11-29,2026-11-29,https://www.jobsoid.com/subprocessors/
+Jobylon,jobylon.com,Kombo,Kombo Technologies GmbH,"API for integrations with third party data sources such as HRsystems, assessment providers, etc.",EU (Germany),2026-11-11,2026-11-29,https://www.jobylon.com/subprocessors
+Joinsmartpath,joinsmartpath.com,Calendly,Calendly,To schedule appointments with our Coaches and Advisors,,2026-11-11,2026-11-29,https://www.joinsmartpath.com/subprocessors
+Jotform,jotform.com,Amazon Web Services,Amazon Web Services,Data storage,,2026-11-11,2026-11-29,https://www.jotform.com/subprocessors/
+JSC it-partner,jsc.se,Cisco,Cisco Systems Inc,,,2026-11-11,2026-11-29,https://jsc.se/subprocessors/
+Jsonify,jsonify.com,OpenAI,"OpenAI, LLC",language models and agent runtime (US),,2026-11-11,2026-11-29,https://www.jsonify.com/legal/subprocessors
+Juble.io,juble.io,HelpScout,HelpScout,Plateforme de gestion des tickets de support et de communication client utilisée par l'équipe support de Juble.io.,,2026-11-11,2026-11-29,https://juble.io/fr/compliance/subprocessors/
+Juice Analytics,juiceanalytics.com,Anthropic,Anthropic,,,2026-11-11,2026-11-29,https://www.juiceanalytics.com/subprocessors
+Kabeen,kabeen.io,Slack,"Slack Technologies, LLC",Communication channels shared with customers who wish to use them,United States,2026-11-11,2026-11-29,https://www.kabeen.io/en/legal/subprocessors
+Kahoot!,kahoot.com,Amazon Web Services,Amazon Web Services (AWS),Hosting of core parts of the product (processing and long term storage).,Hosting in Canada. Sub-processors available here .,2026-11-11,2026-11-29,https://trust.kahoot.com/sub-processors/
+Kate Hewko,katehewko.com,Retool,Retool,Internal Tooling,USA,2026-11-11,2026-11-29,https://preloved.katehewko.com/subprocessors
+KAV Labs,kavlabs.co,Stripe,Stripe,Payment processing,United States,2026-11-11,2026-11-29,https://kavlabs.co/subprocessors
+Keelen,keelen.ai,DeepSeek,DeepSeek,"AI model provider, used when you connect a DeepSeek credential to a project.",,2026-11-11,2026-11-29,https://keelen.ai/subprocessors/
+Keeper Security,keepersecurity.com,Amazon Web Services,Amazon AWS,Cloud Infrastructure (isolated to region elected by Customer during implementation),United States Germany Ireland Japan Australia Canada,2026-11-11,2026-11-29,https://www.keepersecurity.com/legal/sub-processors/
+Kempian AI,kempian.ai,OpenAI,OpenAI,"AI processing — Candidate Matching, Resume Parsing, Job Creation Assistant",region,2026-11-11,2026-11-29,https://kempian.ai/legal/subprocessor-list/
+Kendis,kendis.io,Amazon Web Services,Amazon AWS,Kendis application and data hosting,USA,2026-11-11,2026-11-29,https://kendis.io/sub-processors/
+Keyword Ninja,keywordninja.com,Groq,"Groq, Inc.",AI-generated insights and recommendations (on eligible plans),United States,2026-11-11,2026-11-29,https://keywordninja.com/subprocessors
+Kh Lawyer,kh-lawyer.com,Meta,Facebook,,,2026-11-11,2026-11-29,https://kh-lawyer.com/2026/04/21/saas-sub-processor/
+Kiosk Wizard,kioskwizard.com,Stripe,"Stripe, Inc.",Subscription billing and payment processing,United States,2026-11-11,2026-11-29,https://www.kioskwizard.com/subprocessors
+KiqIQ,kiqiq.com,Algolia,Algolia,Future — activates once guide count exceeds search-by-navigation thresholds,,2026-11-11,2026-11-19,https://kiqiq.com/subprocessors
+Kitman Labs,kitmanlabs.com,Stripe,"Stripe Payments Europe, Limited – Ireland",Cloud-based payment processing and ecommerce,,2026-11-11,2026-11-29,https://www.kitmanlabs.com/sub-processors/
+Klapp,klapp.as,Anthropic,Claude,API): leser bilag og kontoutskrifter automatisk,,2026-11-11,2026-11-29,https://klapp.as/underdatabehandlere/
+Klarify,klarify.ca,Mixpanel,"Mixpanel, Inc.",Product analytics,European Union,2026-11-11,2026-11-29,https://www.klarify.ca/legal/subprocessors
+Klarity,klarity.ai,Google,Google,Klarity uses Google to communicate with customers and in its document processing pipeline.,,2026-11-11,2026-11-29,https://www.klarity.ai/subprocessors-fc004c0f-d8f1-43b3
+Knorex,knorex.com,Anthropic,Anthropic,AI services,US,2026-11-11,2026-11-29,https://www.knorex.com/privacy/subprocessors/
+Kobiton,kobiton.com,Mailchimp,Mailchimp,Communications,USA,2026-11-11,2026-11-18,https://kobiton.com/sub-processors/
+Kodwise,kodwise.org,Google Drive,Google Drive (Workspace),Trial-lesson recording storage,US,2026-11-11,2026-11-26,https://kodwise.org/en/subprocessors/
+Kognitiv,kognitiv.com,Amazon Web Services,"Amazon Web Services, Inc.",,,2026-11-11,2026-11-29,https://www.kognitiv.com/legal/subprocessors
+Kontera,kontera.ch,Intuit,Intuit Inc. (Mailchimp),"Marketing-E-Mails, Newsletter","Mountain View, CA 94043, USA",2026-11-11,2026-11-29,https://kontera.ch/legal/docs/subprocessors/
+Koskinen & Co,koskinen.co,Linear,Linear,Project management (US),,2026-11-11,2026-11-29,https://koskinen.co/legal/sub-processors/
+Kraken,kraken.tech,Anthropic,"Anthropic Ireland, Ltd.",Artificial intelligence provider,,2026-11-11,2026-11-29,https://www.kraken.tech/legal/subprocessors
+Kranth,kranth.com,Google,Google,Google sign-in (OAuth),US,2026-11-11,2026-11-29,https://kranth.com/subprocessors
+Kylon,kylon.io,Deepgram,Deepgram,speech-to-text,United States,2026-11-11,2026-11-29,https://kylon.io/subprocessors
+Kyuda,kyuda.io,Sentry,Sentry,,,2026-11-11,2026-11-29,https://docs.kyuda.io/privacy-and-security/subprocessors
+L'AGENCE at last,lagence.com,Alloy Automation,Alloy Automation,Workflow automation and integration platform,USA,2026-11-11,2026-11-29,https://atlast.lagence.com/subprocessors
+Laioutr,laioutr.com,Anthropic,"Anthropic, PBC (USA)","AI-assisted editing in Cockpit / Studio — after opt-in, Claude can access a project and edit frontend layout and content",USA (SCCs),2026-11-11,2026-11-29,https://docs.laioutr.com/offering/trust-center/subprocessors
+LakeSail,lakesail.com,Microsoft,Microsoft Corporation,Cloud Service Provider,United States,2026-11-11,2026-11-29,https://lakesail.com/legal/lakesail-subprocessors/
+Lapsite,lapsite.com,Google,Google LLC,"Analytics, reCAPTCHA spam prevention, and selected AI/security APIs",,2026-11-11,2026-11-29,https://www.lapsite.com/subprocessors
+Larmbox,larmbox.com,Google,Google LLC,Infrastructure Service Provider,United States,2026-11-11,2026-11-29,https://www.larmbox.com/legal/subprocessors
+Lavesy,lavesy.de,Stripe,"Stripe Payments Europe, Ltd.",Payment processing & billing of the paid plans (Lavesy itself is the controller for this),"EU (Ireland), transfer to the USA possible",2026-11-11,2026-11-29,https://lavesy.de/en/subprocessors
+LavX Managed Systems,lavx.hu,OpenRouter,OpenRouter B.V.,LLM gateway,"NL, US sub-processors",2026-11-11,2026-11-29,https://lavx.hu/trust/subprocessors
+Layout Mobile,layoutmobile.com,OpenAI,OpenAI,AI-powered features and internal tooling support.,,2026-11-11,2026-11-29,https://layoutmobile.com/subprocessors
+Le Garçon Gerência,legarcon.io,Google Maps,Google Maps,Geocodificação e exibição de mapas,,2026-11-11,2026-11-29,https://gerencia.legarcon.io/suboperadores
+Lead Friendly,leadfriendly.com,Twilio,Twilio,"Standby telephone carrier, used only if the primary carrier (Telnyx) has an outage",United States,2026-11-14,2026-11-29,https://www.leadfriendly.com/legal/subprocessors
+LeadQor,leadqor.com,Stripe,"Stripe, Inc.",Payment processing (Stripe Connect),United States,2026-11-11,2026-11-29,https://leadqor.com/legal/subprocessors
+LeadTale,leadtale.com,MongoDB,"MongoDB, Inc.",Primary database and search,USA,2026-11-11,2026-11-29,https://leadtale.com/subprocessors
+Lean Group,leangroup.com,Google Gemini,Gemini,LLM inference — processes prompts for AI reasoning and output generation,USA (primary); EU residency available on request,2026-11-11,2026-11-29,https://www.leangroup.com/subprocessors
+Learning Technologies Group,ltgplc.com,Amazon Web Services,Amazon Web Services,"Cloud Hosting, AI-enabled functionality",Germany USA (client choice),2026-11-11,2026-11-29,https://ltgplc.com/sub-processor-list/
+Leftclick AG,leftclick.ch,Cloudflare,Cloudflare,"CDN, web application firewall, bot protection, web analytics",USA,2026-11-11,2026-11-29,https://leftclick.ch/en/unterauftragsverarbeiter
+Legal Sifter,legalsifter.com,OpenAI,OpenAI,Large Language Models (LLM) and other API services used by the ReviewPro application.,,2026-11-11,2026-11-29,https://www.legalsifter.com/subprocessors/
+Legalithm,legalithm.com,PostHog,PostHog,Product analytics and event telemetry,EU cloud (Frankfurt),2026-11-11,2026-11-29,https://www.legalithm.com/en/legal/subprocessors
+Lens School Evaluation,schoolevaluation.co.uk,Microsoft,Microsoft Corporation (Azure Active Directory),Identity provider for sign-in via Microsoft 365,"EU / Global, per Microsoft's data residency",2026-11-11,2026-11-29,https://www.schoolevaluation.co.uk/subprocessors.html
+Lenz,lenz.io,WorkOS,WorkOS,A pseudonymous account identifier and connection details,United States,2026-11-11,2026-11-29,https://lenz.io/subprocessors
+Level AI,thelevel.ai,Deepgram,DeepGram,,,2026-11-11,2026-11-29,https://trust.thelevel.ai/subprocessors
+LicenseSeat,licenseseat.com,Cloudflare,Cloudflare,"CDN, TLS termination, DDoS mitigation, object storage",USA / global edge network,2026-11-11,2026-11-29,https://licenseseat.com/legal/subprocessors
+LiftLab,liftlab.com,Salesforce,Salesforce.com,CRM,"San Francisco, CA - USA",2026-11-11,2026-11-29,https://liftlab.com/subprocessors/
+Lingo Live,lingolive.com,Bugsnag,"Bugsnag, Inc","Log Analysis, Application Error Detection",United States,2026-11-11,2026-11-29,https://www.lingolive.com/legal/subprocessors/
+Linkd,linkdhq.com,Stripe,Stripe stripe.com,Payment processing for subscription billing. Linkd never stores payment card information directly.,US,2026-11-11,2026-11-29,https://www.linkdhq.com/subprocessors
+LinkForty,linkforty.com,Anthropic,Anthropic,Dashboard AI assistant,United States,2026-11-11,2026-11-29,https://linkforty.com/sub-processors/
+Linkly,linklyhq.com,Crisp,Crisp,Customer support conversations,European Union,2026-11-11,2026-11-29,https://linklyhq.com/support/subprocessors
+Lippy AI,lippy.ai,Twilio,Twilio,"SMS, voice calling, and telecommunications services",United States,2026-11-11,2026-11-29,https://www.lippy.ai/subprocessors
+LiteTracker,litetracker.com,Freshworks,Freshworks,Freshdesk customer support ticketing,,2026-11-11,2026-11-29,https://litetracker.com/blog/notice-of-updates-to-the-tracker-subprocessor-list/
+LittleAIMaster,littleaimaster.com,Anthropic,Anthropic PBC,"AI tutor (Byte) responses, project critique, prompt lab, safety classification",United States,2026-11-11,2026-11-29,https://littleaimaster.com/subprocessors
+LiveRamp,liveramp.fr,Amazon Web Services,Amazon Web Services EMEA,SARL,,2026-11-11,2026-11-29,https://liveramp.fr/gdpr-subprocessors/
+Lixor,lixor.ai,Anthropic,"Anthropic, PBC",AI used by Lixor staff in internal support and operations tools,USA,2026-11-11,2026-11-29,https://www.lixor.ai/legal/subprocessors
+Localizejs,localizejs.com,Cloudflare,"Cloudflare, Inc.",,,2026-11-11,2026-11-29,https://localizejs.com/legal/service-providers
+LookLook,looklook.app,Amazon Web Services,AWS,Database,US,2026-11-11,2026-11-29,https://admin.looklook.app/sub-processors
+Lookuptax.com,lookuptax.com,Pipedrive,Pipedrive,CRM system used to manage customer relationships and communications.,United States,2026-11-11,2026-11-29,https://www.lookuptax.com/sub-processors
+LuxAI S.A.,luxai.com,Microsoft 365,Microsoft 365,"communication and collaboration tools for support, onboarding, and operations.",EU,2026-11-11,2026-11-29,https://luxai.com/subprocessors/
+lyynx,lyynx.com,OpenAI,"OpenAI, Inc.",AI-powered reference matching to help vendors find relevant customer references,United States,2026-11-11,2026-11-29,https://lyynx.com/subprocessors
+Machinations,machinations.io,Google,Google (Gemini API),AI model processing for the AI features,US and other countries where Google operates,2026-11-11,2026-11-29,https://machinations.io/subprocessors
+Mailcoach,mailcoach.app,Slack,"Slack Technologies, LLC",Slack DPA,,2026-11-11,2026-11-29,https://www.mailcoach.app/subprocessors/
+Mailtrap,mailtrap.io,Slack,Slack Technologies Inc,Communication,The United States,2026-11-11,2026-11-29,https://mailtrap.io/sub-processors/
+Maison,maison.cx,OpenAI,OpenAI (ChatGPT API / Enterprise),,,2026-11-11,2026-11-29,https://www.maison.cx/subprocessors
+MakeCommerce,makecommerce.net,Slack,"Slack Technologies, Inc.",Internal team communication.,,2026-11-11,2026-11-29,https://makecommerce.net/data-sub-processors/
+Map of Ag,mapof.ag,HubSpot,Hubspot,,,2026-11-11,2026-11-29,https://mapof.ag/sub-processors/
+Mapperoni,mapperoni.com,Hetzner,Hetzner Online GmbH,Hosts the production application and PostgreSQL database; provides S3-compatible storage for encrypted database backups.,Germany,2026-11-11,2026-11-29,https://www.mapperoni.com/subprocessors
+Mapxus,mapxus.com,Linear,"Linear Orbit, Inc. (Linear)",Issue tracking and support ticketing,Linear US infrastructure,2026-11-26,2026-11-29,https://www.mapxus.com/legal/sub-processors
+Mark My Words,markmywords.au,Xero,Xero,"accounting and invoicing data, processed in the United States",,2026-11-11,2026-11-29,https://markmywords.au/legal/sub-processors
+Martussolutions,martussolutions.com,OpenAI,OpenAI,"Natural-language processing for Martus Intelligence (in-app help, report building, and financial questions)",United States,2026-11-11,2026-11-29,https://www.martussolutions.com/subprocessors
+MASAT,masat.ro,Amazon Web Services,Amazon Web Services,Data processed: all data stored in the MASAT application.,Place of processing: European Union.,2026-11-11,2026-11-29,https://masat.ro/sub-processors/
+Maskbreak,maskbreak.com,Have I Been Pwned,Have I Been Pwned,Password breach check via k-anonymity,Global service; receives no personal data,2026-11-11,2026-11-26,https://maskbreak.com/sub-processors
+MasterControl,mastercontrol.com,Elastic,"Elasticsearch, Inc.",Search engine functionality,Global,2026-11-11,2026-11-29,https://www.mastercontrol.com/privacy/sub-processors/
+Matterport,matterport.com,Microsoft Teams,Microsoft Teams,Collaboration and Communication,USA,2026-11-11,2026-11-29,https://matterport.com/legal/matterport-subprocessors
+Maxemail,xtremepush.com,MessageBird,MessageBird B.V.,SMS message gateway,EEA,2026-11-11,2026-11-29,https://docs.maxemail.xtremepush.com/docs/data-subprocessors
+Maxio,maxio.com,Anthropic,"Anthropic, PBC",AI-Assisted Business operations,"San Francisco, CA",2026-11-11,2026-11-29,https://www.maxio.com/subprocessors
+MAXQDA,maxqda.com,Google Cloud,Google Cloud EMEA Limited,Customer-provided data will be deleted promptly once processing is no longer required.,of Personal Data Processing,2026-11-11,2026-11-29,https://www.maxqda.com/subprocessors
+Maybe,maybetech.com,Datadog,DataDog,Software performance & error monitoring,US,2026-11-11,2026-11-29,https://www.maybetech.com/privacy-subprocessors
+McCready Law,mccreadylaw.com,WP Engine,WP Engine,,,2026-11-11,2026-11-29,https://mccreadylaw.com/subprocessor-list/
+Media Design,mediadesignro.ro,Stripe,Stripe,Procesare plăți online (la intrarea în vigoare a modulului de plăți),,2026-11-11,2026-11-29,https://mediadesignro.ro/legal/subprocessors
+MedicalRide.org,medicalride.org,OpenAI,OpenAI Services Agreement,OpenAI business terms covering DPA incorporation and PHI restrictions.,,2026-11-11,2026-11-29,https://medicalride.org/subprocessors
+Megapromoting,megapromoting.com,Anthropic,"Anthropic, PBC",Funcțiile AI: generarea întrebărilor (Pro și peste) și întrebările de clarificare (Business și Agency),,2026-11-11,2026-11-29,https://forms.megapromoting.com/sub-processors
+Meisterplan,meisterplan.com,Mailgun,"Mailgun Technologies, Inc.",,,2026-11-11,2026-11-29,https://meisterplan.com/trust-center/subprocessors/
+MemberNova,membernova.com,Atlassian,Atlassian,Software ticketing and internal documentation,United States,2026-11-11,2026-11-29,https://membernova.com/page/list-of-sub-processors/
+Mentimeter,mentimeter.com,Imgix,Imgix,Image caching and rendering - part of presentation contents,"423 Tehama St, San Francisco, CA 94103, USA",2026-11-11,2026-11-29,https://www.mentimeter.com/trust/legal/subprocessors
+Microbizz,microbizz.com,PostHog,PostHog Inc.,Registrering og analyse af brugernes anvendelse af Microbizz,,2026-11-11,2026-11-29,https://micropedia.microbizz.com/legal/underdatabehandlere
+Midpage,midpage.ai,Elastic,Elastic,Search hosted indexes,United States,2026-11-11,2026-11-29,https://www.midpage.ai/subprocessors
+MillionVerifier,millionverifier.com,Google Gemini,Google Gemini,,,2026-11-11,2026-11-29,https://www.millionverifier.com/service-providers-recipients-and-subprocessors/
+Mimirsystems,mimirsystems.ai,Google Cloud,Google Cloud Platform,Infrastructure and hosting,United States,2026-11-11,2026-11-29,https://ask.mimirsystems.ai/subprocessors
+Mind,mind.com,DeepL,DeepL SE,Dokumentenübersetzung,DE,2026-11-11,2026-11-29,https://mind.com/de/legal/subprocessors
+Mindlercare,mindlercare.com,Microsoft,Microsoft Corporation (Microsoft OneDrive),Client management,Within EU or UK,2026-11-11,2026-11-29,https://mindlercare.com/legal-information/sub-processors/
+Minter.io,minter.io,Intercom,Intercom R&D,Customer Support,Ireland,2026-11-11,2026-11-29,https://minter.io/subprocessors
+Miracleml,miracleml.com,Amazon Web Services,"Amazon Web Services, Inc.",Infrastructure provider,,2026-11-11,2026-11-29,https://miracleml.com/legal/subprocessors
+Mission Control by Stranded,runmctrl.com,OpenAI,OpenAI,AI-powered insights and business intelligence,United States,2026-11-11,2026-11-29,https://runmctrl.com/legal/subprocessors
+Mixpanel,mixpanel.com,HubSpot,"HubSpot, Inc.",HubSpot provides customer relationship management services.,USA,2026-11-11,2026-11-29,https://mixpanel.com/legal/subprocessor-list/
+MnemoShare,mnemoshare.com,DigitalOcean,DigitalOcean,Compute / hosting of the SaaS instance,United States,2026-11-11,2026-11-29,https://mnemoshare.com/trust/subprocessors
+ModelCop,modelcop.ai,Anthropic,Anthropic,AI model inference for analysis and agent reasoning (no training on customer data),United States,2026-11-11,2026-11-29,https://console.modelcop.ai/sub-processors
+Modern Treasury,moderntreasury.com,Google,Google LLC,,,2026-11-11,2026-11-29,https://www.moderntreasury.com/legal/subprocessor-list
+Modularfinance,modularfinance.com,DigitalOcean,Digital Ocean DPF,Server space provider,Data centers located in the EU,2026-11-11,2026-11-29,https://terms.modularfinance.com/docs/subprocessors
+MTDT.io,mtdt.io,Google,Google LLC,"Language model inference (Gemini), used for deployment description generation",United States,2026-11-11,2026-11-29,https://docs.mtdt.io/docs/legal-information/subprocessors/
+Mumara,mumara.com,Cloudflare,"Cloudflare, Inc.","CDN, DDoS protection, edge security, DNS, and edge compute for the Mumara marketing site and customer-facing assets.",Global (US-headquartered),2026-11-11,2026-11-29,https://www.mumara.com/legal/sub-processors/
+Murf,murf.ai,AssemblyAI,"AssemblyAI, Inc.",Speech to text conversion,USA,2026-11-11,2026-11-29,https://murf.ai/legal/sub-processors
+Murmur,murmursearch.com,Tavily,Tavily,Secondary web search provider used by audit specialists.,US.,2026-11-11,2026-11-29,https://murmursearch.com/legal/subprocessors
+MyCustomsInfo®,mycustomsinfo.com,Xero,Xero,Billing contacts and invoice details.,United Kingdom,2026-11-11,2026-11-29,https://mycustomsinfo.com/legal/sub-processors
+MyTime.com,mytime.com,Deepgram,Deepgram,Call transcription services.,United States,2026-11-11,2026-11-29,https://www.mytime.com/terms/subprocessors
+N8N,n8n.io,Modal,"Modal Labs, Inc.",AI inference provider,US,2026-11-11,2026-11-29,https://n8n.io/legal/sub-processors/
+Napkin AI,napkin.ai,Cloudflare,"Cloudflare, Inc.",Bot detection and account-protection services through Cloudflare Turnstile,United States,2026-11-11,2026-11-29,https://www.napkin.ai/sub-processors/
+Nathan O'Connor,nathanoconnor.co.uk,Anthropic,Anthropic (Claude API),AI content audits and analysis,United States,2026-11-11,2026-11-29,https://www.nathanoconnor.co.uk/sub-processors
+NebulaHex,nebulahex.com,Meta,"Meta Platforms, Inc.","Customer connects WhatsApp, Instagram, or Messenger channel",Per Meta's regional infrastructure,2026-11-11,2026-11-29,https://nebulahex.com/subprocessors
+Neeto,neeto.com,OpenAI,OpenAI,"Speech recognition, summaries & AI assistance",USA,2026-11-11,2026-11-29,https://www.neeto.com/legal/subprocessors
+Nelavio,nelavio.com,Google,Google,"tokeny OAuth, tożsamość logowania, dane Google Search Console, dane Google Analytics 4, dane Google Business Profile",,2026-11-11,2026-11-29,https://nelavio.com/legal/subprocessors
+Nerd Notes,nerd-notes.com,OpenAI,OpenAI,AI problem-solving and grading (submitted content only),United States,2026-11-11,2026-11-29,https://nerd-notes.com/subprocessors/
+Neshys,neshys.com,Amazon Web Services,Amazon Web Services (AWS),File storage (S3),European Union,2026-11-11,2026-11-29,https://neshys.com/legal/subprocessors
+Nested Knowledge,nested-knowledge.com,HubSpot,HubSpot,https://legal.hubspot.com/legal-center,"MA, United States",2026-11-11,2026-11-29,https://about.nested-knowledge.com/docs/third-party-services-and-subprocessors-policy/
+Netstream,netstream.ch,Sentry,"Functional Software, Inc. (Sentry)",Fehler- und Diagnosemeldungen bei Streaming-Dienstleistungen. Bearbeitung beim Anbieter,,2026-11-11,2026-11-29,https://netstream.ch/unterauftragsbearbeitung/
+Neurolabs,neurolabs.ai,Google Vertex AI,Google Vertex AI (Gemini),AI-assisted recognition and enrichment tasks,,2026-11-11,2026-11-29,https://www.neurolabs.ai/legal-subprocessors
+Nevis,neviswealth.com,Anthropic,"Anthropic, PBC",AI provider,USA,2026-11-11,2026-11-29,https://www.neviswealth.com/subprocessors/
+Nextriad,nextriad.ai,Google Cloud,Google Cloud and Google Workspace,Cloud infrastructure and business productivity,,2026-11-11,2026-11-29,https://nextriad.ai/subprocessors
+Nintex,nintex.com,Twilio,Twilio,SMS Service Provider,United States,2026-11-11,2026-11-29,https://www.nintex.com/legal/nintex-subprocessors/
+Noli AI,noliai.com,Zernio,Zernio,Publishing approved posts to social accounts a customer connects through Noli Marketing or the Chief of Staff.,United States,2026-11-11,2026-11-29,https://noliai.com/legal/sub-processors
+noodlbox,noodlbox.io,Cloudflare,Cloudflare,"CDN, WAF, DDoS protection, object storage (R2), DNS",Global (R2 storage: Western Europe),2026-11-11,2026-11-29,https://www.noodlbox.io/subprocessors
+Norcaster,norcaster.com,Voyage AI,Voyage AI (when enabled) Customer-configured,Embeddings and semantic retrieval,US,2026-11-26,2026-11-29,https://www.norcaster.com/trust/subprocessors
+Norcube,norcube.com,Fly.io,Fly.io,Norcube CMS live preview sandboxes,EU (Frankfurt),2026-11-11,2026-11-29,https://norcube.com/subprocessors/
+Nowsta,nowsta.com,Databricks,Databricks,Data insights,,2026-11-11,2026-11-29,https://nowsta.com/subprocessor/
+NSOffice.AI,nsoffice.ai,xAI,xAI Corp.,AI model inference,,2026-11-11,2026-11-29,https://nsoffice.ai/policy/sub-processor-list
+Nubbo,nubbo.app,Anthropic,"Anthropic (Anthropic Ireland, Limited)","Nubbo AI service, only if you have given your consent.",US and other countries.,2026-11-13,2026-11-29,https://nubbo.app/subprocessors/
+Nurion,nurion.com,OpenAI,OpenAI,"Last-resort fallback for classifying in-app feedback, only when both self-hosted models are unavailable",United States,2026-11-11,2026-11-29,https://nurion.com/legal/subprocessors
+Nutanix,nutanix.com,Microsoft,Microsoft Corporation,Fornecedor de plataforma para comunicação de suporte. A política de privacidade da Microsoft pode ser revisada aqui .,,2026-11-11,2026-11-29,https://www.nutanix.com/pt_br/trust/subprocessors
+OBAM,obam.dev,Supabase,Supabase,"Application database, authentication, file/object storage, and operational backend services.",EU project hosting where configured by OBAM.,2026-11-11,2026-11-29,https://obam.dev/legal/subprocessors
+Occupli,occupli.com,Microsoft Teams,Microsoft Teams,Online Webinar Training,,2026-11-11,2026-11-29,https://occupli.com/sub-processors/
+Oconee,oconeeruntime.com,Google Analytics,Google Analytics,Marketing website analytics,United States,2026-11-11,2026-11-29,https://www.oconeeruntime.com/trust/subprocessors
+Omnia,omniaintranet.com,Anthropic,Anthropic,AI assistant services used in support and internal work,United States,2026-11-29,2026-11-29,https://www.omniaintranet.com/trust-center/sub-processors/
+Omnibo,omnibo.ai,Google,Google,Runs its models through the Gemini API.,,2026-11-11,2026-11-29,https://www.omnibo.ai/legal/sub-processors
+Omnilys,omnilys.com,Anthropic,"Anthropic, PBC",Claude AI Model — runs inference on your data summary to produce findings,USA,2026-11-11,2026-11-29,https://omnilys.com/subprocessors
+Onatlas,onatlas.com,Calendly,Calendly,For scheduling meetings with clients,AWS & Google Cloud Platform- (USA),2026-11-11,2026-11-29,https://www.onatlas.com/terms/privacy-policy/subprocessors
+one-touch,onetouchhealth.net,Microsoft Azure,Microsoft Azure,Cloud computing and storage services,"United States One Microsoft Way, Redmond, WA 98052, USA",2026-11-11,2026-11-29,https://www.onetouchhealth.net/sub-processor-register/
+OneFinOps,onefinops.com,HubSpot,HubSpot,CRM (sales and marketing),EU / US,2026-11-11,2026-11-29,https://onefinops.com/trust/sub-processors
+Onplana,onplana.com,Anthropic,"Anthropic, PBC","Claude API, AI features (risk detection, plan generation, status reports, in-app chat).",United States.,2026-11-11,2026-11-29,https://onplana.com/subprocessors
+Open Doors,opendoors.ai,Twilio,Twilio Inc.,"SMS, MMS, and voice connectivity.",US / EU,2026-11-11,2026-11-29,https://opendoors.ai/privacy-and-security/subprocessors
+Opencard,opencard.io,Intercom,Intercom,Click here to read more about European Commission adequacy decision for safe and trusted EU-US data flows,Provider of support service - data stored in US.,2026-11-11,2026-11-29,https://opencard.io/sub-processors
+OpenClaw To Business,clawtobusiness.com,Railway,Railway,Application hosting and PostgreSQL/Redis databases,US,2026-11-11,2026-11-29,https://clawtobusiness.com/sub-processors
+OpenCultureBot,openculturebot.com,Google,Google LLC,,,2026-11-11,2026-11-29,https://www.openculturebot.com/sub-processors
+OpsDuty,opsduty.io,Twilio,Twilio Inc,"SMS and voice notifications, incoming call numbers.",United States.,2026-11-11,2026-11-29,https://opsduty.io/security/subprocessors/
+Optiplan,optiplan.se,Aiven,Aiven Oy,Meddelandeinfrastruktur,,2026-11-11,2026-11-29,https://www.optiplan.se/subprocessors
+Opus Clip,opus.pro,OpenAI,OpenAI,,,2026-11-19,2026-11-29,https://trust.opus.pro/subprocessors
+Origin Technology,originhq.com,Linear,"Linear Orbit, Inc.",Issue tracking and customer bug-report intake,United States,2026-11-26,2026-11-29,https://www.originhq.com/legal/sub-processor-list
+Oris Connect,oris-connect.com,GitLab,GitLab,Source Code & CI/CD,,2026-11-11,2026-11-29,https://www.oris-connect.com/en/legal/subprocessors
+Other Me,pophastalabs.com,Anthropic,Anthropic,Language-model inference.,United States,2026-11-11,2026-11-29,https://www.pophastalabs.com/sub-processors/
+OurNews,ournews.school,Vercel,Vercel Inc.,"DNS, and the marketing website",United States (primary); see entry,2026-11-11,2026-11-29,https://ournews.school/trust/sub-processors
+Ovation Up,ovationup.com,Stripe,"Stripe, Inc.",Payment Processing Services,USA,2026-11-11,2026-11-29,https://ovationup.com/subprocessors/
+OverAI,overai.com,Anthropic,Anthropic,,,2026-11-11,2026-11-29,https://overai.com/subprocessors/
+Overwolf,overwolf.com,Freshdesk,Freshdesk,고객 지원 관리,,2026-11-11,2026-11-29,https://legal.overwolf.com/ko/docs/overwolf/third-party-sub-processors/
+Ovivio,ovivio.com,GoCardless,GoCardless,Direct debit payment processing of payments to Ovivio. Where required with the use of an appropriate Transfer Mechanism.,Europe and the USA,2026-11-11,2026-11-29,https://ovivio.com/uk/legal/sub-processor/
+Ovoform,ovoform.com,xAI,xAI,"artificial intelligence features, including form generation, analysis, document drafting, and voice",,2026-11-12,2026-11-29,https://ovoform.com/legal/subprocessors
+Paczesny Analytics,blonie.cloud,Groq,"Groq, Inc.","AI inference for funnel suggestions over aggregated, non-personal event paths.",United States,2026-11-11,2026-11-29,https://analytics.blonie.cloud/sub-processors
+Pad,getpad.dev,Stripe,"Stripe, Inc.","Payment processing, subscription billing, tax calculation",United States (EU-US DPF certified),2026-11-11,2026-11-29,https://www.getpad.dev/subprocessors
+Palosanto,palosanto.ai,Meta,"Meta Platforms, Inc. (Facebook Pixel)","Ads measurement, conversion tracking, and remarketing.",Global,2026-11-11,2026-11-29,https://www.palosanto.ai/palo-santo-ai-sub-processors
+Pane,pane.money,PostHog,PostHog,Product analytics,United States,2026-11-11,2026-11-29,https://pane.money/sub-processors
+PantoSource,pantosource.com,LinkedIn,LinkedIn,Analytics and analysis,,2026-11-11,2026-11-29,https://www.pantosource.com/sub-processors
+Parallels,parallels.com,NetSuite,Netsuite Inc.,Financial systems and accounting,"Redwood Shores, CA 94065",2026-11-11,2026-11-29,https://www.parallels.com/about/legal/sub-processors/
+Particularly,particular.ly,Vercel,Vercel,Infrastructure,United States (Global Edge Network),2026-11-11,2026-11-17,https://particular.ly/sub-processors
+PatchOn,patchon.jp,Slack,Slack,お問い合わせフォームの内容（氏名・メールアドレス・本文）の社内通知、および技術対応の連絡（Slack Connect を利用する場合）。,,2026-11-11,2026-11-29,https://patchon.jp/subprocessors
+Payanalytics,payanalytics.com,Amazon Web Services,Amazon Web Services EMEA Sàrl,,,2026-11-11,2026-11-29,https://www.payanalytics.com/trust-center/approved-subprocessors-04-24
+Pentera,pentera.io,MongoDB,MongoDB,SaaS DB provider and DB key management,EU,2026-11-11,2026-11-29,https://pentera.io/legal-hub/pentera-sub-processor-list/
+PersonaStack,personastack.ai,Stripe,Stripe,Subscription payment processing,,2026-11-11,2026-11-29,https://personastack.ai/legal/subprocessors/
+Petegabi,petegabi.com,Amazon Web Services,AWS,Cloud infrastructure and storage,"United States, Europe, Asia",2026-11-11,2026-11-29,https://rebecca.petegabi.com/ai-recruiter-rebecca/legal/subprocessors
+Phasoric,phasoric.com,Stripe,Stripe,"Processes payments, subscriptions, invoices, taxes, refunds, and related commercial identifiers.",,2026-11-11,2026-11-29,https://phasoric.com/policies/subprocessors
+Phera,phera.io,OpenAI,OpenAI,LLM and Whisper speech-to-text (where used),United States,2026-11-11,2026-11-29,https://www.phera.io/legal/sub-processors
+Phocas Software,phocassoftware.com,Elastic,Elastic.io,,,2026-11-11,2026-11-29,https://www.phocassoftware.com/legal-center/subprocessors
+Phonic speech-to-speech models,phonic.ai,PostHog,Posthog,Product analytics and session replay,United States,2026-11-11,2026-11-29,https://phonic.ai/legal/subprocessors
+Pigfox,pigfox.com,Serper,Serper,"The name and claimed role you enter into TraceCheck, as a search query",,2026-11-11,2026-11-29,https://pigfox.com/subprocessors
+Pilotium,pilotium.cc,Meta,Meta Platforms Ireland Limited,"Facebook, Instagram and Meta Lead Ads delivery for EEA-established advertisers; Custom Audience matching.",Ireland (EEA),2026-11-11,2026-11-29,https://pilotium.cc/legal/subprocessors/
+Pin Drop,pindrop.it,Anthropic,Anthropic,,,2026-11-11,2026-11-29,https://pindrop.it/trust/subprocessors
+Pipe17,pipe17.com,OpenAI,OpenAI,L.L.C.,,2026-11-11,2026-11-29,https://pipe17.com/subprocessors/
+Pitchroom,pitchroom.net,Scaleway SAS,Scaleway,"Cloud-hosting, CDN og infrastruktur Cloud hosting, CDN, and infrastructure","Amsterdam, Holland (EU) Amsterdam, Netherlands (EU)",2026-11-11,2026-11-29,https://www.pitchroom.net/subprocessors
+PixelFaerie,pixelfaerie.com,Microsoft Azure,Microsoft Azure,"Cloud hosting and infrastructure for the Saije Platform, including storage and backup of Client Content and account data",European Union; Middle East & Africa; United States,2026-11-11,2026-11-26,https://pixelfaerie.com/pf-sub-processors.html
+Pixop,pixop.com,Intercom,Intercom,"Support chat, and material you supply through it",United States,2026-11-11,2026-11-29,https://www.pixop.com/sub-processors
+Planner5D,planner5d.com,LangChain,LangChain LangSmith,AI chat tracing,USA,2026-11-26,2026-11-29,https://planner5d.com/pages/subprocessors-list
+Plasmic data,plasmic.app,Google Cloud,Google Cloud,Hosting provider for services and data. Identity provider for Google sign-in. AI model provider for AI features.,,2026-11-11,2026-11-29,https://docs.plasmic.app/learn/subprocessors/
+PlaybookUX,playbookux.com,Anthropic,"Anthropic (California, United States)","Data processed: Participant demographics, test script, transcripts",,2026-11-11,2026-11-29,https://www.playbookux.com/data-subprocessors/
+Playful,playful.app,Google,Google LLC (Gemini API),"AI models behind Playful's AI features, such as generating and editing Apps and images.",United States,2026-11-11,2026-11-29,https://playful.app/terms-and-conditions/subprocessors
+Plumsail,plumsail.com,Anthropic,Anthropic,Forms,USA,2026-11-11,2026-11-29,https://plumsail.com/sub-processors/
+Plutio,plutio.com,Anthropic,"Anthropic, PBC",Helps our team draft replies to support messages. Receives the conversation it drafts for.,United States,2026-11-11,2026-11-29,https://www.plutio.com/legal/sub-processors
+Pogo Technologies,joinpogo.com,Anthropic,Anthropic Claude,"Chat models, text generation, AI analysis",,2026-11-11,2026-11-29,https://trust.joinpogo.com/subprocessors
+Polizzavitaconbonus,polizzavitaconbonus.it,Meta,Meta (Facebook) Pixel,"Misurazione delle campagne e retargeting, attivato solo previo consenso",,2026-11-11,2026-11-29,https://www.polizzavitaconbonus.it/subprocessori
+Polyaxon,polyaxon.com,Google Cloud,Google Cloud Platform (Google LLC),Application Hosting,EU,2026-11-11,2026-11-29,https://polyaxon.com/security/subprocessors/
+Polylane,polylane.com,Anthropic,Anthropic,Model inference,,2026-11-11,2026-11-29,https://polylane.com/subprocessors/
+Pondral,pondral.com,OpenAI,OpenAI (ChatGPT),AI visibility analysis engine,United States,2026-11-11,2026-11-29,https://pondral.com/sub-processors
+Post Affiliate Pro,postaffiliatepro.com,Intuit,Intuit,Quality Unit uses MailChimp to provide ticketing and e-mailing functionality.,,2026-11-11,2026-11-29,https://www.postaffiliatepro.com/gdpr/subprocessors/
+Praesidia,praesidia.ai,Amazon Web Services,Amazon RDS,"The platform's relational database, with its automated backups","eu-central-1 (Frankfurt, Germany)",2026-11-11,2026-11-29,https://praesidia.ai/legal/subprocessors
+Preferium,preferium.com,Sentry,"Sentry, Inc.",Data-minimised error and performance monitoring,EU/US; DPF and/or SCC,2026-11-11,2026-11-29,https://preferium.com/subprocessors
+Privacy Bee,privacybee.com,Monday.com,Monday.com,Internal workflow management and operational coordination.,United States,2026-11-11,2026-11-29,https://privacybee.com/subprocessors/
+Privacyenhancingtech,privacyenhancingtech.org,Linode LLC,"Linode LLC (Akamai Technologies, Inc.)",Cloud hosting,United States,2026-11-11,2026-11-29,https://lists.privacyenhancingtech.org/static/subprocessors
+Product Fruits,productfruits.com,"Peaberry Software, Inc.","Peaberry Software, Inc. (Customer.io)","Marketing, newsletters",EU data center,2026-11-11,2026-11-29,https://productfruits.com/policies/subprocessors
+Productlane,productlane.com,Replicate,"Replicate, Inc.","AI vision on help center screenshots to place annotations, when enabled",US,2026-11-11,2026-11-29,https://productlane.com/legal/dpa#subprocessors
+ProductLift,productlift.dev,Hetzner,Hetzner Online GmbH,Primary application hosting & infrastructure,"Falkenstein, Germany (EEA)",2026-11-11,2026-11-29,https://www.productlift.dev/legal/subprocessors/
+PROJECTIE,projectie.com,"Amazon.com, Inc",Amazon LLC,Voor een klein aantal websites met specifieke eisen omtrent veiligheid en belasting maken wij gebruik van Amazon AWS.,,2026-11-11,2026-11-29,https://projectie.com/subverwerkers
+ProjectMaat,projectmaat.ai,Moneybird B.V.,Moneybird,"Facturatie, abonnementen en automatische incasso (bedrijfsnaam, factuuradres, e-mailadres, btw-nummer)",,2026-11-11,2026-11-29,https://www.projectmaat.ai/subprocessors
+promptev,promptev.ai,Google Cloud,Google Cloud Platform,"Cloud infrastructure, compute, storage, database hosting, in-memory cache and task queue",United States (us-east4),2026-11-11,2026-11-29,https://promptev.ai/sub-processors/
+Proofpoint,proofpoint.com,Grafana Labs,Grafana,,,2026-11-26,2026-11-29,https://www.proofpoint.com/jp/legal/trust/subprocessors
+Propeter,propeter.com,Twilio,Twilio Inc. (twilio.com),"SMS and WhatsApp messages (booking alerts, one-time passcodes, loyalty notifications)",United States,2026-11-11,2026-11-29,https://propeter.com/legal/sub-processors/
+ProTek,protek.team,Vercel,Vercel,website and application hosting.,,2026-11-11,2026-11-29,https://protek.team/subprocessors
+Provider Passport,providerpassport.co,Google,Google LLC,,,2026-11-11,2026-11-29,https://providerpassport.co/subprocessors
+Prozly,prozly.ai,Supabase,Supabase,"Database, authentication, and file storage for the application",/ safeguards,2026-11-11,2026-11-29,https://prozly.ai/subprocessors
+PubHive,pubhive.com,Microsoft,Microsoft Corporation,Cloud Computing Services Provider,[ United States ],2026-11-11,2026-11-29,https://pubhive.com/subprocessors
+Publish Now,publishnow.app,TikTok,TikTok (ByteDance Ltd.),Publishing and scheduling posts to TikTok,United States / Singapore,2026-11-11,2026-11-29,https://publishnow.app/subprocessors
+publishing.co.uk,publishing.co.uk,Anthropic,Anthropic,AI assistance for the paid book-formatting service (Viewer chat),US,2026-11-11,2026-11-29,https://publishing.co.uk/privacy/sub-processors/
+Push Security,pushsecurity.com,Anthropic,Anthropic,Research,US,2026-11-11,2026-11-29,https://pushsecurity.com/legal/subprocessors
+Pvforum,pvforum.us,Amazon Web Services,"Amazon Web Services, Inc.",Object storage and backups,United States,2026-11-11,2026-11-29,https://pvforum.us/static/subprocessors
+Qlimbr,qlimbr.ai,Anthropic,Anthropic,privacy policy ↗,,2026-11-11,2026-11-18,https://www.qlimbr.ai/subprocessors
+Qnopy,qnopy.com,GitHub,GitHub,Source code version control and repository management,United States,2026-11-11,2026-11-29,https://www.qnopy.com/product-list-of-sub-processors
+QR-Verse,qr-verse.com,Sentry,Sentry,Monitoring,EU region (de.sentry.io),2026-11-11,2026-11-29,https://qr-verse.com/en/legal/subprocessors
+QReserve,qreserve.com,Google Cloud,Google Cloud Canada,,,2026-11-11,2026-11-29,https://get.qreserve.com/legal/subprocessors
+QRetro,qretro.com,Sentry,Sentry,Error monitoring and diagnostics.,,2026-11-11,2026-11-29,https://qretro.com/p/subprocessors
+Quad Chat,quad.chat,Google Gemini,Google Gemini API / Lyria,"Direct music generation, when enabled after paid-processing verification",Google processing regions under its API terms,2026-11-11,2026-11-29,https://www.quad.chat/subprocessors
+Quathos CRM,ductum.com,Hetzner,Hetzner Online GmbH,"Runs the application, the database, object storage and backups",,2026-11-11,2026-11-29,https://ductum.com/subprocessors
+Quebble Professional,quebble.com,Atlassian,Atlassian,Singel 236,,2026-11-11,2026-11-29,https://www.quebble.com/subverwerkers/
+Questmind,questmind.dev,Groq,Groq,AI model training and inference,United States,2026-11-11,2026-11-29,https://questmind.dev/legal/subprocessor-list
+QuickAI Headshots,quickaiheadshots.com,OpenAI,OpenAI,Image Generation (US),,2026-11-11,2026-11-29,https://www.quickaiheadshots.com/sub-processors
+QuickTrials,quicktrials.com,Anthropic,Anthropic,Generative AI processing via Claude (Team plan). Data not used for training purposes.,United States (traffic routed worldwide),2026-11-11,2026-11-29,https://www.quicktrials.com/sub-processors/
+Quidget,qcrm.cc,Cloudflare,"Cloudflare, Inc",Internet security platform,United States,2026-11-11,2026-11-29,https://quidget.qcrm.cc/quidget-sub-processors-list/
+Quizell,quizell.com,Crisp,Crisp,d to provide live chat and customer support functionalities,EU,2026-11-11,2026-11-29,https://trust.quizell.com/subprocessors
+Quizie,quizie.com,Cloudflare,"Cloudflare, Inc.",Bot protection (Turnstile),Global,2026-11-11,2026-11-29,https://www.quizie.com/subprocessors
+Quorian,quorian.com,Perplexity,Perplexity,Reading how Perplexity answers buyer questions,United States,2026-11-11,2026-11-29,https://quorian.com/subprocessors
+Rakuten Advertising,rakutenadvertising.com,Monday.com,Monday,Internal project management system,US,2026-11-11,2026-11-29,https://rakutenadvertising.com/legal-notices/subprocessors/
+RALOKAN,ralokan.com,HubSpot,"HubSpot, Inc.",,,2026-11-11,2026-11-29,https://www.ralokan.com/legal/sub-processors
+Randstad Enterprise,randstadenterprise.com,HubSpot,Hubspot,,,2026-11-11,2026-11-29,https://www.randstadenterprise.com/subprocessor/
+Rang,rang.com,Anthropic,Anthropic,AI-assisted analysis of attendance program effectiveness to support educational improvement and student engagement.,,2026-11-11,2026-11-29,https://www.rang.com/subprocessors
+Raq.com,raq.com,Replicate,Replicate,Media model inference,Provider-managed locations,2026-11-11,2026-11-29,https://raq.com/subprocessors
+Re-Leased,re-leased.com,Salesforce,SalesForce,Customer Management Tool,,2026-11-11,2026-11-29,https://www.re-leased.com/subprocessors
+REACH Digital Signage,reachmedianetwork.com,Intercom,Intercom.io,In-application user support,,2026-11-11,2026-11-19,https://reachmedianetwork.com/reach-media-network-subprocessors/
+Reachflow,reachflow.me,Google,Google LLC (Gemini API),"Génération IA, embeddings (assistant) ; extraction structurée collecte web (SCRAPE_EXTRACT)",États-Unis,2026-11-11,2026-11-29,https://reachflow.me/legal/subprocessors
+Rec PARENTING,recparenting.com,Amazon Web Services,"Amazon Web Services, Inc.",cloud services provider and data storage,USA,2026-11-11,2026-11-26,https://www.recparenting.com/sub-processor-list/
+Receiz,receiz.com,Stripe,Stripe,Billing and payment processing,United States,2026-11-11,2026-11-29,https://receiz.com/legal/subprocessors
+ReddGrow,reddgrow.ai,Langfuse,Langfuse,AI request tracing and quality monitoring,United States / European Union,2026-11-11,2026-11-29,https://reddgrow.ai/legal/subprocessors/
+Reflectivity,swivl.com,PostHog,PostHog,Analytics,,2026-11-11,2026-11-29,https://cloud.swivl.com/subprocessors/
+ReflexAI,reflexai.com,Anthropic,Anthropic,AI-powered content and response generation,US,2026-11-11,2026-11-29,https://www.reflexai.com/subprocessors
+Relafi,relafi.com,Microsoft,Microsoft,"Supporto al cliente, piattaforme per la sicurezza. Dati del cliente e dati inseriti in Relafi dal cliente.",,2026-11-11,2026-11-29,https://www.relafi.com/subresponsabili
+REM Labs,remlabs.dev,Slack,"Slack Technologies, LLC",Read-only OAuth for message ingestion in authorized channels.,US,2026-11-11,2026-11-29,https://remlabs.dev/subprocessors
+Remato,remato.com,DigitalOcean,DigitalOcean,Web hosting services,"USA, data stored in Netherlands",2026-11-11,2026-11-29,https://remato.com/sub-processors/
+Rendered Digital,rendereddigital.io,DigitalOcean,"DigitalOcean, LLC","Compute, managed PostgreSQL database, object storage, network",United States,2026-11-11,2026-11-29,https://rendereddigital.io/legal/subprocessors
+Reordinal,reordinal.com,Google Gemini,Google Gemini,AI provider for resume analysis and candidate summaries,United States,2026-11-11,2026-11-29,https://reordinal.com/subprocessors
+Reportgarden,reportgarden.com,Anthropic,Anthropic,PBC,,2026-11-11,2026-11-29,https://reportgarden.com/sub-processors
+Representclo,representclo.com,Alloy Automation,Alloy Automation,Workflow automation and integration platform,USA,2026-11-11,2026-11-29,https://archive.representclo.com/subprocessors
+Reprise,reprise.com,Vanta,Vanta,GRC software,USA,2026-11-11,2026-11-29,https://www.reprise.com/legal/subprocessors
+ReReady,reready.co,DigitalOcean,Digital Ocean,"Cloud infrastructure (compute, storage, databases)",United States,2026-11-11,2026-11-29,https://www.reready.co/subprocessors
+Resend,resend.com,Datadog,"Datadog, Inc. (USA)",Infrastructure monitoring,,2026-11-11,2026-11-29,https://resend.com/legal/subprocessors
+Reset Design Group,resetdesigngroup.com,Zapier,Zapier,Automatic Application API Task Integrator,USA,2026-11-11,2026-11-29,https://resetdesigngroup.com/sub-processor-list/
+Resgrid,resgrid.com,LiveKit,Livekit,Real-time video and audio communication,USA,2026-11-11,2026-11-29,https://resgrid.com/subprocessors
+Resource Advisor +,resourceadvisor.com,Mapbox,Mapbox,,Service,2026-11-11,2026-11-29,https://www.resourceadvisor.com/sub-processors/
+RestaurangAI,restaurangai.se,Anthropic,Anthropic PBC,"AI-språkmodell (Claude). Används internt för RestaurangAI-infrastruktur, ej direkt mot gästdata.",,2026-11-11,2026-11-29,https://restaurangai.se/sub-processors/
+Revelion,revelion.ai,Stripe,Stripe,Payment processing,US (EU data processing),2026-11-11,2026-11-29,https://www.revelion.ai/sub-processors
+Revenue,revenue.io,Salesforce,Salesforce.com,Enterprise Cloud Computing,"San Francisco, CA, US",2026-11-11,2026-11-29,https://www.revenue.io/subprocessors
+Rever,reverscore.com,Google,Google,we share anonymized log data for statistical analysis of service usage,,2026-11-11,2026-11-29,https://reverscore.com/legal/subprocessors/
+Richpanel,richpanel.com,Anthropic,Anthropic PBC,Large language model inference via API for AI agent responses,United States,2026-11-11,2026-11-29,https://www.richpanel.com/trust/sub-processors
+rickub,rickub.com,Mistral AI,Mistral AI,"AI model provider (LLM inference / agents) for the Athena code-review feature — potential/optional, not currently active",European Union (France),2026-11-11,2026-11-29,https://rickub.com/legal/subprocessors
+Rixolondon,rixolondon.com,Seel,Seel,Product protection and extended warranty management,USA,2026-11-11,2026-11-29,https://reloved.rixolondon.com/subprocessors
+Roam,ro.am,Snowflake,Snowflake Inc.,Product Analytics,United States,2026-11-11,2026-11-29,https://ro.am/subprocessors
+ROC-P,roc-p.com,Atlassian,Atlassian,Services and Support,,2026-11-11,2026-11-29,https://www.roc-p.com/sub-processor-list/
+Routable,routable.com,HubSpot,Hubspot,"Routable’s platform for marketing, sales, and service, with a focus on marketing","Cambridge, MA 02141",2026-11-11,2026-11-29,https://www.routable.com/legal/sub-processors/
+Ruhavik,ruhavik.com,Anthropic,Anthropic PBC,AI-powered support assistant,,2026-11-11,2026-11-29,https://ruhavik.com/en/sub-processors
+Ryzer,ryzer.com,PayPal,"PayPal, Inc.",Payment Processing,United States,2026-11-11,2026-11-29,https://ryzer.com/subprocessor-policy/
+SaasDash.ai,saasdash.ai,Anthropic,"Anthropic, PBC (Claude API)","AI insights, Ask Science, Activation Advisor, Executive Assistant triage",United States,2026-11-11,2026-11-29,https://saasdash.ai/sub-processors
+SaaSiHub.com,saasihub.com,Apollo.io,Apollo.io,Sales Prospecting and Lead Generation Services,United States,2026-11-11,2026-11-29,https://www.saasihub.com/subprocessors/
+Safan,safan.app,Sentry,"Sentry (Functional Software, Inc.)",Error tracking and monitoring,"EU region (Frankfurt, Germany)",2026-11-11,2026-11-29,https://safan.app/en/subprocessors
+Safe Mind,safe-mind.de,Mistral AI,Mistral AI,Bereitstellung KI-gestützter Funktionen,Frankreich (EU),2026-11-11,2026-11-29,https://safe-mind.de/de/vertrauen/subprocessor
+Safepoint,safepointapp.com,Sentry,Sentry,Application error and bug tracking (may include session metadata),,2026-11-11,2026-11-29,https://www.safepointapp.com/subprocessors
+SailingNetworks,sailingnetworks.com,Stripe,Stripe,Outsourced payment management,United States; Europe,2026-11-11,2026-11-29,https://www.sailingnetworks.com/terms/subprocessors
+sajn,sajn.se,OpenAI,OpenAI AI-tjänster Endast med AI-funktioner,AI-funktioner och textbearbetning,,2026-11-11,2026-11-29,https://www.sajn.se/trust/subprocessors
+Salesfire,salesfire.co.uk,Xero,Xero,,,2026-11-11,2026-11-29,https://www.salesfire.co.uk/legal/approved-sub-processors/
+Saltbuzz,saltbuzz.co,Cloudflare,Cloudflare Content delivery and media storage,"Delivers our images and video, and protects the site against attack and abuse.",,2026-11-11,2026-11-29,https://saltbuzz.co/privacy-policy/sub-processors
+Sampltech,sampltech.com,Google Workspace,Google Workspace & Gemini AI,,,2026-11-11,2026-11-29,https://help.sampltech.com/sub-processors
+Samsara,samsara.com,Braintrust,"Braintrust Data, Inc.",,,2026-11-26,2026-11-29,https://www.samsara.com/support/privacy/subprocessor-list
+SaneCite,sanecite.com,LinkedIn,LinkedIn,,,2026-11-11,2026-11-16,https://sanecite.com/
+sauble.ai,sauble.ai,Cloudflare,Cloudflare,Bot and abuse protection (Turnstile) on public forms,United States / global (Cloudflare network),2026-11-11,2026-11-29,https://www.sauble.ai/subprocessors
+Save Your Cart,saveyourcart.io,DigitalOcean,Digital Ocean,Cloud Services Provider.,,2026-11-11,2026-11-29,https://saveyourcart.io/subprocessors
+Scrapin,scrapin.io,OpenAI,OpenAI,API services,USA,2026-11-11,2026-11-29,https://www.scrapin.io/subprocessors
+SearchApi,searchapi.io,Intercom,Intercom,. Customer messaging platform.,,2026-11-11,2026-11-29,https://www.searchapi.io/legal/subprocessors
+Secure Domains,secure-domains.org,Stripe,Stripe,"Payment processing, subscription billing and invoicing for self-signup accounts.",of establishment,2026-11-11,2026-11-29,https://www.secure-domains.org/en/subprocessors
+SecurePoint USA,securepointusa.com,Redis,Redis Ltd. (Redis Cloud),Cache and distributed rate limiting,United States,2026-11-11,2026-11-29,https://www.securepointusa.com/legal/subprocessors
+SEINō,seino.ai,YouTube,YouTube,,,2026-11-11,2026-11-29,https://www.seino.ai/legal/subprocessors/
+SelfMEI,selfmei.com.br,Cloudflare,Cloudflare,,,2026-11-11,2026-11-29,https://selfmei.com.br/subprocessors/
+SemanticGuard,semanticguard.dev,Upstash,Upstash,"Managed Redis (cached responses, rate-limit counters) and managed Vector (prompt-skeleton embeddings)",United States,2026-11-11,2026-11-29,https://www.semanticguard.dev/subprocessors
+SenangUrus,senangurus.com,Contabo GmbH,Contabo GmbH (Contabo Asia),Virtual servers and storage for the application and its databases,India (Mumbai) and Singapore,2026-11-11,2026-11-29,https://www.senangurus.com/sub-processors
+SendOps,sendops.dev,Mixpanel,Mixpanel,Product analytics,United States,2026-11-11,2026-11-29,https://sendops.dev/subprocessors/
+Senseway,senseway.app,OpenRouter,OpenRouter Inc.,LLM API routing for non-sovereign models,USA,2026-11-29,2026-11-29,https://senseway.app/legal/subprocessors
+SentiOne Listen,sentione.com,Hetzner,Hetzner (hosting),"Any personal data processed by the hosted services (e.g., form submissions, attribution data).",,2026-11-11,2026-11-29,https://listen.help.sentione.com/docs/subprocessors-website-marketing
+Sentrely,sentrely.com,Stripe,Stripe,Payment processing for Sentrely's own subscriptions,United States,2026-11-11,2026-11-29,https://sentrely.com/security/subprocessors
+Senturo,senturo.com,PandaDoc,PandaDoc,Quotes and contracts,United States,2026-11-11,2026-11-29,https://www.senturo.com/sub-processors
+servegrace.com,servegrace.com,Anthropic,"Anthropic, PBC",AI / large language model processing powering the Grace assistant,United States,2026-11-11,2026-11-29,https://servegrace.com/legal/subprocessors/
+Sessionize,sessionize.com,Amazon Web Services,Amazon,We're using a wide set of Amazon Web Services to make our service running and store your data.,EEA,2026-11-11,2026-11-29,https://sessionize.com/trust/subprocessors
+Sessionkeeper,sessionkeeper.ai,Stripe,Stripe,,,2026-11-11,2026-11-29,https://www.sessionkeeper.ai/subprocessors
+SFDevTools,sfdevtools.com,Railway,Railway,"Hosts the backend API, PostgreSQL database, and Redis cache (api.sfdevtools.com)",USA,2026-11-11,2026-11-29,https://www.sfdevtools.com/docs/subprocessors
+Shamrok,shamrok.com,Retell AI,Retell,"AI voice reception — answering calls, conducting the conversation, and transcribing calls.",,2026-11-11,2026-11-29,https://www.shamrok.com/legal/subprocessors
+sharc Travel,liveaboard.world,Anthropic,"Anthropic, PBC",Hosts the Claude app surface that calls our MCP server. Same scope as above.,United States,2026-11-11,2026-11-29,https://liveaboard.world/travel/subprocessors
+Sheetize,sheetize.app,Amazon Web Services,"Amazon Web Services, Inc.",Cloud Service Provider,United States,2026-11-11,2026-11-29,https://about.sheetize.app/legal/sub-processor
+ShForm Form Builder,shform.com,Google,Google LLC,Cloud Service Provider (Backups),United States,2026-11-11,2026-11-29,https://shform.com/subprocessors/
+Shineai,shineai.io,PlanetScale,PlanetScale,Primary relational database (Postgres),US,2026-11-11,2026-11-29,https://trust.shineai.io/subprocessors
+Shortfundly OTT,shortfundly.com,Firebase,Firebase (Google),"Authentication, analytics","Global (HQ: Mountain View, CA)",2026-11-11,2026-11-26,https://ott.shortfundly.com/legal/sub-processors
+Shortlister,myshortlister.com,Google Analytics,Google Analytics,Website analytics,United States,2026-11-11,2026-11-29,https://www.myshortlister.com/subprocessors
+ShortStack,shortstack.com,Amazon Web Services,"Amazon Web Services, Inc.",Cloud infrastructure hosting the ShortStack platform and holding account records.,"Washington, USA",2026-11-11,2026-11-29,https://www.shortstack.com/subprocessors/
+Showpad,showpad.com,Deepgram,Deepgram,Speech-To-Text / Audio intelligence,US,2026-11-11,2026-11-29,https://www.showpad.com/subprocessors
+sigill.ai,sigill.ai,Stripe,"Stripe Payments Europe, Ltd.",Subscription billing and invoicing,EU,2026-11-11,2026-11-26,https://sigill.ai/trust-center/sub-processors
+SignAndGo,signandgo.com.au,Expo,"Expo (650 Industries, Inc.)","Push notifications to the SignAndGo mobile app, where the user has allowed them",United States,2026-11-11,2026-11-29,https://signandgo.com.au/legal/subprocessors/
+Silverfort,silverfort.com,Coralogix,Coralogix,Log Management,Ireland,2026-11-11,2026-11-29,https://www.silverfort.com/silverfort-sub-processors-list/
+SimpleAudit,simpleaudit.io,Svix,Svix (via Clerk),Webhook delivery,United States,2026-11-11,2026-11-29,https://simpleaudit.io/subprocessors
+Sine by Honeywell Technologies,sine.co,Amazon Web Services,"Amazon Web Services, Inc.",Cloud services,"USA, Australia",2026-11-11,2026-11-29,https://www.sine.co/subprocessors/
+Site Qwality Website Monitoring,siteqwality.de,Microsoft Azure,Microsoft Azure (Microsoft Corporation),Checks from the Azure locations you select,Selected Azure check locations,2026-11-11,2026-11-29,https://siteqwality.de/subprocessors/
+Skillbuilder,skillbuilder.club,OpenAI,"OpenAI, LLC",AI processing,USA,2026-11-11,2026-11-29,https://skillbuilder.club/aitacs-crm-subprocessors.html
+Skillsail,skillsail.com,Vercel,Vercel,"Hosting, analytics and AI gateway",analytics and AI gateway,2026-11-11,2026-11-29,https://skillsail.com/legal/subprocessors
+Skillsolutions,skillsolutions.io,Sentry,Sentry (Functional Software Inc.),"Error monitoring, performance tracing",United States,2026-11-11,2026-11-29,https://skillsolutions.io/subprocessors
+skima.ai,skima.ai,RudderStack,RudderStack,Anonymous visitor identifiers and referral/campaign data. No candidate or recruitment data.,United States,2026-11-11,2026-11-29,https://skima.ai/subprocessors
+Skippr AI,skippr.ai,Cartesia,"Cartesia AI, Inc.",AI services (text-to-speech),United States,2026-11-11,2026-11-29,https://www.skippr.ai/subprocessors
+Slite,slite.com,MongoDB,MongoDB Atlas,Hosting (Databases),(Databases),2026-11-11,2026-11-29,https://slite.com/help/1n_zqy6ByfWGTV/List-of-Sub-Processors
+Sloneek®,sloneek.com,Anthropic,Anthropic,Smart analysis of data / AI-powered features,,2026-11-11,2026-11-29,https://www.sloneek.com/subprocessors/
+SmartBear Software,smartbear.com,Salesforce,SalesForce,"Customer Relationship Management, Business Intelligence & Analytics",USA,2026-11-11,2026-11-29,https://smartbear.com/legal/smartbear-subprocessors/
+Smartcp,smartcp.org,OVHcloud,OVHcloud,SmartCP Logistics,France (EU),2026-11-11,2026-11-29,https://smartcp.org/en/legal/third-parties
+Smartocto,smartocto.com,Amazon Web Services,Amazon Web Services,"Inc. 410 Terry Avenue North Seattle, WA 98109 United States Services provided: Servers, DNS, various additional services",,2026-11-11,2026-11-29,https://smartocto.com/sub-processors/
+SMARTON,getsmartonai.com,Amazon Web Services,Amazon Web Services (AWS),"Hosting, databases, file storage and backups","India (Mumbai, ap-south-1)",2026-11-11,2026-11-29,https://www.getsmartonai.com/sub-processors
+Smooth Catering,smoothcater.com,Google Analytics,Google Analytics,website analytics only after consent and only when NEXT_PUBLIC_GA_ID is configured.,,2026-11-11,2026-11-29,https://www.smoothcater.com/en/subprocessors
+SnowCoder,snowcoder.ai,Amazon Web Services,Amazon Web Services,"Hosting, database, object storage, secret management","EU (London, eu-west-2)",2026-11-11,2026-11-29,https://snowcoder.ai/sub-processors
+SnowSEO,snowseo.com,Exa,Exa,Web search backend for AI- and search-augmented generation.,United States,2026-11-11,2026-11-29,https://snowseo.com/subprocessors
+Snyk,snyk.io,Chargebee,"Chargebee, Inc.","Snyk uses Chargebee for subscription management, billing, and invoicing","EU, US",2026-11-11,2026-11-19,https://snyk.io/policies/subprocessors/
+Social Card,joinsocialcard.com,Render,Render,Cloud hosting platform for application services and background processing.,,2026-11-11,2026-11-11,https://www.joinsocialcard.com/subprocessors/
+Social Intents,socialintents.com,Meta,"Meta Platforms, Inc.","WhatsApp Business messaging and media retrieval, where the channel runs on our WhatsApp Business account",United States,2026-11-11,2026-11-29,https://www1.socialintents.com/subprocessors.html
+Soemailsecurity,soemailsecurity.com,Wise,Wise,Referral programme payouts only,To confirm,2026-11-11,2026-11-29,https://soemailsecurity.com/sub-processors
+SolarPlanner,solarplanner.ai,Google Maps Platform,Google Maps Platform,,,2026-11-11,2026-11-29,https://solarplanner.ai/legal/subprocessors
+SoleOS,soleos.app,Anthropic,Anthropic,AI insight generation,United States,2026-11-11,2026-11-29,https://soleos.app/subprocessors
+Solitics,wogi.io,MongoDB,MongoDB,Database,European Union (EU),2026-11-11,2026-11-29,https://wogi.io/solitics-wp/legal-information/sub-processors-list/
+Sonar,meetsonar.co,Anthropic,Anthropic,The AI that writes and edits drafts. Your prompts and the context sent with them pass through it.,United States,2026-11-11,2026-11-29,https://meetsonar.co/sub-processors
+Sonar,sonar.legal,Jina AI,Jina AI GmbH,Knowledge Base Embeddings,Germany,2026-11-11,2026-11-29,https://www.sonar.legal/subprocessors
+Sonosoftware,sonosoftware.com,Amazon Web Services,Amazon Web Services (AWS),"Cloud hosting, storage, backup, infrastructure and application monitoring",Ireland AWS region,2026-11-11,2026-11-29,https://sonosoftware.com/legal/subprocessors/
+SOUNDLEGAL.AI,soundlegal.ai,Google Cloud,Google Cloud Platform (Google LLC),"Task: Hosting, storage, networking, backups, logging. Data: Uploads, Outputs, account & usage metadata.",,2026-11-11,2026-11-29,https://www.soundlegal.ai/subprocessors
+Souped,souped.app,Google Analytics,Google Analytics,Website and product analytics,United States,2026-11-11,2026-11-29,https://souped.app/subprocessors
+Southern Tide Recharted,southerntide.com,Stripe,Stripe,Payment processing and financial transactions,USA,2026-11-11,2026-11-29,https://recharted.southerntide.com/subprocessors
+Sparrow,sparrow.com,Sentry,Sentry,Application performance monitoring and error tracking,United States,2026-11-11,2026-11-29,https://sparrow.com/subprocessors/
+Speach,speach.me,Amazon Web Services,Amazon Web Services,"Hosting, text-to-speech and llm",Europe or United States,2026-11-11,2026-11-29,https://speach.me/subprocessors
+SpeakerStacks,speakerstacks.com,OpenAI,OpenAI,AI Processing,US,2026-11-11,2026-11-29,https://speakerstacks.com/subprocessors/
+Spell,spell.co,Sharetribe,Sharetribe,Marketplace platform,USA,2026-11-11,2026-11-29,https://respell-aus.spell.co/subprocessors
+SpendHQ,spendhq.com,New Relic,New Relic,,,2026-11-11,2026-11-29,https://www.spendhq.com/subprocessors/
+Spidergap,spidergap.com,Google,Google Ireland Limited,Cloud Service Provider Internal and customer support communications,Ireland,2026-11-11,2026-11-29,https://docs.spidergap.com/subprocessors-used-by-spidergap
+Spine,argonode.studio,Stripe,"Stripe, Inc.",Payments,United States,2026-11-11,2026-11-29,https://spine.argonode.studio/legal/subprocessors
+Spots Project,spotsproject.com,Hetzner,Hetzner Online GmbH,Application hosting & DB,Germany,2026-11-11,2026-11-29,https://spotsproject.com/sub-processors/
+Spun,spun.es,Anthropic,"Anthropic, PBC",Procesamiento de texto e imágenes,,2026-11-11,2026-11-29,https://www.spun.es/subencargados
+Spun,spun.lat,Speechify,Speechify,Contenido de texto en cada solicitud,United States,2026-11-11,2026-11-29,https://spun.lat/privacy/subprocessors/
+SquareWave Studio,squarewave.studio,Anthropic,"Anthropic, PBC","Automated safety review (AI moderation) of uploaded content, cover images, and comments.",USA,2026-11-11,2026-11-29,https://squarewave.studio/subprocessors
+SSOJet,ssojet.com,Freshdesk,Freshdesk,Customer support ticketing system,United States,2026-11-11,2026-11-29,https://ssojet.com/legal/sub-processors/
+StackBooster,stackbooster.io,Anthropic,"Anthropic, PBC",Large language models (Claude) powering AI Agents.,United States,2026-11-11,2026-11-29,https://stackbooster.io/legal/subprocessors/
+StackGrit,stackgrit.com,Convex,Convex,"Account and organization data, reports, findings, chat history and uploaded ZIP archives",United States (AWS us-east-1),2026-11-11,2026-11-29,https://stackgrit.com/subprocessors/
+Staffbase,staffbase.com,Microsoft 365,Microsoft 365,"Teams, SharePoint, Outlook, Copilot et Viva Engage",,2026-11-11,2026-11-29,https://staffbase.com/fr/legal/subprocessors
+Stand,stand.chat,Stripe,Stripe,Payment processing and billing.,United States.,2026-11-11,2026-11-29,https://stand.chat/subprocessors
+Standard Metrics,standardmetrics.io,OpenAI,OpenAI,Artificial Intelligence,US,2026-11-11,2026-11-29,https://standardmetrics.io/subprocessors/
+Static Forms,staticforms.dev,Vercel,Vercel's DPA,,,2026-11-11,2026-11-29,https://www.staticforms.dev/dpa/sub-processors
+Stekker,stekker.com,Google Drive,Google Drive,,,2026-11-11,2026-11-29,https://stekker.com/support/data-subprocessors-2/
+Stowlog,stowlog.com,Vercel,Vercel Inc.,Frontend hosting and edge delivery; AI Gateway routing for AI-assisted features,US,2026-11-11,2026-11-29,https://www.stowlog.com/legal/sub-processors
+Straterai,straterai.com,Anthropic,Anthropic,AI model (Claude),,2026-11-11,2026-11-29,https://straterai.com/security/sub-processors
+Strider,striderintel.com,OpenAI,OpenAI,Artificial Intelligence *Only if using Spark,,2026-11-11,2026-11-29,https://trust.striderintel.com/subprocessors
+Styrelseproffset.se,styrelseproffset.se,Dropbox,Dropbox,Föreningens filarkiv synkroniseras till Dropbox om styrelsen väljer att aktivera denna funktion.,,2026-11-11,2026-11-29,https://www.styrelseproffset.se/underbitraden
+SUBLAKE,sublake.com,Vapi,"Vapi, Inc.",Real-time voice call handling for the AI Receptionist,United States,2026-11-11,2026-11-29,https://sublake.com/subprocessors
+Sumo Logic,sumologic.com,SumoLogic,Sumologic Limited,,,2026-11-11,2026-11-29,https://www.sumologic.com/solutions/security/subprocessors
+SuperCMMS,supercmms.com,Stripe,Stripe INC,Singapore) - Payments.,,2026-11-11,2026-11-29,https://supercmms.com/sub-processors
+Supercycle,supercycle.com,Google Cloud,Google Cloud,Cloud computing,,2026-11-11,2026-11-29,https://supercycle.com/legal/subprocessors
+Supernova,supernova.ai,Mixpanel,Mixpanel,Product analytics,,2026-11-11,2026-11-29,https://supernova.ai/legal/subprocessors
+SuperSaaS,supersaas.com,Amazon Web Services,"Amazon Web Services, Inc.",Cloud Service Provider – Infrastructure and Storage,Ireland,2026-11-11,2026-11-29,https://www.supersaas.com/info/subprocessors
+Superwall,superwall.dev,Anthropic,Anthropic,"AI-powered agent, conversation, and content processing",United States,2026-11-11,2026-11-19,https://superwall.dev/legal/subprocessors
+Supplier.io,supplier.io,Pendo,"Pendo.io, Inc.",Platform Engagement Analysis,United States,2026-11-11,2026-11-29,https://supplier.io/terms-of-use/subprocessors
+Support Esendex France,esendex.fr,Google,"Google, Inc. / Jibe Mobile",,,2026-11-11,2026-11-29,https://enhancedsupport.esendex.fr/sub-processors/
+Supportfinity,supportfinity.com,SendGrid,SendGrid (Twilio),,,2026-11-11,2026-11-29,https://supportfinity.com/subprocessors
+SurveySparrow,surveysparrow.com,HubSpot,HubSpot Inc.,CRM,United States,2026-11-11,2026-11-29,https://surveysparrow.com/legal/sub-processor-policy/
+Swarmer,swarmer.com,HubSpot,"HubSpot, Inc.",,,2026-11-29,2026-11-29,https://swarmer.com/list-of-sub-processors/
+SwarmSync,swarmsync.ai,Render,"Render Services, Inc.",API backend hosting and compute infrastructure,United States,2026-11-11,2026-11-29,https://swarmsync.ai/legal/subprocessors
+synchros,synchros.tech,Stripe,Stripe,Billing and payments,United States,2026-11-11,2026-11-29,https://www.synchros.tech/subprocessors
+SynchrotronAI,synchrotronai.com,HubSpot,"HubSpot, Inc.","Website intake forms, CRM records, sales communication, workflow review requests, and business follow-up.",United States and other locations used by HubSpot.,2026-11-11,2026-11-29,https://synchrotronai.com/subprocessors
+Synton AI,synton.ai,DeepSeek,DeepSeek,AI code generation for storefront builds (store content and code context only — no customer personal data),Singapore / PRC,2026-11-11,2026-11-29,https://synton.ai/subprocessors
+Tabee,tabee.app,Google,Google,Cloud Service Provider,Europe,2026-11-11,2026-11-29,https://tabee.app/legal-data-subprocessors/
+Tacey,tacey.app,Mixpanel,"Mixpanel, Inc.","Product analytics, helps us understand feature usage and improve the product.",United States,2026-11-11,2026-11-29,https://tacey.app/subprocessors
+Tailorhq,tailorhq.ai,Google,Google,,,2026-11-11,2026-11-29,https://tailorhq.ai/subprocessors-optional-integrations
+Talent Software,talent.software,Anthropic,Anthropic,,,2026-11-11,2026-11-29,https://talent.software/subprocessors/
+TalesNTokens,talesntokens.com,Supabase,Supabase,"Authentication, Postgres database, storage, logs",Configured Supabase region and provider infrastructure,2026-11-11,2026-11-29,https://www.talesntokens.com/legal/subprocessors
+Talkingpts,talkingpts.org,Cronofy,Cronofy,Enables scheduling events and syncing user calendars,United States,2026-11-11,2026-11-29,https://talkingpts.org/subprocessors/
+Tangelo,tangelo.ai,Anthropic,Claude,,,2026-11-11,2026-11-11,https://www.tangelo.ai/sub-processors
+TappHQ,tapphq.com,Upstash,Upstash,"Short-lived counters that enforce rate limits and AI usage budgets, and short-lived keys used to count unique visitors.","United States, European Union (replicated)",2026-11-11,2026-11-29,https://www.tapphq.com/trust/vendors
+taskPilot,nocodeminute.com,Stripe,Stripe,"Checkout, subscriptions, billing portal, invoices, payment method management, and payment-related records.",United States and other Stripe processing locations,2026-11-11,2026-11-29,https://taskpilot.nocodeminute.com/subprocessors
+TatvaCRM,tatvacrm.com,Backblaze B2,Backblaze B2,File & attachment storage (S3-compatible),EU / US,2026-11-11,2026-11-29,https://tatvacrm.com/sub-processors
+Td Coop,td-coop.eu,Instagram,Instagram,,,2026-11-11,2026-11-29,https://shop.td-coop.eu/privacy/vendors
+Teach To One,teachtoone.org,Zoom,Zoom,,,2026-11-11,2026-11-29,https://teachtoone.org/sub-processors/
+Teachize,teachize.com,PayPal,PayPal Inc,Payment Gateway Provider,United States,2026-11-11,2026-11-29,https://www.teachize.com/legal/subprocessors/
+Teachley,teachley.com,Stripe,Stripe,,,2026-11-11,2026-11-29,https://www.teachley.com/subprocessors
+Teamo,teamo360.com,Anthropic,Anthropic,AI model inference,,2026-11-11,2026-11-29,https://teamo360.com/sub-processors
+Telltide,telltide.io,Stripe,"Stripe, Inc.",Billing and payments,United States,2026-11-11,2026-11-29,https://telltide.io/security/sub-processors/
+TempoWeb Studio,tempowebstudio.nl,Google,Google,"Sign-in, analytics, advertising measurement, and tag management where enabled",,2026-11-11,2026-11-29,https://tempowebstudio.nl/subprocessors
+Tesuhealth,tesuhealth.com,Microsoft 365,Microsoft 365,Cloud based services and productivity tools,,2026-11-11,2026-11-29,https://trust.tesuhealth.com/public/subprocessors
+The Predictive Index,predictiveindex.com,WorkOS,WorkOS,Identity Management for PI Perform,USA,2026-11-11,2026-11-29,https://www.predictiveindex.com/privacy/subprocessors/
+Thellma,thellma.com,Cloudflare,Cloudflare Inc.,"101 Townsend St, San Francisco, CA 94107, USA","101 Townsend St, San Francisco, CA 94107, USA",2026-11-11,2026-11-29,https://thellma.com/sub-processors
+Think Huge,thinkhuge.net,Google Analytics,Google Analytics,Website analytics,,2026-11-11,2026-11-29,https://thinkhuge.net/sub-processors
+ThreatDown,threatdown.com,OpenAI,"OpenAI, LLC",AI-enabled functionality,USA,2026-11-11,2026-11-29,https://www.threatdown.com/legal/subprocessors/
+ThreatQuotient,threatq.com,Amazon Web Services,AWS,Cloud Service Provider,Customer instance encrypted volume Uploaded files US/EU/AUS,2026-11-11,2026-11-29,https://www.threatq.com/threatquotient-subprocessors
+Thunderforest,thunderforest.com,Xero,Xero (UK) Ltd,Bookkeeping and accounting,"United States, Australia, New Zealand",2026-11-11,2026-11-29,https://www.thunderforest.com/subprocessors/
+Tickelia,tickelia.com,Amazon Web Services,AMAZON WEB SERVICES,,,2026-11-11,2026-11-18,https://tickelia.com/informacion-sobre-los-subencargados-de-tratamiento-de-tickelia/
+Tightknit,tightknit.ai,OpenAI,ChatGPT,,,2026-11-11,2026-11-29,https://tightknit.ai/legal/subprocessors/
+Tiles,tiles.run,Cloudflare,Cloudflare,"Infrastructure for hosting the website, serving download assets, and protecting against bots with Turnstile",US,2026-11-11,2026-11-29,https://tiles.run/sub-processors
+TimeCamp,timecamp.com,Amazon Web Services,Amazon Web Services EMEA SARL,Hosting,USA DPA + SCCs Module 3,2026-11-11,2026-11-29,https://www.timecamp.com/subprocessors/
+Timothe AI,timothe.ai,Firecrawl,Firecrawl,Used for web search functionality,,2026-11-11,2026-11-29,https://timothe.ai/legal/subprocessors
+TitanFile,titanfile.com,Sentry,"Functional Software, Inc. (dba Sentry)",Monitor logs and events,United States,2026-11-11,2026-11-29,https://www.titanfile.com/terms-policies/titanfile-subprocessors/
+Tivian DE,tivian.com,Amazon Web Services,Amazon Web Services EMEA Sarl,"Data hosting infrastructure Supplementary service (e.g. text analytics, entity recognition)",EU,2026-11-11,2026-11-29,https://www.tivian.com/de/list-of-sub-processors/
+toggl,toggl.com,Help Scout,Help Scout Inc.,Cloud-based customer support services,United States,2026-11-11,2026-11-29,https://toggl.com/legal/plan-sub-processor-list
+Top Marks AI,topmarks.ai,Render,Render,Application hosting for the Platform's web application and processing servers,"Frankfurt, Germany (EU)",2026-11-11,2026-11-29,https://www.topmarks.ai/subprocessors
+Touchstay,touchstay.com,Amazon Web Services,Amazon Web Services,Cloud hosting,,2026-11-11,2026-11-29,https://touchstay.com/terms-and-conditions/subprocessors
+Tower,tower.dev,Astrodon Corporation,Astrodon Inc.,"9450 SW Gemini Dr., Beaverton, OR 97008, United States","9450 SW Gemini Dr., Beaverton, OR 97008, United States",2026-11-11,2026-11-29,https://tower.dev/legal/subprocessors
+TraceFolio,tracefolio.ai,OpenAI,OpenAI,Evidence analysis,,2026-11-11,2026-11-29,https://tracefolio.ai/subprocessors
+TraceLog,tracelog.io,Google,Google,Authenticates an account when the person chooses Google Sign-In,Global,2026-11-11,2026-11-29,https://tracelog.io/en/legal/subprocessors/
+TrackOlap,trackolap.com,Anthropic,Anthropic PBC (Claude),"AI-assisted features, such as generation, summarisation and analysis of content within the Services",,2026-11-11,2026-11-29,https://trackolap.com/sub-processors
+TrackScore.AI,trackscore.ai,Anthropic,Anthropic,"AI infrastructure for Klaus™ feedback, Klaus™ Live, Ask Klaus™ and help with support messages",,2026-11-11,2026-11-29,https://trackscore.ai/legal/subprocessors
+Tracore,tracore.io,Anthropic,Anthropic,Optional — used only if you provide an Anthropic key,United States,2026-11-11,2026-11-29,https://tracore.io/en/legal/sub-processors/
+Trainor,trainor.no,Amazon Web Services,Amazon Web Services,Data center/server hosting,"Ireland, Germany",2026-11-11,2026-11-29,https://en.trainor.no/en/privacy/subcontractors
+Transept AI,transept.ai,Figma,"Figma, Inc.",Figma import (optional integration),United States,2026-11-11,2026-11-29,https://transept.ai/subprocessors
+TransferBigFiles.com,transferbigfiles.com,Slack,Slack,Communication technology provider,USA,2026-11-11,2026-11-29,https://www.transferbigfiles.com/subprocessors
+Transistor,transistor.fm,Cloudflare,"Cloudflare, Inc.","CDN, DNS, DDoS protection, and R2 object storage for podcast media",United States and global edge network,2026-11-11,2026-11-29,https://transistor.fm/subprocessors/
+Transync AI,transyncai.com,YouTube,YouTube,,,2026-11-11,2026-11-29,https://www.transyncai.com/trust-center/subprocessors/
+Trenith Tools,trenith.com,Google Cloud,Google Cloud,"Compute, storage, database and secrets where a Trenith backend feature requires them",Global infrastructure,2026-11-11,2026-11-29,https://tools.trenith.com/sub-processors
+TriageFit,triagefit.com,Sentry,Sentry,"Receives error reports for monitoring and alerting, with identifying and health details removed.",EU (Germany).,2026-11-11,2026-11-29,https://triagefit.com/business/subprocessors
+TriFetch,trifetch.ai,Anthropic,Anthropic,Provides AI models and related capabilities,,2026-11-11,2026-11-29,https://trifetch.ai/legal/subprocessors
+Trinsic,trinsic.id,Microsoft,Microsoft,Cloud computing and security,United States,2026-11-11,2026-11-29,https://www.trinsic.id/legal/online-subprocessor-disclosure
+Tripleaughtdesign,tripleaughtdesign.com,Frenzy,Frenzy,AI-powered personalization and product recommendation,USA,2026-11-11,2026-11-29,https://continuum.tripleaughtdesign.com/subprocessors
+Trivela FC,trivelagame.com,Stripe,Stripe Payments UK Ltd,Payment processing for parent subscriptions. United Kingdom / EEA.,,2026-11-11,2026-11-29,https://trivelagame.com/sub-processors/
+Tulip,tulip.com,GitLab,GitLab Inc.,Source code management and CI/CD (software engineering and maintenance),United States,2026-11-11,2026-11-26,https://www.tulip.com/subprocessors/
+Tuple,tuple.app,Sentry,Sentry,Linux app crash notification,United States,2026-11-11,2026-11-29,https://tuple.app/subprocessors
+Turbopuffer,turbopuffer.com,Fireworks AI,"Fireworks.ai, Inc.",Model inference,Global,2026-11-11,2026-11-29,https://turbopuffer.com/docs/security/subprocessors
+TuringTrader.com,turingtrader.com,Amazon Web Services,Amazon,Affiliate Links,,2026-11-11,2026-11-29,https://www.turingtrader.com/company/sub-processors/
+Turtle AI Coworker,turtleaicoworker.com,New Relic,New Relic,Application performance monitoring,United States,2026-11-11,2026-11-29,https://turtleaicoworker.com/legal/subprocessors
+Tuskira,tuskira.ai,ClickHouse,Clickhouse,,,2026-11-11,2026-11-29,https://www.tuskira.ai/subprocessors
+Twenty7tec,twenty7tec.com,OpenAI,ChatGPT,Internal Business Operations,,2026-11-11,2026-11-12,https://www.twenty7tec.com/sub-processors/
+Twingate,twingate.com,Anthropic,Anthropic PBC,Artificial intelligence services,(United States),2026-11-11,2026-11-29,https://www.twingate.com/privacy/subprocessors
+twocal,twocal.app,Cloudflare,"Cloudflare, Inc.","CDN, static frontend hosting, and cookieless web analytics",Global edge network,2026-11-11,2026-11-29,https://twocal.app/legal/subprocessors/
+Tychron,tychron.com,Google,Google LLC,RCS Business Messaging (RBM) platform through which RCS traffic is delivered.,United States (global delivery network).,2026-11-11,2026-11-29,https://www.tychron.com/company/subprocessors/
+Uberall,uberall.com,Amazon Web Services,Amazon Web Services EMEA SARL,Hosting / Technical infrastructure,European Union (EU),2026-11-11,2026-11-29,https://uberall.com/en-us/subprocessors
+Ubeya,ubeya.com,Amazon Web Services,AWS,"Cloud computing provider. Used for all Ubeya’s servers, databases and storage",EU,2026-11-11,2026-11-29,https://www.ubeya.com/privacy/sub-processors
+UDI Hub,udihub.io,LinkedIn,LinkedIn,,,2026-11-11,2026-11-29,https://www.udihub.io/subprocessors
+Ufonia (UK),ufonia.com,ElevenLabs,ElevenLabs,Voice synthesis — creating Dora's voice.,USA.,2026-11-11,2026-11-29,https://www.ufonia.com/uk/privacy/sub-processors
+UiChemy,uichemy.com,Anthropic,Anthropic,Text/content generation,US,2026-11-11,2026-11-19,https://uichemy.com/legal/sub-processors/
+Unloc,unloc.co.uk,Intercom,Intercom,User support,EU,2026-11-11,2026-11-29,https://unloc.co.uk/legal/sub-processors
+Unosecur,unosecur.com,Mailchimp,Mailchimp,,,2026-11-11,2026-11-29,https://trust.unosecur.com/subprocessors
+Uploadcare,uploadcare.com,Segment,Segment,Customer data aggregation platform,United States,2026-11-11,2026-11-29,https://uploadcare.com/about/sub-processors/
+Uptickhq,uptickhq.com,Slack,Slack,Internal Communication,,2026-11-11,2026-11-29,https://www.uptickhq.com/policies/uk-list-of-subprocessors-gdpr
+Userback,userback.io,Anthropic,Anthropic,"Large language model provider, United States","Large language model provider, United States",2026-11-11,2026-11-29,https://userback.io/userback-subprocessors/
+Userlist,userlist.com,Notion,Notion,Project management,,2026-11-11,2026-11-29,https://userlist.com/docs/legal/sub-processors/
+UWmatic,uwmatic.com,Vercel,Vercel,Application hosting,United States,2026-11-11,2026-11-29,https://www.uwmatic.com/legal/subprocessors
+UXCentury,uxcentury.com,Google,Google Inc.,Google Cloud Platform,USA,2026-11-11,2026-11-29,https://uxcentury.com/sub-processors
+Valid8Financial,valid8financial.com,Plaid,Plaid,,,2026-11-11,2026-11-29,https://www.valid8financial.com/subprocessor-list
+valueIQ,valueiq.ai,OpenAI,OpenAI,"AI model inference — foundation model provider, engaged directly by valueIQ",United States,2026-11-11,2026-11-29,https://valueiq.ai/subprocessors/
+Vantage,vantage.sh,Customer.io,Customer.io,Customer Communications,USA,2026-11-11,2026-11-29,https://www.vantage.sh/legal/subprocessors
+Vareto,vareto.com,Amazon Web Services,"Amazon Web Services, Inc.",,,2026-11-11,2026-11-29,https://www.vareto.com/legal/data-sub-processors
+VATES,standout.jp,Cloudflare,"Cloudflare, Inc.","CDN, WAF, and DDoS protection",United States,2026-11-11,2026-11-29,https://vates.standout.jp/legal/subprocessors.html
+VCR,vcr.am,Vercel,Vercel Inc. ( vercel.com ),"Application hosting, edge network, Vercel Analytics, Vercel Speed Insights",United States (global edge),2026-11-11,2026-11-29,https://vcr.am/en/legal/sub-processors
+VectorShift,vectorshift.ai,Anthropic,Anthropic,LLM inference,United States,2026-11-11,2026-11-29,https://docs.vectorshift.ai/sub-processors
+Vellio,vellio.ai,OpenAI,OpenAI,AI response generation (BYOK and hosted credits),,2026-11-11,2026-11-29,https://vellio.ai/subprocessors
+Vera AI,vendorbenchmark.com,HeyGen,HeyGen (LiveAvatar),Renders the optional video face while Vera speaks,,2026-11-11,2026-11-29,https://app.vendorbenchmark.com/subprocessors
+Veracly,veracly.app,Hetzner,Hetzner Online GmbH,"Cloud infrastructure, application, API, background workers, PostgreSQL database, and S3-compatible object storage.","Helsinki, Finland (EU)",2026-11-11,2026-11-29,https://veracly.app/subprocessors
+VerdLynx,verdlynx.com,Vercel,Vercel,Application hosting and server functions.,European Union (Paris region); US-based provider,2026-11-11,2026-11-29,https://www.verdlynx.com/subprocessors
+Vergil,vergilai.com,Cartesia,"Cartesia, Inc.",Voice synthesis for narrated presentations. Input is limited to the generated narration script.,United States,2026-11-11,2026-11-29,https://vergilai.com/sub-processors
+Vertimas,vertimas.io,MongoDB,MongoDB,Application database,EU,2026-11-11,2026-11-29,https://vertimas.io/legal/subprocessors
+Vezgo,vezgo.com,Amazon Web Services,"Amazon Web Services, Inc.",Primary cloud infrastructure provider. Hosts all production services; stores and processes end-user personal data.,Canada United States,2026-11-11,2026-11-29,https://vezgo.com/sub-processors/
+Victano,victano.com,Cloudflare,"Cloudflare, Inc.","DNS and TLS termination in front of the site and the MCP endpoint, and forwarding of messages sent to our addresses",Global edge network,2026-11-11,2026-11-29,https://victano.com/legal/subprocessors
+Vidocu,vidocu.ai,HeyGen,"HeyGen, Inc.",AI avatar videos,USA,2026-11-11,2026-11-29,https://vidocu.ai/privacy-sub-processors
+Vigilis,vigilis.io,Slack,"Slack Technologies, LLC (Salesforce)",Internal team communication,United States,2026-11-11,2026-11-29,https://vigilis.io/legal/subprocessors/
+ViralDM,viraldm.app,Cloudflare,Cloudflare Inc.,"CDN, DDoS protection, DNS",Global,2026-11-11,2026-11-29,https://viraldm.app/sub-processors
+Virtru,virtru.com,Slack,"Slack Technologies, Inc.",Collaboration,U.S.,2026-11-11,2026-11-29,https://trust.virtru.com/privacy/sub-processors
+VirtualPostMail,virtualpostmail.com,Amazon Web Services,Amazon Web Services,Cloud service provider,United States,2026-11-11,2026-11-29,https://www.virtualpostmail.com/terms/subprocessors/
+Virtusales.com,virtusales.com,Google Cloud,Google Cloud,Backup storage and infrastructure,EU,2026-11-11,2026-11-29,https://www.virtusales.com/subprocessors
+VisualLease,visuallease.com,Amazon Web Services,"Amazon Web Services, Inc.",Cloud Infrastructure,,2026-11-11,2026-11-29,https://visuallease.com/gdprsubprocessors/
+Volari,volari.ai,Anthropic,Anthropic (Claude),AI drafting & analysis on de-identified data only; a gate blocks PHI; never trained on your data,United States,2026-11-11,2026-11-29,https://www.volari.ai/subprocessors
+VoltageGPU,voltagegpu.com,Neon,"Neon (Neon Tech, Inc.)","PostgreSQL database hosting for accounts, billing and pod records.","EU (AWS eu-central-1, Frankfurt, Germany)",2026-11-11,2026-11-29,https://voltagegpu.com/legal/subprocessors
+Waivern Ltd,waivern.com,Trello,Trello (Atlassian),Task-management boards used by Waivern staff. Processes personal data submitted by users to the platform.,United States (hosted on Amazon Web Services),2026-11-29,2026-11-29,https://www.waivern.com/sub-processors
+WalletWallet API,walletwallet.dev,Loops,Loops,Processor,US,2026-11-11,2026-11-29,https://www.walletwallet.dev/trust/subprocessors/
+wavebird,wavebird.ai,Hetzner,Hetzner Online GmbH,Core hosting and infrastructure,"Nuremberg, Germany / EU",2026-11-11,2026-11-29,https://wavebird.ai/subprocessors
+Weaviate,weaviate.io,Fivetran,Fivetran,Infrastructure,,2026-11-11,2026-11-29,https://weaviate.io/subprocessors
+Webel,webel.ai,E2B,E2B,Isolated micro-VM sandboxes in which agent build and test work executes,United States,2026-11-11,2026-11-29,https://webel.ai/subprocessors
+WebWork Time Tracker,webwork-tracker.com,Amazon Web Services,Amazon Web Services,"Hosting and storage systems provider, Amazon S3",European Union,2026-11-11,2026-11-29,https://www.webwork-tracker.com/es/sub-processors
+Wellspring,wellspring.com,Microsoft Azure,Azure (AU),Hosting,Australia,2026-11-11,2026-11-29,https://www.wellspring.com/subprocessors
+WeSolve engagement platform,wesolve.app,LinkedIn,LinkedIn Pixel,,,2026-11-11,2026-11-29,https://wesolve.app/sub-processors/
+WeSupply Labs,wesupplylabs.com,SendGrid,"SendGrid, Inc.",SMTP Provider,US,2026-11-11,2026-11-29,https://wesupplylabs.com/sub-processors/
+WeVideo,wevideo.com,Salesforce,Salesforce,CRM software,,2026-11-11,2026-11-29,https://www.wevideo.com/dpa-list-of-subprocessors
+Willowcommerce,willowcommerce.com,Amazon Web Services,Amazon,,,2026-11-11,2026-11-29,https://willowcommerce.com/subprocessors
+WireBoard.io,wireboard.io,Paddle,Paddle,Billing and payments (acting as merchant of record),"Paddle.com Market Ltd, United Kingdom",2026-11-11,2026-11-29,https://wireboard.io/en/subprocessors
+Wisanna,wisanna.com,Microsoft,Microsoft Ireland Operations Ltd,Speech Services (Azure) & Document Integration (OneDrive/Graph),European Union,2026-11-11,2026-11-29,https://wisanna.com/legal/sub-processors
+Wiserwork,wiserwork.ai,ElevenLabs,ElevenLabs,Speech-to-text and transcription processing,USA,2026-11-11,2026-11-29,https://www.wiserwork.ai/subprocessors/
+Withmoxie,withmoxie.com,OpenAI,OpenAI,GPT AI Integration,"San Francisco, CA",2026-11-11,2026-11-29,https://www.withmoxie.com/terms-legal/sub-processors
+Wokay,wokay.com,Amazon Web Services,Amazon Web Services (AWS),"Cloud infrastructure, hosting, and computing services",,2026-11-11,2026-11-29,https://www.wokay.com/subprocessors/
+WonderBotz,wonderbotz.com,Amazon Web Services,"Amazon Web Services, Inc.",Cloud hosting and infrastructure,United States,2026-11-29,2026-11-29,https://wonderbotz.com/data-subprocessors/
+Wordize,wordize.app,Stripe,"Stripe, Inc.",Payment Gateway Provider,United States,2026-11-18,2026-11-26,https://www.wordize.app/legal/subprocessors/
+WorkCast Insite,workcast.com,Twilio,Twilio,Communication solution,US,2026-11-11,2026-11-29,https://insite.workcast.com/workcast-sub-processor
+Workforce AI,hireworkforce.ai,Amazon Web Services,Amazon Web Services (AWS),"Application hosting, compute, databases, encrypted storage, monitoring, and backups.",,2026-11-11,2026-11-29,https://trust.hireworkforce.ai/subprocessors
+Worknet,worknet.ai,MongoDB,MongoDB,"Inc. (MongoDB Atlas, hosted on AWS) — primary application database storing customer content and configuration — US",,2026-11-11,2026-11-29,https://www.worknet.ai/sub-processors
+Workona,workona.com,"FrontApp, Inc.","FrontApp, Inc.",Customer support services,USA,2026-11-11,2026-11-29,https://workona.com/compliance/subprocessors/
+Worksection,worksection.com,Google,Google LLC,"Cloud com­put­ing provider, error mon­i­tor­ing (through Firebase)",,2026-11-11,2026-11-29,https://worksection.com/en/agreement/list-of-sub-processors.html
+Worksnaps,worksnaps.net,Freshdesk,FreshDesk,Customer support,U.S.,2026-11-11,2026-11-29,https://www.worksnaps.net/www/subprocessors.shtml
+WPML,wpml.org,DeepL,"DeepL SE (Cologne, Germany)",Machine translation services used to process and translate content submitted through the Services.,EU (Germany). No international transfer.,2026-11-11,2026-11-29,https://wpml.org/home/sub-processors/
+Xait,xait.com,"Gainsight, Inc.",Gainsight,Sales & Customer Support,US,2026-11-11,2026-11-29,https://www.xait.com/gdpr/subprocessors
+xAmplify,xamplify.com,Marketo,"Marketo, Inc",Lead and Deal data,United States,2026-11-11,2026-11-29,https://xamplify.com/subprocessors/
+Xappex,xappex.com,SendGrid,"SendGrid, Inc.",SMTP for sending emails to our customers. Mail servers are provided by SendGrid to deliver emails from all our products.,US,2026-11-11,2026-11-29,https://www.xappex.com/knowledge-base/xappexs-sub-processors-list/
+xedvoiceagent.com,xedvoiceagent.com,Instagram,Instagram,,,2026-11-11,2026-11-29,https://xedvoiceagent.com/sub-processors/
+Xirsys,xirsys.com,Alibaba Cloud,Alibaba Cloud,Cloud compute and network nodes,As configured by Xirsys globally.,2026-11-11,2026-11-29,https://xirsys.com/policies/subprocessors
+Xmreality,xmreality.com,Deepgram,Deepgram,Transcription,EU,2026-11-11,2026-11-29,https://www.xmreality.com/legal/subprocessors
+Xopero,xopero.com,Calendly,Calendly,Appointment scheduling software,EU,2026-11-11,2026-11-29,https://xopero.com/terms/sub-processors/
+Yapily,yapily.com,Gong,Gong.io,"A Customer Relationship Management (CRM) Platform for Sales, Marketing and Customer Success","EU, US and Israel",2026-11-11,2026-11-29,https://www.yapily.com/legal/subprocessors
+Yarsalabs,yarsalabs.com,Google Play,Google Play Services,"to use Google Services like ads, analytics, maps, etc in our apps.",,2026-11-11,2026-11-29,https://www.yarsalabs.com/policies/third-party-services/
+Yeta Zeta,yetazeta.com,Anthropic,Anthropic,"Your request text and the work in progress, for the models that run on it. Token counts for pricing.",United States,2026-11-11,2026-11-26,https://yetazeta.com/subprocessors
+Yodeck,yodeck.com,OpenAI,"OpenAI OpCo, LLC","AI-powered text, image, and layout generation",US (data stored in Europe),2026-11-11,2026-11-29,https://www.yodeck.com/subprocessors/
+Ypsilon.dev,ypsilon.dev,Zoho,Zoho Corporation GmbH,,,2026-11-11,2026-11-29,https://ypsilon.dev/unterauftragsverarbeiter/
+Zahan,zahan.ai,Supabase,Supabase,"Database, Authentication",US/EU,2026-11-11,2026-11-29,https://zahan.ai/subprocessors
+Zentro,zentroestudio.es,OpenAI,OpenAI Ireland Ltd.,Transcripción de mensajes de voz mediante Whisper API,,2026-11-11,2026-11-29,https://zentroestudio.es/subencargados/
+Zetaglobal,zetaglobal.com,"Looker Data Sciences, Inc.","Looker Data Sciences, Inc. (*)",Internal reporting and data visualization tool,,2026-11-11,2026-11-11,https://knowledgebase.zetaglobal.com/liveintent/liveintent-partners-subprocessors
+Ziett,ziett.co,Meta,"Meta Platforms, Inc. (USA)",Sending and receiving WhatsApp messages (WhatsApp Business Platform / Cloud API),,2026-11-11,2026-11-29,https://ziett.co/legal/subprocessors
+Zimmic,zimmic.com,Salesforce,Salesforce,Zimmic's own CRM and business operations (management of customer relationships),United States (global infrastructure),2026-11-11,2026-11-29,https://zimmic.com/trust/subprocessors
+Zipify Apps,zipify.com,Intercom,Intercom,Customer support,United States,2026-11-11,2026-11-29,https://zipify.com/sub-processors/
+Zipy,zipy.ai,Pendo,Pendo,,,2026-11-11,2026-11-29,https://docs.zipy.ai/legal-and-policy/zipy-sub-processor-list
+Zomma,zommalabs.com,OpenAI,OpenAI,"Model provider. Zero data retention, and no training on customer data, agreed in writing.",United States,2026-11-11,2026-11-29,https://www.zommalabs.com/subprocessors
+Zube,zube.ai,Google Cloud,Google Cloud Platform (GCP),Cloud hosting and AI inference via Vertex AI,"London, UK hosting; global inference",2026-11-11,2026-11-29,https://zube.ai/subprocessors
+Zukeepr,zukeepr.com,Sentry,"Sentry (Functional Software, Inc.)",Error monitoring — reports of server and website errors so they can be found and fixed,United States,2026-11-11,2026-11-29,https://zukeepr.com/subprocessors

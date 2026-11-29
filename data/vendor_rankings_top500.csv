@@ -1,0 +1,501 @@
+rank,vendor,category,companies,share_of_companies_pct,directory_url
+1,Amazon Web Services,cloud,2919,42.88,https://specstream.ai/data/subprocessors/vendor/amazon-web-services
+2,Stripe,payments,2876,42.25,https://specstream.ai/data/subprocessors/vendor/stripe
+3,Google,,2445,35.92,https://specstream.ai/data/subprocessors/vendor/google
+4,Cloudflare,cloud,2084,30.62,https://specstream.ai/data/subprocessors/vendor/cloudflare
+5,Anthropic,ai-models,1942,28.53,https://specstream.ai/data/subprocessors/vendor/anthropic
+6,OpenAI,ai-models,1832,26.91,https://specstream.ai/data/subprocessors/vendor/openai
+7,Sentry,observability,1492,21.92,https://specstream.ai/data/subprocessors/vendor/sentry
+8,Vercel,cloud,1255,18.44,https://specstream.ai/data/subprocessors/vendor/vercel
+9,Resend,email,1246,18.30,https://specstream.ai/data/subprocessors/vendor/resend
+10,Google Cloud,cloud,1097,16.12,https://specstream.ai/data/subprocessors/vendor/google-cloud
+11,PostHog,analytics,1028,15.10,https://specstream.ai/data/subprocessors/vendor/posthog
+12,Slack,communications,985,14.47,https://specstream.ai/data/subprocessors/vendor/slack
+13,Twilio,communications,977,14.35,https://specstream.ai/data/subprocessors/vendor/twilio
+14,Microsoft,,976,14.34,https://specstream.ai/data/subprocessors/vendor/microsoft
+15,Supabase,data-infra,840,12.34,https://specstream.ai/data/subprocessors/vendor/supabase
+16,HubSpot,crm,813,11.94,https://specstream.ai/data/subprocessors/vendor/hubspot
+17,SendGrid,email,659,9.68,https://specstream.ai/data/subprocessors/vendor/sendgrid
+18,Google Analytics,analytics,627,9.21,https://specstream.ai/data/subprocessors/vendor/google-analytics
+19,Meta,,614,9.02,https://specstream.ai/data/subprocessors/vendor/meta
+20,Microsoft Azure,cloud,610,8.96,https://specstream.ai/data/subprocessors/vendor/microsoft-azure
+21,Hetzner,cloud,558,8.20,https://specstream.ai/data/subprocessors/vendor/hetzner
+22,GitHub,developer-tools,556,8.17,https://specstream.ai/data/subprocessors/vendor/github
+23,Intercom,support,538,7.90,https://specstream.ai/data/subprocessors/vendor/intercom
+24,Zendesk,support,495,7.27,https://specstream.ai/data/subprocessors/vendor/zendesk
+25,Salesforce,crm,492,7.23,https://specstream.ai/data/subprocessors/vendor/salesforce
+26,Datadog,observability,480,7.05,https://specstream.ai/data/subprocessors/vendor/datadog
+27,Google Workspace,,419,6.16,https://specstream.ai/data/subprocessors/vendor/google-workspace
+28,Mailgun,email,381,5.60,https://specstream.ai/data/subprocessors/vendor/mailgun
+29,Atlassian,developer-tools,364,5.35,https://specstream.ai/data/subprocessors/vendor/atlassian
+30,MongoDB,data-infra,358,5.26,https://specstream.ai/data/subprocessors/vendor/mongodb
+31,OpenRouter,ai-models,338,4.97,https://specstream.ai/data/subprocessors/vendor/openrouter
+32,DigitalOcean,cloud,326,4.79,https://specstream.ai/data/subprocessors/vendor/digitalocean
+33,ElevenLabs,ai-models,318,4.67,https://specstream.ai/data/subprocessors/vendor/elevenlabs
+34,Postmark,email,311,4.57,https://specstream.ai/data/subprocessors/vendor/postmark
+35,Zoom,communications,300,4.41,https://specstream.ai/data/subprocessors/vendor/zoom
+36,Snowflake,data-infra,288,4.23,https://specstream.ai/data/subprocessors/vendor/snowflake
+37,Upstash,data-infra,263,3.86,https://specstream.ai/data/subprocessors/vendor/upstash
+38,Mailchimp,email,259,3.80,https://specstream.ai/data/subprocessors/vendor/mailchimp
+39,Mixpanel,analytics,256,3.76,https://specstream.ai/data/subprocessors/vendor/mixpanel
+40,LinkedIn,,253,3.72,https://specstream.ai/data/subprocessors/vendor/linkedin
+41,Neon,data-infra,246,3.61,https://specstream.ai/data/subprocessors/vendor/neon
+42,Apple,,230,3.38,https://specstream.ai/data/subprocessors/vendor/apple
+43,Railway,cloud,224,3.29,https://specstream.ai/data/subprocessors/vendor/railway
+44,Auth0,security,201,2.95,https://specstream.ai/data/subprocessors/vendor/auth0
+45,Brevo,email,201,2.95,https://specstream.ai/data/subprocessors/vendor/brevo
+46,Clerk,security,197,2.89,https://specstream.ai/data/subprocessors/vendor/clerk
+47,Zapier,developer-tools,197,2.89,https://specstream.ai/data/subprocessors/vendor/zapier
+48,xAI,ai-models,191,2.81,https://specstream.ai/data/subprocessors/vendor/xai
+49,PayPal,payments,190,2.79,https://specstream.ai/data/subprocessors/vendor/paypal
+50,Deepgram,ai-models,185,2.72,https://specstream.ai/data/subprocessors/vendor/deepgram
+51,Firebase,data-infra,185,2.72,https://specstream.ai/data/subprocessors/vendor/firebase
+52,Mistral AI,ai-models,184,2.70,https://specstream.ai/data/subprocessors/vendor/mistral-ai
+53,Google Gemini,ai-models,170,2.50,https://specstream.ai/data/subprocessors/vendor/google-gemini
+54,Amplitude,analytics,167,2.45,https://specstream.ai/data/subprocessors/vendor/amplitude
+55,Calendly,crm,167,2.45,https://specstream.ai/data/subprocessors/vendor/calendly
+56,Segment,analytics,167,2.45,https://specstream.ai/data/subprocessors/vendor/segment
+57,WorkOS,security,165,2.42,https://specstream.ai/data/subprocessors/vendor/workos
+58,Linear,developer-tools,156,2.29,https://specstream.ai/data/subprocessors/vendor/linear
+59,Microsoft 365,,150,2.20,https://specstream.ai/data/subprocessors/vendor/microsoft-365
+60,Notion,developer-tools,150,2.20,https://specstream.ai/data/subprocessors/vendor/notion
+61,OVHcloud,cloud,150,2.20,https://specstream.ai/data/subprocessors/vendor/ovhcloud
+62,Perplexity,ai-models,150,2.20,https://specstream.ai/data/subprocessors/vendor/perplexity
+63,Groq,ai-models,142,2.09,https://specstream.ai/data/subprocessors/vendor/groq
+64,New Relic,observability,142,2.09,https://specstream.ai/data/subprocessors/vendor/new-relic
+65,Okta,security,139,2.04,https://specstream.ai/data/subprocessors/vendor/okta
+66,DocuSign,crm,135,1.98,https://specstream.ai/data/subprocessors/vendor/docusign
+67,Shopify,,135,1.98,https://specstream.ai/data/subprocessors/vendor/shopify
+68,Fly.io,cloud,132,1.94,https://specstream.ai/data/subprocessors/vendor/fly-io
+69,ClickHouse,data-infra,131,1.92,https://specstream.ai/data/subprocessors/vendor/clickhouse
+70,Heroku,cloud,131,1.92,https://specstream.ai/data/subprocessors/vendor/heroku
+71,Elastic,data-infra,128,1.88,https://specstream.ai/data/subprocessors/vendor/elastic
+72,Pendo,analytics,128,1.88,https://specstream.ai/data/subprocessors/vendor/pendo
+73,Microsoft Clarity,analytics,127,1.87,https://specstream.ai/data/subprocessors/vendor/microsoft-clarity
+74,Hotjar,analytics,126,1.85,https://specstream.ai/data/subprocessors/vendor/hotjar
+75,Xero,,124,1.82,https://specstream.ai/data/subprocessors/vendor/xero
+76,Fivetran,data-infra,118,1.73,https://specstream.ai/data/subprocessors/vendor/fivetran
+77,Firecrawl,,113,1.66,https://specstream.ai/data/subprocessors/vendor/firecrawl
+78,Paddle,payments,113,1.66,https://specstream.ai/data/subprocessors/vendor/paddle
+79,TypeSafe AI,,110,1.62,https://specstream.ai/data/subprocessors/vendor/typesafe-ai
+80,Zoho,,110,1.62,https://specstream.ai/data/subprocessors/vendor/zoho
+81,Exa,,109,1.60,https://specstream.ai/data/subprocessors/vendor/exa
+82,Render,cloud,109,1.60,https://specstream.ai/data/subprocessors/vendor/render
+83,Customer.io,email,101,1.48,https://specstream.ai/data/subprocessors/vendor/customer-io
+84,AssemblyAI,ai-models,96,1.41,https://specstream.ai/data/subprocessors/vendor/assemblyai
+85,Gong,crm,94,1.38,https://specstream.ai/data/subprocessors/vendor/gong
+86,Crisp,support,92,1.35,https://specstream.ai/data/subprocessors/vendor/crisp
+87,Loops,email,91,1.34,https://specstream.ai/data/subprocessors/vendor/loops
+88,Databricks,data-infra,90,1.32,https://specstream.ai/data/subprocessors/vendor/databricks
+89,Oracle,cloud,90,1.32,https://specstream.ai/data/subprocessors/vendor/oracle
+90,Scaleway SAS,cloud,90,1.32,https://specstream.ai/data/subprocessors/vendor/scaleway
+91,Dropbox,,88,1.29,https://specstream.ai/data/subprocessors/vendor/dropbox
+92,Langfuse,,88,1.29,https://specstream.ai/data/subprocessors/vendor/langfuse
+93,Telnyx,,87,1.28,https://specstream.ai/data/subprocessors/vendor/telnyx
+94,Apollo.io,,86,1.26,https://specstream.ai/data/subprocessors/vendor/apollo-io
+95,fal.ai,ai-models,85,1.25,https://specstream.ai/data/subprocessors/vendor/fal-ai
+96,Redis,data-infra,83,1.22,https://specstream.ai/data/subprocessors/vendor/redis
+97,Tavily,,83,1.22,https://specstream.ai/data/subprocessors/vendor/tavily
+98,Google Ads,,82,1.20,https://specstream.ai/data/subprocessors/vendor/google-ads
+99,FullStory,analytics,80,1.18,https://specstream.ai/data/subprocessors/vendor/fullstory
+100,Chargebee,payments,79,1.16,https://specstream.ai/data/subprocessors/vendor/chargebee
+101,Inngest,,79,1.16,https://specstream.ai/data/subprocessors/vendor/inngest
+102,Fireworks AI,ai-models,78,1.15,https://specstream.ai/data/subprocessors/vendor/fireworks-ai
+103,Better Stack,observability,75,1.10,https://specstream.ai/data/subprocessors/vendor/better-stack
+104,Freshworks,support,75,1.10,https://specstream.ai/data/subprocessors/vendor/freshworks
+105,Pylon,support,75,1.10,https://specstream.ai/data/subprocessors/vendor/pylon
+106,PlanetScale,data-infra,74,1.09,https://specstream.ai/data/subprocessors/vendor/planetscale
+107,Google Vertex AI,ai-models,72,1.06,https://specstream.ai/data/subprocessors/vendor/google-vertex-ai
+108,Attio,crm,70,1.03,https://specstream.ai/data/subprocessors/vendor/attio
+109,RevenueCat,payments,70,1.03,https://specstream.ai/data/subprocessors/vendor/revenuecat
+110,Voyage AI,ai-models,70,1.03,https://specstream.ai/data/subprocessors/vendor/voyage-ai
+111,Cal.com,,69,1.01,https://specstream.ai/data/subprocessors/vendor/cal-com
+112,Expo,,69,1.01,https://specstream.ai/data/subprocessors/vendor/expo
+113,Mapbox,,69,1.01,https://specstream.ai/data/subprocessors/vendor/mapbox
+114,Pinecone,data-infra,69,1.01,https://specstream.ai/data/subprocessors/vendor/pinecone
+115,Pipedrive,crm,69,1.01,https://specstream.ai/data/subprocessors/vendor/pipedrive
+116,Retool,developer-tools,69,1.01,https://specstream.ai/data/subprocessors/vendor/retool
+117,Telegram,,69,1.01,https://specstream.ai/data/subprocessors/vendor/telegram
+118,Discord,communications,68,1.00,https://specstream.ai/data/subprocessors/vendor/discord
+119,LiveKit,communications,68,1.00,https://specstream.ai/data/subprocessors/vendor/livekit
+120,Modal,cloud,68,1.00,https://specstream.ai/data/subprocessors/vendor/modal
+121,Hostinger,cloud,67,0.98,https://specstream.ai/data/subprocessors/vendor/hostinger
+122,"ActiveCampaign, LLC",email,66,0.97,https://specstream.ai/data/subprocessors/vendor/activecampaign
+123,LangChain,ai-models,66,0.97,https://specstream.ai/data/subprocessors/vendor/langchain
+124,Netlify,cloud,65,0.95,https://specstream.ai/data/subprocessors/vendor/netlify
+125,Composio,,63,0.93,https://specstream.ai/data/subprocessors/vendor/composio
+126,Grafana Labs,observability,63,0.93,https://specstream.ai/data/subprocessors/vendor/grafana
+127,Pusher,communications,63,0.93,https://specstream.ai/data/subprocessors/vendor/pusher
+128,Typeform,crm,63,0.93,https://specstream.ai/data/subprocessors/vendor/typeform
+129,Google Tag Manager,,62,0.91,https://specstream.ai/data/subprocessors/vendor/google-tag-manager
+130,Metabase,analytics,62,0.91,https://specstream.ai/data/subprocessors/vendor/metabase
+131,DataForSEO,,59,0.87,https://specstream.ai/data/subprocessors/vendor/dataforseo
+132,Replicate,ai-models,59,0.87,https://specstream.ai/data/subprocessors/vendor/replicate
+133,Cartesia,ai-models,58,0.85,https://specstream.ai/data/subprocessors/vendor/cartesia
+134,n8n GmbH,developer-tools,58,0.85,https://specstream.ai/data/subprocessors/vendor/n8n
+135,Help Scout,support,57,0.84,https://specstream.ai/data/subprocessors/vendor/help-scout
+136,Intuit,,57,0.84,https://specstream.ai/data/subprocessors/vendor/intuit
+137,"Plus Five Five, Inc.",,56,0.82,https://specstream.ai/data/subprocessors/vendor/plus-five-five
+138,TikTok,,56,0.82,https://specstream.ai/data/subprocessors/vendor/tiktok
+139,Axiom,,55,0.81,https://specstream.ai/data/subprocessors/vendor/axiom
+140,Polar,payments,55,0.81,https://specstream.ai/data/subprocessors/vendor/polar
+141,Adobe,,53,0.78,https://specstream.ai/data/subprocessors/vendor/adobe
+142,Box,,53,0.78,https://specstream.ai/data/subprocessors/vendor/box
+143,Cohere,ai-models,53,0.78,https://specstream.ai/data/subprocessors/vendor/cohere
+144,DeepL,,53,0.78,https://specstream.ai/data/subprocessors/vendor/deepl
+145,DeepSeek,ai-models,53,0.78,https://specstream.ai/data/subprocessors/vendor/deepseek
+146,Razorpay,payments,53,0.78,https://specstream.ai/data/subprocessors/vendor/razorpay
+147,Asana,,52,0.76,https://specstream.ai/data/subprocessors/vendor/asana
+148,Mollie,payments,52,0.76,https://specstream.ai/data/subprocessors/vendor/mollie
+149,Cloudinary,data-infra,51,0.75,https://specstream.ai/data/subprocessors/vendor/cloudinary
+150,Freshdesk,support,50,0.73,https://specstream.ai/data/subprocessors/vendor/freshdesk
+151,Mailjet,email,50,0.73,https://specstream.ai/data/subprocessors/vendor/mailjet
+152,Bugsnag,observability,49,0.72,https://specstream.ai/data/subprocessors/vendor/bugsnag
+153,Convex,,49,0.72,https://specstream.ai/data/subprocessors/vendor/convex
+154,Klaviyo,email,49,0.72,https://specstream.ai/data/subprocessors/vendor/klaviyo
+155,MaxMind,,49,0.72,https://specstream.ai/data/subprocessors/vendor/maxmind
+156,Tableau,analytics,49,0.72,https://specstream.ai/data/subprocessors/vendor/tableau
+157,Workato,,49,0.72,https://specstream.ai/data/subprocessors/vendor/workato
+158,LaunchDarkly,observability,48,0.71,https://specstream.ai/data/subprocessors/vendor/launchdarkly
+159,NetSuite,,47,0.69,https://specstream.ai/data/subprocessors/vendor/netsuite
+160,Plaid,payments,47,0.69,https://specstream.ai/data/subprocessors/vendor/plaid
+161,Recall.ai,,47,0.69,https://specstream.ai/data/subprocessors/vendor/recall-ai
+162,Fastly,cloud,46,0.68,https://specstream.ai/data/subprocessors/vendor/fastly
+163,"Gainsight, Inc.",,46,0.68,https://specstream.ai/data/subprocessors/vendor/gainsight
+164,Heap,analytics,46,0.68,https://specstream.ai/data/subprocessors/vendor/heap
+165,Marketo,crm,46,0.68,https://specstream.ai/data/subprocessors/vendor/marketo
+166,OneSignal,,46,0.68,https://specstream.ai/data/subprocessors/vendor/onesignal
+167,Reddit,,46,0.68,https://specstream.ai/data/subprocessors/vendor/reddit
+168,Webflow,,46,0.68,https://specstream.ai/data/subprocessors/vendor/webflow
+169,Tailscale Inc.,,45,0.66,https://specstream.ai/data/subprocessors/vendor/tailscale
+170,Turbopuffer,,45,0.66,https://specstream.ai/data/subprocessors/vendor/turbopuffer
+171,Linode LLC,cloud,44,0.65,https://specstream.ai/data/subprocessors/vendor/linode
+172,Plausible,analytics,44,0.65,https://specstream.ai/data/subprocessors/vendor/plausible
+173,Rollbar,observability,44,0.65,https://specstream.ai/data/subprocessors/vendor/rollbar
+174,"Akamai Technologies, Inc.",cloud,43,0.63,https://specstream.ai/data/subprocessors/vendor/akamai
+175,"Backblaze, Inc.",cloud,43,0.63,https://specstream.ai/data/subprocessors/vendor/backblaze
+176,Jira,,43,0.63,https://specstream.ai/data/subprocessors/vendor/jira
+177,PandaDoc,crm,43,0.63,https://specstream.ai/data/subprocessors/vendor/pandadoc
+178,Serper,,43,0.63,https://specstream.ai/data/subprocessors/vendor/serper
+179,YouTube,,43,0.63,https://specstream.ai/data/subprocessors/vendor/youtube
+180,dbt,,43,0.63,https://specstream.ai/data/subprocessors/vendor/dbt
+181,Braintrust,ai-models,42,0.62,https://specstream.ai/data/subprocessors/vendor/braintrust
+182,"Chatwoot, Inc.",,42,0.62,https://specstream.ai/data/subprocessors/vendor/chatwoot
+183,E2B,,42,0.62,https://specstream.ai/data/subprocessors/vendor/e2b
+184,Monday.com,,42,0.62,https://specstream.ai/data/subprocessors/vendor/monday-com
+185,Qdrant,data-infra,42,0.62,https://specstream.ai/data/subprocessors/vendor/qdrant
+186,Baseten,ai-models,41,0.60,https://specstream.ai/data/subprocessors/vendor/baseten
+187,Confluent,data-infra,41,0.60,https://specstream.ai/data/subprocessors/vendor/confluent
+188,Google Maps Platform,,41,0.60,https://specstream.ai/data/subprocessors/vendor/google-maps-platform
+189,Google reCAPTCHA,,41,0.60,https://specstream.ai/data/subprocessors/vendor/google-recaptcha
+190,HelpScout,,41,0.60,https://specstream.ai/data/subprocessors/vendor/helpscout
+191,Together AI,ai-models,41,0.60,https://specstream.ai/data/subprocessors/vendor/together-ai
+192,Vimeo,,41,0.60,https://specstream.ai/data/subprocessors/vendor/vimeo
+193,Algolia,data-infra,40,0.59,https://specstream.ai/data/subprocessors/vendor/algolia
+194,Apify,,40,0.59,https://specstream.ai/data/subprocessors/vendor/apify
+195,Aircall,support,39,0.57,https://specstream.ai/data/subprocessors/vendor/aircall
+196,Jina AI,,39,0.57,https://specstream.ai/data/subprocessors/vendor/jina-ai
+197,Quickbooks,,39,0.57,https://specstream.ai/data/subprocessors/vendor/quickbooks
+198,Looker,analytics,38,0.56,https://specstream.ai/data/subprocessors/vendor/looker
+199,Plain,,38,0.56,https://specstream.ai/data/subprocessors/vendor/plain
+200,WhatsApp,,38,0.56,https://specstream.ai/data/subprocessors/vendor/whatsapp
+201,CookieYes,,37,0.54,https://specstream.ai/data/subprocessors/vendor/cookieyes
+202,GitLab,developer-tools,37,0.54,https://specstream.ai/data/subprocessors/vendor/gitlab
+203,Google Fonts,,37,0.54,https://specstream.ai/data/subprocessors/vendor/google-fonts
+204,Lovable,,37,0.54,https://specstream.ai/data/subprocessors/vendor/lovable
+205,Nylas,email,37,0.54,https://specstream.ai/data/subprocessors/vendor/nylas
+206,PagerDuty,observability,37,0.54,https://specstream.ai/data/subprocessors/vendor/pagerduty
+207,Temporal,,37,0.54,https://specstream.ai/data/subprocessors/vendor/temporal
+208,Bunny.net,cloud,36,0.53,https://specstream.ai/data/subprocessors/vendor/bunny-net
+209,Fireflies.ai,,36,0.53,https://specstream.ai/data/subprocessors/vendor/fireflies-ai
+210,Browserbase,,35,0.51,https://specstream.ai/data/subprocessors/vendor/browserbase
+211,GoCardless,payments,35,0.51,https://specstream.ai/data/subprocessors/vendor/gocardless
+212,Mux,communications,35,0.51,https://specstream.ai/data/subprocessors/vendor/mux
+213,Bright Data,,34,0.50,https://specstream.ai/data/subprocessors/vendor/bright-data
+214,GoDaddy,,34,0.50,https://specstream.ai/data/subprocessors/vendor/godaddy
+215,Vapi,,34,0.50,https://specstream.ai/data/subprocessors/vendor/vapi
+216,Airtable,developer-tools,33,0.48,https://specstream.ai/data/subprocessors/vendor/airtable
+217,LogRocket,observability,33,0.48,https://specstream.ai/data/subprocessors/vendor/logrocket
+218,Plausible Analytics,,33,0.48,https://specstream.ai/data/subprocessors/vendor/plausible-analytics
+219,SerpAPI,,33,0.48,https://specstream.ai/data/subprocessors/vendor/serpapi
+220,ZoomInfo,crm,33,0.48,https://specstream.ai/data/subprocessors/vendor/zoominfo
+221,Authorize.net,payments,32,0.47,https://specstream.ai/data/subprocessors/vendor/authorize-net
+222,Braintree,payments,32,0.47,https://specstream.ai/data/subprocessors/vendor/braintree
+223,ClickUp,,32,0.47,https://specstream.ai/data/subprocessors/vendor/clickup
+224,CrowdStrike,security,32,0.47,https://specstream.ai/data/subprocessors/vendor/crowdstrike
+225,MailerLite,,32,0.47,https://specstream.ai/data/subprocessors/vendor/mailerlite
+226,Alibaba Cloud,cloud,31,0.46,https://specstream.ai/data/subprocessors/vendor/alibaba-cloud
+227,Appcues,,31,0.46,https://specstream.ai/data/subprocessors/vendor/appcues
+228,Avalara,,31,0.46,https://specstream.ai/data/subprocessors/vendor/avalara
+229,Cerebras,ai-models,31,0.46,https://specstream.ai/data/subprocessors/vendor/cerebras
+230,Clearbit,crm,31,0.46,https://specstream.ai/data/subprocessors/vendor/clearbit
+231,Figma,developer-tools,31,0.46,https://specstream.ai/data/subprocessors/vendor/figma
+232,Google Maps,,31,0.46,https://specstream.ai/data/subprocessors/vendor/google-maps
+233,HeyGen,ai-models,31,0.46,https://specstream.ai/data/subprocessors/vendor/heygen
+234,Honeycomb,observability,31,0.46,https://specstream.ai/data/subprocessors/vendor/honeycomb
+235,Moonshot AI,ai-models,31,0.46,https://specstream.ai/data/subprocessors/vendor/moonshot-ai
+236,Cookiebot,,30,0.44,https://specstream.ai/data/subprocessors/vendor/cookiebot
+237,IPinfo,,30,0.44,https://specstream.ai/data/subprocessors/vendor/ipinfo
+238,Microsoft Teams,communications,30,0.44,https://specstream.ai/data/subprocessors/vendor/microsoft-teams
+239,Splunk,observability,30,0.44,https://specstream.ai/data/subprocessors/vendor/splunk
+240,DeepInfra,,29,0.43,https://specstream.ai/data/subprocessors/vendor/deepinfra
+241,Loom,developer-tools,29,0.43,https://specstream.ai/data/subprocessors/vendor/loom
+242,Make.com,,29,0.43,https://specstream.ai/data/subprocessors/vendor/make-com
+243,RB2B,,29,0.43,https://specstream.ai/data/subprocessors/vendor/rb2b
+244,SparkPost,email,29,0.43,https://specstream.ai/data/subprocessors/vendor/sparkpost
+245,Brave,,28,0.41,https://specstream.ai/data/subprocessors/vendor/brave
+246,Clay,,28,0.41,https://specstream.ai/data/subprocessors/vendor/clay
+247,Contabo GmbH,cloud,28,0.41,https://specstream.ai/data/subprocessors/vendor/contabo
+248,Dodo Payments,,28,0.41,https://specstream.ai/data/subprocessors/vendor/dodo-payments
+249,Fathom,,28,0.41,https://specstream.ai/data/subprocessors/vendor/fathom
+250,Hex,analytics,28,0.41,https://specstream.ai/data/subprocessors/vendor/hex
+251,Lemon Squeezy,,28,0.41,https://specstream.ai/data/subprocessors/vendor/lemon-squeezy
+252,Hugging Face,ai-models,27,0.40,https://specstream.ai/data/subprocessors/vendor/hugging-face
+253,Outreach,crm,27,0.40,https://specstream.ai/data/subprocessors/vendor/outreach
+254,Planhat,,27,0.40,https://specstream.ai/data/subprocessors/vendor/planhat
+255,RunPod,cloud,27,0.40,https://specstream.ai/data/subprocessors/vendor/runpod
+256,Vultr,,27,0.40,https://specstream.ai/data/subprocessors/vendor/vultr
+257,Cursor,developer-tools,26,0.38,https://specstream.ai/data/subprocessors/vendor/cursor
+258,Google Drive,,26,0.38,https://specstream.ai/data/subprocessors/vendor/google-drive
+259,Nango,,26,0.38,https://specstream.ai/data/subprocessors/vendor/nango
+260,Recurly,payments,26,0.38,https://specstream.ai/data/subprocessors/vendor/recurly
+261,Shippo,,26,0.38,https://specstream.ai/data/subprocessors/vendor/shippo
+262,Stytch,,26,0.38,https://specstream.ai/data/subprocessors/vendor/stytch
+263,Wasabi,,26,0.38,https://specstream.ai/data/subprocessors/vendor/wasabi
+264,WordPress,,26,0.38,https://specstream.ai/data/subprocessors/vendor/wordpress
+265,Merge,,25,0.37,https://specstream.ai/data/subprocessors/vendor/merge
+266,Productboard,,25,0.37,https://specstream.ai/data/subprocessors/vendor/productboard
+267,Speechmatics,ai-models,25,0.37,https://specstream.ai/data/subprocessors/vendor/speechmatics
+268,Tinybird,,25,0.37,https://specstream.ai/data/subprocessors/vendor/tinybird
+269,Trigger.dev,,25,0.37,https://specstream.ai/data/subprocessors/vendor/trigger-dev
+270,Vanta,security,25,0.37,https://specstream.ai/data/subprocessors/vendor/vanta
+271,Vonage,communications,25,0.37,https://specstream.ai/data/subprocessors/vendor/vonage
+272,WP Engine,,25,0.37,https://specstream.ai/data/subprocessors/vendor/wp-engine
+273,Coralogix,,24,0.35,https://specstream.ai/data/subprocessors/vendor/coralogix
+274,Front,support,24,0.35,https://specstream.ai/data/subprocessors/vendor/front
+275,Instagram,,24,0.35,https://specstream.ai/data/subprocessors/vendor/instagram
+276,Pipedream,,24,0.35,https://specstream.ai/data/subprocessors/vendor/pipedream
+277,Sanity,,24,0.35,https://specstream.ai/data/subprocessors/vendor/sanity
+278,Soniox,ai-models,24,0.35,https://specstream.ai/data/subprocessors/vendor/soniox
+279,Twitter,,24,0.35,https://specstream.ai/data/subprocessors/vendor/twitter
+280,Black Forest Labs,,23,0.34,https://specstream.ai/data/subprocessors/vendor/black-forest-labs
+281,Daily.co,,23,0.34,https://specstream.ai/data/subprocessors/vendor/daily-co
+282,Granola,,23,0.34,https://specstream.ai/data/subprocessors/vendor/granola
+283,HighLevel,,23,0.34,https://specstream.ai/data/subprocessors/vendor/highlevel
+284,Mintlify,developer-tools,23,0.34,https://specstream.ai/data/subprocessors/vendor/mintlify
+285,Plausible Insights OÜ,,23,0.34,https://specstream.ai/data/subprocessors/vendor/plausible-insights-o
+286,Rackspace,cloud,23,0.34,https://specstream.ai/data/subprocessors/vendor/rackspace
+287,Svix,,23,0.34,https://specstream.ai/data/subprocessors/vendor/svix
+288,1Password,security,22,0.32,https://specstream.ai/data/subprocessors/vendor/1password
+289,Adyen,payments,22,0.32,https://specstream.ai/data/subprocessors/vendor/adyen
+290,AppsFlyer,,22,0.32,https://specstream.ai/data/subprocessors/vendor/appsflyer
+291,Campaign Monitor,email,22,0.32,https://specstream.ai/data/subprocessors/vendor/campaign-monitor
+292,Equinix,cloud,22,0.32,https://specstream.ai/data/subprocessors/vendor/equinix
+293,Retell AI,,22,0.32,https://specstream.ai/data/subprocessors/vendor/retell-ai
+294,Rewardful,,22,0.32,https://specstream.ai/data/subprocessors/vendor/rewardful
+295,Tawk.to,support,22,0.32,https://specstream.ai/data/subprocessors/vendor/tawk-to
+296,Z.ai,ai-models,22,0.32,https://specstream.ai/data/subprocessors/vendor/z-ai
+297,netcup GmbH,,22,0.32,https://specstream.ai/data/subprocessors/vendor/netcup
+298,Brave Search,,21,0.31,https://specstream.ai/data/subprocessors/vendor/brave-search
+299,Braze,email,21,0.31,https://specstream.ai/data/subprocessors/vendor/braze
+300,ChurnZero,,21,0.31,https://specstream.ai/data/subprocessors/vendor/churnzero
+301,Parallel,,21,0.31,https://specstream.ai/data/subprocessors/vendor/parallel
+302,Plivo,,21,0.31,https://specstream.ai/data/subprocessors/vendor/plivo
+303,Sinch,communications,21,0.31,https://specstream.ai/data/subprocessors/vendor/sinch
+304,Wiz,security,21,0.31,https://specstream.ai/data/subprocessors/vendor/wiz
+305,Alloy Automation,,20,0.29,https://specstream.ai/data/subprocessors/vendor/alloy-automation
+306,Bird,,20,0.29,https://specstream.ai/data/subprocessors/vendor/bird
+307,Browserless,,20,0.29,https://specstream.ai/data/subprocessors/vendor/browserless
+308,Frenzy,,20,0.29,https://specstream.ai/data/subprocessors/vendor/frenzy
+309,Hightouch,,20,0.29,https://specstream.ai/data/subprocessors/vendor/hightouch
+310,Iterable,,20,0.29,https://specstream.ai/data/subprocessors/vendor/iterable
+311,Salesloft,,20,0.29,https://specstream.ai/data/subprocessors/vendor/salesloft
+312,Seel,,20,0.29,https://specstream.ai/data/subprocessors/vendor/seel
+313,Sharetribe,,20,0.29,https://specstream.ai/data/subprocessors/vendor/sharetribe
+314,Spur Intelligence Corporation,,20,0.29,https://specstream.ai/data/subprocessors/vendor/spur-intelligence
+315,SurveyMonkey,,20,0.29,https://specstream.ai/data/subprocessors/vendor/surveymonkey
+316,Tally,,20,0.29,https://specstream.ai/data/subprocessors/vendor/tally
+317,Trustpilot,,20,0.29,https://specstream.ai/data/subprocessors/vendor/trustpilot
+318,Typesense Cloud,,20,0.29,https://specstream.ai/data/subprocessors/vendor/typesense-cloud
+319,Umami,,20,0.29,https://specstream.ai/data/subprocessors/vendor/umami
+320,UpCloud,,20,0.29,https://specstream.ai/data/subprocessors/vendor/upcloud
+321,Vitally,,20,0.29,https://specstream.ai/data/subprocessors/vendor/vitally
+322,"Amazon.com, Inc",,19,0.28,
+323,FirstPromoter,,19,0.28,
+324,Gladia,,19,0.28,
+325,GoHighLevel,,19,0.28,
+326,IONOS SE,,19,0.28,
+327,Knock,,19,0.28,
+328,Lettermint,,19,0.28,
+329,"Looker Data Sciences, Inc.",,19,0.28,https://specstream.ai/data/subprocessors/vendor/looker-data-sciences
+330,MiniMax,ai-models,19,0.28,https://specstream.ai/data/subprocessors/vendor/minimax
+331,Reducto,,19,0.28,
+332,ZeroBounce,,19,0.28,
+333,hCaptcha,,19,0.28,
+334,Aiven,,18,0.26,
+335,Have I Been Pwned,,18,0.26,
+336,Higgsfield,,18,0.26,
+337,Liveblocks,,18,0.26,
+338,Matomo,analytics,18,0.26,https://specstream.ai/data/subprocessors/vendor/matomo
+339,Microsoft Advertising,,18,0.26,
+340,Odoo,,18,0.26,
+341,OneTrust,,18,0.26,
+342,Papertrail,observability,18,0.26,https://specstream.ai/data/subprocessors/vendor/papertrail
+343,Qualtrics,,18,0.26,
+344,Square,payments,18,0.26,https://specstream.ai/data/subprocessors/vendor/square
+345,Squarespace,,18,0.26,
+346,Stitch,,18,0.26,
+347,Sumo Logic,observability,18,0.26,https://specstream.ai/data/subprocessors/vendor/sumo-logic
+348,Trello,,18,0.26,
+349,Canny,support,17,0.25,https://specstream.ai/data/subprocessors/vendor/canny
+350,Daytona,,17,0.25,
+351,Featurebase,,17,0.25,
+352,Google OAuth,,17,0.25,
+353,MailerSend,,17,0.25,
+354,"Merge API, Inc.",,17,0.25,
+355,OpenStreetMap Foundation,,17,0.25,
+356,Parallel Web Systems,,17,0.25,
+357,ProfitWell,,17,0.25,
+358,TransIP,,17,0.25,
+359,Tremendous,,17,0.25,
+360,Unipile,,17,0.25,
+361,Usercentrics A/S,,17,0.25,
+362,Userflow,,17,0.25,
+363,Userpilot,,17,0.25,
+364,Wistia,,17,0.25,
+365,ip-api.com,,17,0.25,
+366,AC PM LLC,,16,0.24,
+367,Ably,communications,16,0.24,https://specstream.ai/data/subprocessors/vendor/ably
+368,AppSignal B.V.,,16,0.24,
+369,Apple Push Notification service,,16,0.24,
+370,BunnyWay d.o.o.,,16,0.24,
+371,ChartMogul,,16,0.24,
+372,Cronofy,,16,0.24,
+373,Drift,,16,0.24,
+374,Dub,,16,0.24,
+375,Filestack,,16,0.24,
+376,"FrontApp, Inc.",,16,0.24,
+377,Infobip,,16,0.24,
+378,Let's Encrypt,,16,0.24,
+379,Moneybird B.V.,,16,0.24,
+380,Nebius B.V.,,16,0.24,
+381,Unsplash,,16,0.24,
+382,ipapi.co,,16,0.24,
+383,Acronis,,15,0.22,
+384,Amazon Route 53,,15,0.22,
+385,Backblaze B2,,15,0.22,
+386,Branch.io,,15,0.22,
+387,Canva,,15,0.22,
+388,Gleap GmbH,,15,0.22,
+389,Hunter,,15,0.22,
+390,Iubenda,,15,0.22,
+391,Lob,,15,0.22,
+392,Logz.io,,15,0.22,
+393,Mandrill,email,15,0.22,https://specstream.ai/data/subprocessors/vendor/mandrill
+394,Mezmo,,15,0.22,
+395,Proofpoint,,15,0.22,
+396,SendSafely,,15,0.22,
+397,ServiceNow,,15,0.22,
+398,Wix,,15,0.22,
+399,incident.io,,15,0.22,
+400,"650 Industries, Inc.",,14,0.21,
+401,Autumn,,14,0.21,
+402,ByteDance,,14,0.21,
+403,CloudConvert,,14,0.21,
+404,Cloudways,cloud,14,0.21,https://specstream.ai/data/subprocessors/vendor/cloudways
+405,Delighted,,14,0.21,
+406,Google BigQuery,,14,0.21,
+407,Google Calendar,,14,0.21,
+408,Google Sign-In,,14,0.21,
+409,Honeybadger,,14,0.21,
+410,Hyperdoc Inc.,,14,0.21,
+411,Instantly,,14,0.21,
+412,Metronome,,14,0.21,
+413,People Data Labs,,14,0.21,
+414,Raygun,,14,0.21,
+415,Recraft,,14,0.21,
+416,RudderStack,analytics,14,0.21,https://specstream.ai/data/subprocessors/vendor/rudderstack
+417,SMTP2GO,email,14,0.21,https://specstream.ai/data/subprocessors/vendor/smtp2go
+418,Sarvam AI,,14,0.21,
+419,Semrush,,14,0.21,
+420,Speechify,,14,0.21,
+421,"Spreedly, Inc.",payments,14,0.21,https://specstream.ai/data/subprocessors/vendor/spreedly
+422,Stability AI,,14,0.21,
+423,Statsig,observability,14,0.21,https://specstream.ai/data/subprocessors/vendor/statsig
+424,Stream,,14,0.21,
+425,Telegram FZ-LLC,,14,0.21,
+426,ThoughtSpot,,14,0.21,
+427,Worldpay,payments,14,0.21,https://specstream.ai/data/subprocessors/vendor/worldpay
+428,Airbyte,data-infra,13,0.19,https://specstream.ai/data/subprocessors/vendor/airbyte
+429,Beehiiv,,13,0.19,
+430,BetterStack,,13,0.19,
+431,Bill.com,,13,0.19,
+432,CallRail,,13,0.19,
+433,Cisco,,13,0.19,
+434,CloudAMQP,,13,0.19,
+435,Confluence,,13,0.19,
+436,Dropbox Sign,,13,0.19,
+437,Eventbrite,,13,0.19,
+438,Grammarly,,13,0.19,
+439,IPQualityScore,,13,0.19,
+440,Intuit QuickBooks,,13,0.19,
+441,Logo.dev,,13,0.19,
+442,MessageBird,communications,13,0.19,https://specstream.ai/data/subprocessors/vendor/messagebird
+443,Namecheap,,13,0.19,
+444,Neo4j,,13,0.19,
+445,Not Just Tickets Ltd,,13,0.19,
+446,"Peaberry Software, Inc.",,13,0.19,
+447,Pinterest,,13,0.19,
+448,"Stape, Inc.",,13,0.19,
+449,TeamViewer,,13,0.19,
+450,Wise,payments,13,0.19,https://specstream.ai/data/subprocessors/vendor/wise
+451,Zernio,,13,0.19,
+452,jsDelivr,,13,0.19,
+453,Ahrefs,,12,0.18,
+454,Astrodon Corporation,,12,0.18,
+455,Clever,,12,0.18,
+456,Courier,,12,0.18,
+457,Descope,,12,0.18,
+458,Domo,,12,0.18,
+459,Fastmail Pty Ltd,,12,0.18,
+460,"Forethought Technologies, Inc.",,12,0.18,
+461,Glean,,12,0.18,
+462,Google AdWords,,12,0.18,
+463,Google LLC — Google Workspace,,12,0.18,
+464,Google Play,,12,0.18,
+465,Imgix,,12,0.18,
+466,Novita AI,ai-models,12,0.18,https://specstream.ai/data/subprocessors/vendor/novita-ai
+467,Orb,,12,0.18,
+468,Runware,,12,0.18,
+469,Sage,,12,0.18,
+470,SumoLogic,,12,0.18,
+471,Tigris,,12,0.18,
+472,Ably Realtime Ltd,,11,0.16,
+473,Automattic Inc.,,11,0.16,
+474,Bandwidth,,11,0.16,
+475,Billy,,11,0.16,
+476,Bitbucket,,11,0.16,
+477,Brandfetch,,11,0.16,
+478,Census,,11,0.16,
+479,Checkr,,11,0.16,
+480,Chili Piper,,11,0.16,
+481,Close,,11,0.16,
+482,Cybersource,payments,11,0.16,https://specstream.ai/data/subprocessors/vendor/cybersource
+483,DataFast,,11,0.16,
+484,Drata,security,11,0.16,https://specstream.ai/data/subprocessors/vendor/drata
+485,FastSpring,payments,11,0.16,https://specstream.ai/data/subprocessors/vendor/fastspring
+486,"Features & Labels, Inc.",,11,0.16,
+487,Fingerprint,,11,0.16,
+488,Flatfile,,11,0.16,
+489,"FoundryLabs, Inc.",,11,0.16,
+490,Framer,,11,0.16,
+491,Frontegg,,11,0.16,
+492,Google LLC / Google Ireland Ltd,,11,0.16,
+493,Gusto,,11,0.16,
+494,Ideogram,,11,0.16,
+495,Infomaniak Network SA,,11,0.16,
+496,Jotform,,11,0.16,
+497,Kombo,,11,0.16,
+498,Leadfeeder,,11,0.16,
+499,Maxio,,11,0.16,
+500,MillionVerifier,,11,0.16,
