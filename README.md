@@ -120,3 +120,11 @@ duckdb.sql("""
 ## License
 
 The data is licensed under [CC BY 4.0](LICENSE): use it for anything, with credit to SpecStream and a link to this repository. The scripts are MIT licensed ([LICENSE-CODE](LICENSE-CODE)).
+
+## Full Empirical Report & Companion Research (December 2026)
+
+- **Full Report:** [State of SaaS AI infrastructure 2026: Anthropic leads OpenAI (1,942 vs 1,832) across 6,807 trust centers](https://specstream.ai/blog/state-of-saas-ai-infrastructure-2026-subprocessor-report)
+- **Live Searchable Directory:** [specstream.ai/data/subprocessors](https://specstream.ai/data/subprocessors)
+- **Weekly Change Monitor:** [specstream.ai/subprocessor-monitor](https://specstream.ai/subprocessor-monitor)
+- **Hugging Face Papers & Artifacts:** [SpecStreamAI/web-infrastructure-papers-2026](https://huggingface.co/datasets/SpecStreamAI/web-infrastructure-papers-2026)
+- **Benchmark Raw Traces (#1 across 15 public search and extraction boards):** [SpecStreamAI/benchmark-results](https://huggingface.co/datasets/SpecStreamAI/benchmark-results)
