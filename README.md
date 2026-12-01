@@ -1,7 +1,7 @@
 # SaaS and AI sub-processors 2026: Anthropic passes OpenAI
 
 > **November 29, 2026 snapshot:** **Anthropic leads OpenAI in disclosed SaaS production adoption (1,942 vs 1,832 across 6,807 trust centers, 74,008 edges)** with more than 4x the net 30-day additions (+31 vs +7) and 1,096 dual-stack companies.
-> - Live count on December 1, 2026: 6,812 companies. 1,946 name Anthropic and 1,836 name OpenAI.
+> - Live count on [specstream.ai/subprocessors](https://specstream.ai/subprocessors), read December 1, 2026: 6,744 trust centers. 1,946 name Anthropic and 1,836 name OpenAI. The lists were read between November 11 and December 1, 2026.
 > - Full empirical report: [State of SaaS AI infrastructure 2026](https://specstream.ai/blog/state-of-saas-ai-infrastructure-2026-subprocessor-report)
 > - Live AI-adopting companies dataset: [specstream.ai/data/ai-adoption](https://specstream.ai/data/ai-adoption) | [specstream.ai/data/subprocessors](https://specstream.ai/data/subprocessors)
 > - Weekly competitor churn alerts: [specstream.ai/subprocessor-monitor](https://specstream.ai/subprocessor-monitor)
@@ -56,9 +56,13 @@ Anthropic and OpenAI now rank fifth and sixth among every vendor SaaS companies 
 | What | Where |
 | --- | --- |
 | The files in this repository | [`data/`](data) |
-| Every company and vendor, searchable, 6,807 companies | [specstream.ai/data/subprocessors](https://specstream.ai/data/subprocessors) |
+| The live directory: every trust center and vendor, searchable | [specstream.ai/subprocessors](https://specstream.ai/subprocessors) |
+| The same data as a searchable file set | [specstream.ai/data/subprocessors](https://specstream.ai/data/subprocessors) |
 | Weekly add and drop feed for any vendor or competitor set, $299 to $1,500 a month | [specstream.ai/subprocessor-monitor](https://specstream.ai/subprocessor-monitor) |
 | The full dataset on Kaggle | [kaggle.com/datasets/specstream/saas-ai-subprocessors-trust-centers-2026](https://www.kaggle.com/datasets/specstream/saas-ai-subprocessors-trust-centers-2026) |
+| The full dataset on Hugging Face | [huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) |
+| The exploratory data analysis notebook on Kaggle | [kaggle.com/code/specstream/anthropic-vs-openai-saas-subprocessors-2026-eda](https://www.kaggle.com/code/specstream/anthropic-vs-openai-saas-subprocessors-2026-eda) |
+| Our other datasets on Hugging Face and Kaggle | [huggingface.co/SpecStreamAI](https://huggingface.co/SpecStreamAI) and [kaggle.com/specstream/datasets](https://www.kaggle.com/specstream/datasets) |
 | Build your own dataset like this one from the live web | [SpecStream Search and Extract API, $1 per 1,000 searches, $2 free credit](https://specstream.ai/signup?utm_source=github_subprocessors) |
 
 ## Files
