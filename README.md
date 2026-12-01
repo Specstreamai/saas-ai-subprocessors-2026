@@ -1,6 +1,7 @@
 # SaaS and AI sub-processors 2026: Anthropic passes OpenAI
 
-> **December 1, 2026 Empirical Report:** **Anthropic leads OpenAI in disclosed SaaS production adoption (1,942 vs 1,832 across 6,807 trust centers, 74,008 edges)** with more than 4x the net 30-day additions (+31 vs +7) and 1,096 dual-stack companies.
+> **November 29, 2026 snapshot:** **Anthropic leads OpenAI in disclosed SaaS production adoption (1,942 vs 1,832 across 6,807 trust centers, 74,008 edges)** with more than 4x the net 30-day additions (+31 vs +7) and 1,096 dual-stack companies.
+> - Live count on December 1, 2026: 6,812 companies. 1,946 name Anthropic and 1,836 name OpenAI.
 > - Full empirical report: [State of SaaS AI infrastructure 2026](https://specstream.ai/blog/state-of-saas-ai-infrastructure-2026-subprocessor-report)
 > - Live AI-adopting companies dataset: [specstream.ai/data/ai-adoption](https://specstream.ai/data/ai-adoption) | [specstream.ai/data/subprocessors](https://specstream.ai/data/subprocessors)
 > - Weekly competitor churn alerts: [specstream.ai/subprocessor-monitor](https://specstream.ai/subprocessor-monitor)
