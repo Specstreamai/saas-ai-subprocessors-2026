@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 390" width="860" height="390">
+  <rect width="860" height="390" fill="#FFFFFF"/>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <text x="36" y="42" font-size="20" font-weight="700" fill="#111827">Cloud Concentration and Multi-Model Stacks Across 6,807 Trust Centers</text>
+  <text x="36" y="66" font-size="13" fill="#4B5563">Empirical sub-processor graph structure (74,008 edges across 13,567 unique vendors, Nov 29, 2026)</text>
+  <line x1="36" y1="84" x2="824" y2="84" stroke="#E5E7EB" stroke-width="1"/>
+
+  <text x="36" y="114" font-size="14" font-weight="700" fill="#111827">1. Single-Hyperscaler Dependency (n = 3,634 companies naming AWS, GCP, or Azure)</text>
+  <rect x="36" y="128" width="618" height="34" rx="2" fill="#111827"/>
+  <rect x="658" y="128" width="166" height="34" rx="2" fill="#D1D5DB"/>
+  <text x="50" y="150" font-size="13" font-weight="700" fill="#FFFFFF">78.4% Single Hyperscaler (2,849 companies)</text>
+  <text x="668" y="150" font-size="12" font-weight="600" fill="#111827">21.6% Multi-Cloud</text>
+
+  <text x="36" y="198" font-size="14" font-weight="700" fill="#111827">2. Frontier LLM Split (n = 2,678 companies naming Anthropic or OpenAI)</text>
+  <rect x="36" y="212" width="249" height="34" rx="2" fill="#111827"/>
+  <rect x="289" y="212" width="322" height="34" rx="2" fill="#4B5563"/>
+  <rect x="615" y="212" width="209" height="34" rx="2" fill="#9CA3AF"/>
+  <text x="48" y="234" font-size="12.5" font-weight="700" fill="#FFFFFF">Anthropic-only: 846 (31.6%)</text>
+  <text x="302" y="234" font-size="12.5" font-weight="700" fill="#FFFFFF">Dual-Stack (Both): 1,096 (40.9%)</text>
+  <text x="626" y="234" font-size="12" font-weight="700" fill="#FFFFFF">OpenAI-only: 736 (27.5%)</text>
+
+  <text x="36" y="282" font-size="14" font-weight="700" fill="#111827">3. Vendor Graph Concentration (share of all 74,008 sub-processor edges)</text>
+  <text x="36" y="310" font-size="12.5" fill="#374151">Top 10 vendors: <tspan font-weight="700" fill="#111827">25.93%</tspan>   |   Top 25: <tspan font-weight="700" fill="#111827">40.48%</tspan>   |   Top 50: <tspan font-weight="700" fill="#111827">49.90%</tspan>   |   Top 100: <tspan font-weight="700" fill="#111827">58.07%</tspan></text>
+  <text x="36" y="334" font-size="12.5" fill="#4B5563">14-day graph turnover (Nov 10 to Nov 24 across 6,724 trust centers): 2,516 live changes (1,436 additions, 1,080 removals).</text>
+
+  <line x1="36" y1="354" x2="824" y2="354" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="36" y="374" font-size="11" fill="#6B7280">Dataset: github.com/Specstreamai/saas-ai-subprocessors-2026 | Live directory: specstream.ai/data/subprocessors</text>
+  <text x="824" y="374" text-anchor="end" font-size="11" font-weight="600" fill="#111827">SpecStream (CC BY 4.0)</text>
+</svg>

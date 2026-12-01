@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" width="860" height="520">
+  <rect width="860" height="520" fill="#FFFFFF"/>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+  <text x="36" y="42" font-size="20" font-weight="700" fill="#111827">Anthropic Passes OpenAI in Disclosed SaaS AI Sub-Processors</text>
+  <text x="36" y="66" font-size="13" fill="#4B5563">Companies naming each AI vendor on public GDPR Article 28 trust centers (n = 6,807 SaaS &amp; AI companies, Nov 11 to Nov 29, 2026)</text>
+  <line x1="36" y1="84" x2="824" y2="84" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="171" y="123" text-anchor="end" font-size="13" font-weight="700" fill="#111827">Anthropic</text>
+  <rect x="185" y="110" width="456.4" height="18" rx="2" fill="#111827"/>
+  <text x="651.4" y="123" font-size="12.5" font-weight="700" fill="#111827">1,942</text>
+  <text x="697.4" y="123" font-size="11.5" fill="#6B7280">(28.5% | +31 net 30d)</text>
+  <text x="171" y="155" text-anchor="end" font-size="13" font-weight="700" fill="#111827">OpenAI</text>
+  <rect x="185" y="142" width="430.5" height="18" rx="2" fill="#4B5563"/>
+  <text x="625.5" y="155" font-size="12.5" font-weight="700" fill="#111827">1,832</text>
+  <text x="671.5" y="155" font-size="11.5" fill="#6B7280">(26.9% | +7 net 30d)</text>
+  <text x="171" y="187" text-anchor="end" font-size="13" font-weight="500" fill="#374151">Both (Dual-Stack)</text>
+  <rect x="185" y="174" width="257.6" height="18" rx="2" fill="#6B7280"/>
+  <text x="452.6" y="187" font-size="12.5" font-weight="500" fill="#111827">1,096</text>
+  <text x="498.6" y="187" font-size="11.5" fill="#6B7280">(16.1% | overlap)</text>
+  <text x="171" y="219" text-anchor="end" font-size="13" font-weight="500" fill="#374151">OpenRouter</text>
+  <rect x="185" y="206" width="79.4" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="274.4" y="219" font-size="12.5" font-weight="500" fill="#111827">338</text>
+  <text x="320.4" y="219" font-size="11.5" fill="#6B7280">(5.0% | +10 net 30d)</text>
+  <text x="171" y="251" text-anchor="end" font-size="13" font-weight="500" fill="#374151">ElevenLabs</text>
+  <rect x="185" y="238" width="74.7" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="269.7" y="251" font-size="12.5" font-weight="500" fill="#111827">318</text>
+  <text x="315.7" y="251" font-size="11.5" fill="#6B7280">(4.7% | +8 net 30d)</text>
+  <text x="171" y="283" text-anchor="end" font-size="13" font-weight="500" fill="#374151">xAI</text>
+  <rect x="185" y="270" width="44.9" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="239.9" y="283" font-size="12.5" font-weight="500" fill="#111827">191</text>
+  <text x="285.9" y="283" font-size="11.5" fill="#6B7280">(2.8% | +4 net 30d)</text>
+  <text x="171" y="315" text-anchor="end" font-size="13" font-weight="500" fill="#374151">Deepgram</text>
+  <rect x="185" y="302" width="43.5" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="238.5" y="315" font-size="12.5" font-weight="500" fill="#111827">185</text>
+  <text x="284.5" y="315" font-size="11.5" fill="#6B7280">(2.7% | +2 net 30d)</text>
+  <text x="171" y="347" text-anchor="end" font-size="13" font-weight="500" fill="#374151">Mistral AI</text>
+  <rect x="185" y="334" width="43.2" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="238.2" y="347" font-size="12.5" font-weight="500" fill="#111827">184</text>
+  <text x="284.2" y="347" font-size="11.5" fill="#6B7280">(2.7% | +2 net 30d)</text>
+  <text x="171" y="379" text-anchor="end" font-size="13" font-weight="500" fill="#374151">Google Gemini*</text>
+  <rect x="185" y="366" width="40.0" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="235.0" y="379" font-size="12.5" font-weight="500" fill="#111827">170</text>
+  <text x="281.0" y="379" font-size="11.5" fill="#6B7280">(2.5% | -2 net 30d)</text>
+  <text x="171" y="411" text-anchor="end" font-size="13" font-weight="500" fill="#374151">Perplexity</text>
+  <rect x="185" y="398" width="35.2" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="230.2" y="411" font-size="12.5" font-weight="500" fill="#111827">150</text>
+  <text x="276.2" y="411" font-size="11.5" fill="#6B7280">(2.2% | +6 net 30d)</text>
+  <text x="171" y="443" text-anchor="end" font-size="13" font-weight="500" fill="#374151">Groq</text>
+  <rect x="185" y="430" width="33.4" height="18" rx="2" fill="#9CA3AF"/>
+  <text x="228.4" y="443" font-size="12.5" font-weight="500" fill="#111827">142</text>
+  <text x="274.4" y="443" font-size="11.5" fill="#6B7280">(2.1% | +5 net 30d)</text>
+  <line x1="36" y1="474" x2="824" y2="474" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="36" y="498" font-size="11" fill="#6B7280">*Named as a standalone vendor. Cloud model services inside parent rows: Google Gemini 686, Vertex AI 218, AWS Bedrock 173, Azure OpenAI 103.</text>
+  <text x="824" y="498" text-anchor="end" font-size="11" font-weight="600" fill="#111827">Source: SpecStream (CC BY 4.0) | specstream.ai</text>
+</svg>

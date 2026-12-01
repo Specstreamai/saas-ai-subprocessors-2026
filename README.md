@@ -10,6 +10,8 @@
 
 We read the published sub-processor lists and trust centers of 6,807 SaaS and AI companies, between November 11 and November 29, 2026: 74,008 company and vendor pairs across 13,567 named vendors. Each pair comes from the company's own page, and each row in this repository links to that page.
 
+![Anthropic passes OpenAI in disclosed SaaS AI sub-processors](charts/ai-subprocessor-adoption-2026.svg)
+
 | AI vendor | Companies that name it | Share of all 6,807 companies |
 | --- | ---: | ---: |
 | **Anthropic** | **1,942** | **28.5%** |
@@ -137,8 +139,15 @@ The data is licensed under [CC BY 4.0](LICENSE): use it for anything, with credi
 
 ## EU DORA Concentration & Hyperscaler Lock-In
 
+![Cloud concentration and multi-model stacks across 6,807 trust centers](charts/hyperscaler-concentration-dora-2026.svg)
+
+
 Across all 74,008 subprocessor edges in the November 29, 2026 snapshot:
 - **Top 10 vendors** hold **25.93%** of all disclosed edges (19,188 / 74,008)
 - **Top 50 vendors** hold **49.90%** of all disclosed edges (36,932 / 74,008)
 - **Top 100 vendors** hold **58.07%** of all disclosed edges (42,980 / 74,008)
 - **Single-hyperscaler dependency:** Of 3,634 companies naming AWS, Google Cloud, or Microsoft Azure, **2,849 (78.4%)** depend on a single cloud provider (2,137 rely solely on AWS), 663 (18.2%) name two, and only 122 (3.4%) name all three.
+
+## Press and custom slices
+
+Journalists, analysts, and researchers who want custom slices (by vendor, category, dual-stack overlap, or weekly churn) can write to Tarek Etman at `tarek@specstream.ai`. All CSVs in `data/` and SVG charts in `charts/` are CC BY 4.0.
