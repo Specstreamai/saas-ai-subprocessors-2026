@@ -134,3 +134,11 @@ The data is licensed under [CC BY 4.0](LICENSE): use it for anything, with credi
 - **Weekly Change Monitor:** [specstream.ai/subprocessor-monitor](https://specstream.ai/subprocessor-monitor)
 - **Hugging Face Papers & Artifacts:** [SpecStreamAI/web-infrastructure-papers-2026](https://huggingface.co/datasets/SpecStreamAI/web-infrastructure-papers-2026)
 - **Benchmark Raw Traces (#1 across 15 public search and extraction boards):** [SpecStreamAI/benchmark-results](https://huggingface.co/datasets/SpecStreamAI/benchmark-results)
+
+## EU DORA Concentration & Hyperscaler Lock-In
+
+Across all 74,008 subprocessor edges in the November 29, 2026 snapshot:
+- **Top 10 vendors** hold **25.93%** of all disclosed edges (19,188 / 74,008)
+- **Top 50 vendors** hold **49.90%** of all disclosed edges (36,932 / 74,008)
+- **Top 100 vendors** hold **58.07%** of all disclosed edges (42,980 / 74,008)
+- **Single-hyperscaler dependency:** Of 3,634 companies naming AWS, Google Cloud, or Microsoft Azure, **2,849 (78.4%)** depend on a single cloud provider (2,137 rely solely on AWS), 663 (18.2%) name two, and only 122 (3.4%) name all three.
